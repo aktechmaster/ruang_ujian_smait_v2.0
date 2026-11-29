@@ -1,0 +1,466 @@
+{
+  "metadata": {
+    "mata_pelajaran": "Fisika",
+    "jenis_ujian": "SAS_1",
+    "jumlah_soal": 40,
+    "durasi_menit": 90
+  },
+  "bank_soal": [
+    {
+      "id_soal": 1,
+      "teks_pertanyaan": "Segala sesuatu yang mempunyai ukuran dan satuan disebut?",
+      "pilihan_jawaban": [
+        "A. Besaran",
+        "B. Satuan",
+        "C. Besaran turunan",
+        "D. Panjang"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 2,
+      "teks_pertanyaan": "Ukuran dari suatu besaran disebut?",
+      "pilihan_jawaban": [
+        "A. Besaran pokok",
+        "B. Besaran turunan",
+        "C. Satuan",
+        "D. Kilogram"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 3,
+      "teks_pertanyaan": "Besaran yang satuannya telah ditetapkan dan tidak diturunkan dari besaran lain disebut?",
+      "pilihan_jawaban": [
+        "A. Besaran",
+        "B. Satuan pokok",
+        "C. Besaran pokok",
+        "D. Besaran turunan"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 4,
+      "teks_pertanyaan": "Yang termasuk besaran pokok di bawah ini kecuali, .....",
+      "pilihan_jawaban": [
+        "A. Panjang",
+        "B. Massa",
+        "C. Waktu",
+        "D. Luas"
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 5,
+      "teks_pertanyaan": "Besaran pokok panjang (l) memiliki satuan?",
+      "pilihan_jawaban": [
+        "A. Meter",
+        "B. Kilogram",
+        "C. Sekon",
+        "D. m²"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 6,
+      "teks_pertanyaan": "Besaran pokok massa (m) memiliki satuan?",
+      "pilihan_jawaban": [
+        "A. Meter",
+        "B. Sekon",
+        "C. Kilogram",
+        "D. Newton"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 7,
+      "teks_pertanyaan": "Kuat arus listrik yang dilambangkan dengan (I) merupakan bagian dari?",
+      "pilihan_jawaban": [
+        "A. Besaran pokok",
+        "B. Besaran turunan",
+        "C. Satuan pokok",
+        "D. Satuan turunan"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 8,
+      "teks_pertanyaan": "Besaran yang satuannya diturunkan dari besaran pokok disebut?",
+      "pilihan_jawaban": [
+        "A. Satuan",
+        "B. Satuan pokok",
+        "C. Besaran pokok",
+        "D. Besaran turunan"
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 9,
+      "teks_pertanyaan": "Yang termasuk besaran turunan, kecuali ..........",
+      "pilihan_jawaban": [
+        "A. Luas",
+        "B. Volume",
+        "C. Massa jenis",
+        "D. Panjang"
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 10,
+      "teks_pertanyaan": "Alat yang digunakan untuk mengukur massa atau berat suatu benda yaitu?",
+      "pilihan_jawaban": [
+        "A. Neraca",
+        "B. Jangka sorong",
+        "C. Mikrometer sekrup",
+        "D. Batuan"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 11,
+      "teks_pertanyaan": "Alat yang digunakan untuk mengukur kuat arus listrik disebut?",
+      "pilihan_jawaban": [
+        "A. Ampere meter",
+        "B. Mikrometer",
+        "C. Milimeter",
+        "D. Jangka sorong"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 12,
+      "teks_pertanyaan": "Diketahui terdapat jangka sorong yang menunjukkan 4 cm sebagai skala utamanya. Sedangkan skala nonius terletak di garis ke-2 sejajar skala utama. Berdasarkan angka yang ditemukan, tentukan berapa hasil pengukurannya!",
+      "pilihan_jawaban": [
+        "A. 4,2 cm",
+        "B. 2,4 cm",
+        "C. 4,02 cm",
+        "D. 4,42 cm"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 13,
+      "gambar": "Images/SAS_1/images_FIS_10/13.png",
+      "teks_pertanyaan": "Tentukan hasil dari perhitungan jangka sorong di bawah ini!",
+      "pilihan_jawaban": [
+        "A. 10,02 cm",
+        "B. 100,2 cm",
+        "C. 1,02 cm",
+        "D. 10,2 cm"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 14,
+      "gambar": "Images/SAS_1/images_FIS_10/14.png",
+      "teks_pertanyaan": "Tentukan hasil perhitungan di bawah ini!",
+      "pilihan_jawaban": [
+        "A. 1,165 cm",
+        "B. 11,6 cm",
+        "C. 10,65 cm",
+        "D. 11,5 cm"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 15,
+      "gambar": "Images/SAS_1/images_FIS_10/15.png",
+      "teks_pertanyaan": "Tentukan hasil perhitungan tersebut!",
+      "pilihan_jawaban": [
+        "A. 2,76 cm",
+        "B. 27,6 cm",
+        "C. 2,8 cm",
+        "D. 2,9 cm"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 16,
+      "gambar": "Images/SAS_1/images_FIS_10/16.png",
+      "teks_pertanyaan": "Tentukan hasil perhitungan tersebut!",
+      "pilihan_jawaban": [
+        "A. 2,9 cm",
+        "B. 2,28 cm",
+        "C. 2,8 cm",
+        "D. 1,5 cm"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 17,
+      "gambar": "Images/SAS_1/images_FIS_10/17.png",
+      "teks_pertanyaan": "Tentukan hasil perhitungan tersebut!",
+      "pilihan_jawaban": [
+        "A. 4,17 cm",
+        "B. 4 cm",
+        "C. 417 cm",
+        "D. 40 cm"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 18,
+      "gambar": "Images/SAS_1/images_FIS_10/18.png",
+      "teks_pertanyaan": "Tentukan hasil pengukuran diameter tersebut!",
+      "pilihan_jawaban": [
+        "A. 3,3 cm",
+        "B. 3,37 cm",
+        "C. 3 cm",
+        "D. 3,8 cm"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 19,
+      "gambar": "Images/SAS_1/images_FIS_10/19.png",
+      "teks_pertanyaan": "Tentukan hasil perhitungan tersebut!",
+      "pilihan_jawaban": [
+        "A. 3,77 mm",
+        "B. 30,7 mm",
+        "C. 3,7 mm",
+        "D. 3,3 mm"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 20,
+      "gambar": "Images/SAS_1/images_FIS_10/20.png",
+      "teks_pertanyaan": "Tentukan hasil perhitungan tersebut!",
+      "pilihan_jawaban": [
+        "A. 3,02 mm",
+        "B. 3,20 mm",
+        "C. 3,22 mm",
+        "D. 3,23 mm"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 21,
+      "teks_pertanyaan": "Seorang teknisi sedang memeriksa ketebalan sebuah pelat logam menggunakan mikrometer sekrup. Ia mengamati bahwa skala utama menunjukkan angka 5,5 mm dan skala nonius menunjukkan garis ke-23 yang sejajar dengan garis utama. Berapakah ketebalan pelat logam tersebut?",
+      "pilihan_jawaban": [
+        "A. 5,73 mm",
+        "B. 50,3 mm",
+        "C. 5,3 mm",
+        "D. 5,0 mm"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 22,
+      "teks_pertanyaan": "Andi sedang mengukur diameter kawat tembaga dengan mikrometer sekrup. Skala utama menunjukkan 3 mm dan skala nonius berada pada garis ke-47. Berapa diameter kawat tersebut?",
+      "pilihan_jawaban": [
+        "A. 3,047 mm",
+        "B. 3,47 mm",
+        "C. 3,7 mm",
+        "D. 33,7 mm"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 23,
+      "teks_pertanyaan": "Dalam praktikum fisika, Lani mencatat hasil pengukuran diameter batang baja menggunakan mikrometer sekrup. Skala utama menunjukkan 6,0 mm dan skala nonius menunjukkan angka ke-18. Hitunglah diameter batang tersebut.",
+      "pilihan_jawaban": [
+        "A. 6,18 mm",
+        "B. 6,018 mm",
+        "C. 6,08 cm",
+        "D. 61,8 mm"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 24,
+      "teks_pertanyaan": "Seorang teknisi di pabrik suku cadang mengukur ketebalan plat besi menggunakan mikrometer sekrup. Skala utama menunjukkan 4,5 mm, sedangkan skala nonius menunjukkan angka ke-38.",
+      "pilihan_jawaban": [
+        "A. 4,88 mm",
+        "B. 4,58 mm",
+        "C. 4,088 mm",
+        "D. 4 mm"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 25,
+      "gambar": "Images/SAS_1/images_FIS_10/25.png",
+      "teks_pertanyaan": "Perhatikan gambar mikrometer sekrup berikut. Skala utama ditunjukkan nomor ....",
+      "pilihan_jawaban": [
+        "A. 1",
+        "B. 2",
+        "C. 5",
+        "D. 6"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 26,
+      "gambar": "Images/SAS_1/images_FIS_10/26.png",
+      "teks_pertanyaan": "Gambar di bawah ini merupakan alat ukur ....",
+      "pilihan_jawaban": [
+        "A. Neraca sama lengan",
+        "B. Jangka sorong",
+        "C. Mikrometer sekrup",
+        "D. Mistar"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 27,
+      "gambar": "Images/SAS_1/images_FIS_10/27.png",
+      "teks_pertanyaan": "Pada gambar di atas (nomor 26), manakah yang menunjukkan bagian skala utama?",
+      "pilihan_jawaban": [
+        "A. 1",
+        "B. 3",
+        "C. 5",
+        "D. 6"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 28,
+      "gambar": "Images/SAS_1/images_FIS_10/28.png",
+      "teks_pertanyaan": "Berapakah nilai skala nonius pada gambar tersebut?",
+      "pilihan_jawaban": [
+        "A. 0,06 cm atau setara dengan 0,6 mm",
+        "B. 2,7 cm atau setara dengan 2,07 mm",
+        "C. 0,6 cm atau setara dengan 6 mm",
+        "D. 0,7 cm atau setara dengan 7 cm"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 29,
+      "gambar": "Images/SAS_1/images_FIS_10/29.png",
+      "teks_pertanyaan": "Berapakah nilai skala utama pada gambar tersebut?",
+      "pilihan_jawaban": [
+        "A. 1,2 cm",
+        "B. 1 cm",
+        "C. 1,3 cm",
+        "D. 1,4 cm"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 30,
+      "gambar": "Images/SAS_1/images_FIS_10/30.png",
+      "teks_pertanyaan": "Berapakah nilai skala NONIUS pada gambar ini?",
+      "pilihan_jawaban": [
+        "A. 0,02 cm",
+        "B. 0,2 cm",
+        "C. 2 cm",
+        "D. 0,002 cm"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 31,
+      "gambar": "Images/SAS_1/images_FIS_10/31.png",
+      "teks_pertanyaan": "Berapakah hasil perhitungan pada jangka sorong di atas (nomor 30)?",
+      "pilihan_jawaban": [
+        "A. 10,02 cm",
+        "B. 100,2 cm",
+        "C. 1,2 cm",
+        "D. 10,2 mm"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 32,
+      "teks_pertanyaan": "Pada operasi perkalian atau pembagian, banyak angka penting hasilnya harus sama dengan jumlah angka penting yang terkecil (jumlah angka penting paling sedikit). Maka hasil perkalian dari 43,25 mm × 2,53 mm adalah ....",
+      "pilihan_jawaban": [
+        "A. 109,43 mm²",
+        "B. 110 mm²",
+        "C. 109 mm²",
+        "D. 109,4225 mm²"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 33,
+      "teks_pertanyaan": "Hasil perhitungan 43,20 cm memiliki berapa angka penting?",
+      "pilihan_jawaban": [
+        "A. 4",
+        "B. 3",
+        "C. 2",
+        "D. 1"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 34,
+      "teks_pertanyaan": "Besaran turunan LUAS (A = p × l) memiliki satuan m². Dimensi dari besaran luas adalah ....",
+      "pilihan_jawaban": [
+        "A. [L]²",
+        "B. [M]²",
+        "C. [T]²",
+        "D. [P]²"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 35,
+      "gambar": "Images/SAS_1/images_FIS_10/35.png",
+      "teks_pertanyaan": "Tekanan dinyatakan dengan persamaan P = F / A. Tentukan dimensi dari persamaan tersebut!<br>Keterangan: P = Tekanan, F = Gaya tekan, A = Luas permukaan",
+      "pilihan_jawaban": [
+        "A. [M][T][L]⁻²",
+        "B. [M][L]⁻¹[T]⁻²",
+        "C. [M][T]⁻¹[L]",
+        "D. [M][L]⁻³[T]⁻²"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 36,
+      "teks_pertanyaan": "Momentum dinyatakan dengan persamaan p = m · v, maka dimensi dari momentum adalah ....",
+      "pilihan_jawaban": [
+        "A. [M][L][T]⁻¹",
+        "B. [M][L][T]",
+        "C. [M][T][L]⁻¹",
+        "D. [M][T]⁻¹"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 37,
+      "teks_pertanyaan": "Dimensi dari Volume adalah ....",
+      "pilihan_jawaban": [
+        "A. [L]",
+        "B. [L]³",
+        "C. [T]³",
+        "D. [T]"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 38,
+      "teks_pertanyaan": "Dimensi dari persamaan Muatan Listrik (Q) = I × t (kuat arus listrik × waktu) adalah ....",
+      "pilihan_jawaban": [
+        "A. [I] × [T]",
+        "B. [L] × [T]",
+        "C. [I] × [M]",
+        "D. [I] × [L]"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 39,
+      "teks_pertanyaan": "Dimensi dari besaran pokok Intensitas cahaya adalah ....",
+      "pilihan_jawaban": [
+        "A. L",
+        "B. M",
+        "C. T",
+        "D. J"
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 40,
+      "teks_pertanyaan": "Dimensi dari besaran pokok massa adalah ....",
+      "pilihan_jawaban": [
+        "A. L",
+        "B. M",
+        "C. J",
+        "D. T"
+      ],
+      "kunci_jawaban": "B"
+    }
+  ]
+}
