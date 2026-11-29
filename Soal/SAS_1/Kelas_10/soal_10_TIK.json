@@ -1,0 +1,610 @@
+{
+  "metadata": {
+    "mata_pelajaran": "Informatika",
+    "jenis_ujian": "SAS_1",
+    "jumlah_soal": 50,
+    "durasi_menit": 90
+  },
+  "bank_soal": [
+    {
+      "id_soal": 1,
+      "teks_pertanyaan": "Informatika adalah ilmu yang mempelajari ....",
+      "pilihan_jawaban": [
+        "A. pembuatan jaringan listrik",
+        "B. pengolahan data menjadi informasi dengan bantuan teknologi",
+        "C. cara merakit komputer saja",
+        "D. penggunaan mesin digital",
+        "E. desain grafis"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 2,
+      "teks_pertanyaan": "Tujuan utama mempelajari Informatika di sekolah adalah ....",
+      "pilihan_jawaban": [
+        "A. menjadi teknisi komputer",
+        "B. bermain game",
+        "C. menggunakan teknologi secara produktif dan bertanggung jawab",
+        "D. membeli perangkat digital",
+        "E. membuat media sosial"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 3,
+      "teks_pertanyaan": "Data yang telah diolah sehingga memiliki makna disebut ....",
+      "pilihan_jawaban": [
+        "A. program",
+        "B. internet",
+        "C. aplikasi",
+        "D. informasi",
+        "E. perangkat"
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 4,
+      "teks_pertanyaan": "Contoh penerapan Informatika di bidang pendidikan adalah ....",
+      "pilihan_jawaban": [
+        "A. QRIS",
+        "B. Google Classroom",
+        "C. Gojek",
+        "D. ATM",
+        "E. GPS"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 5,
+      "teks_pertanyaan": "Salah satu manfaat Informatika bagi masyarakat adalah ....",
+      "pilihan_jawaban": [
+        "A. memperlambat pekerjaan",
+        "B. mengurangi komunikasi",
+        "C. meningkatkan efisiensi kerja",
+        "D. menghilangkan internet",
+        "E. memperumit informasi"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 6,
+      "teks_pertanyaan": "Layanan transportasi online merupakan contoh Informatika di bidang ....",
+      "pilihan_jawaban": [
+        "A. kesehatan",
+        "B. pendidikan",
+        "C. transportasi",
+        "D. pertanian",
+        "E. industri"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 7,
+      "teks_pertanyaan": "Pembayaran menggunakan QRIS termasuk penerapan Informatika pada bidang ....",
+      "pilihan_jawaban": [
+        "A. hiburan",
+        "B. perdagangan",
+        "C. komunikasi",
+        "D. pertanian",
+        "E. olahraga"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 8,
+      "teks_pertanyaan": "Informasi palsu yang sengaja disebarkan melalui internet disebut ....",
+      "pilihan_jawaban": [
+        "A. hoaks",
+        "B. shortcut",
+        "C. browser",
+        "D. desktop",
+        "E. scanner"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 9,
+      "teks_pertanyaan": "Sikap yang tepat saat menerima berita dari media sosial adalah ....",
+      "pilihan_jawaban": [
+        "A. langsung membagikannya",
+        "B. menyimpannya saja",
+        "C. mengubah isi berita",
+        "D. menghapus semua pesan",
+        "E. memeriksa kebenarannya terlebih dahulu"
+      ],
+      "kunci_jawaban": "E"
+    },
+    {
+      "id_soal": 10,
+      "teks_pertanyaan": "Perangkat keras adalah ....",
+      "pilihan_jawaban": [
+        "A. program komputer",
+        "B. aplikasi digital",
+        "C. komponen fisik komputer",
+        "D. sistem operasi",
+        "E. jaringan internet"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 11,
+      "teks_pertanyaan": "Keyboard termasuk perangkat ....",
+      "pilihan_jawaban": [
+        "A. output",
+        "B. input",
+        "C. proses",
+        "D. penyimpanan",
+        "E. jaringan"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 12,
+      "teks_pertanyaan": "Perangkat yang digunakan untuk menggerakkan pointer adalah ....",
+      "pilihan_jawaban": [
+        "A. monitor",
+        "B. mouse",
+        "C. speaker",
+        "D. printer",
+        "E. webcam"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 13,
+      "teks_pertanyaan": "Processor (CPU) berfungsi untuk ....",
+      "pilihan_jawaban": [
+        "A. mencetak dokumen",
+        "B. menyimpan file permanen",
+        "C. mengolah data dan menjalankan instruksi",
+        "D. menghasilkan suara",
+        "E. memindai gambar"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 14,
+      "teks_pertanyaan": "RAM merupakan perangkat yang berfungsi ....",
+      "pilihan_jawaban": [
+        "A. menyimpan data sementara",
+        "B. menampilkan gambar",
+        "C. menghubungkan internet",
+        "D. mencetak dokumen",
+        "E. memasukkan suara"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 15,
+      "teks_pertanyaan": "SSD termasuk perangkat ....",
+      "pilihan_jawaban": [
+        "A. input",
+        "B. output",
+        "C. proses",
+        "D. penyimpanan",
+        "E. komunikasi"
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 16,
+      "teks_pertanyaan": "Perangkat yang menghasilkan suara adalah ....",
+      "pilihan_jawaban": [
+        "A. mikrofon",
+        "B. speaker",
+        "C. scanner",
+        "D. keyboard",
+        "E. webcam"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 17,
+      "teks_pertanyaan": "Monitor berfungsi untuk ....",
+      "pilihan_jawaban": [
+        "A. memasukkan data",
+        "B. menyimpan file",
+        "C. menampilkan hasil pengolahan data",
+        "D. mengolah instruksi",
+        "E. merekam suara"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 18,
+      "teks_pertanyaan": "Perangkat lunak (software) adalah ....",
+      "pilihan_jawaban": [
+        "A. bagian komputer yang dapat disentuh",
+        "B. komponen fisik komputer",
+        "C. sekumpulan program yang menjalankan komputer",
+        "D. alat untuk mencetak",
+        "E. perangkat jaringan"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 19,
+      "teks_pertanyaan": "Sistem operasi memiliki fungsi utama ....",
+      "pilihan_jawaban": [
+        "A. membuat dokumen",
+        "B. mengedit gambar",
+        "C. mencetak file",
+        "D. menyimpan foto",
+        "E. mengatur perangkat keras dan menjalankan aplikasi"
+      ],
+      "kunci_jawaban": "E"
+    },
+    {
+      "id_soal": 20,
+      "teks_pertanyaan": "Yang termasuk sistem operasi komputer adalah ....",
+      "pilihan_jawaban": [
+        "A. Excel",
+        "B. Chrome",
+        "C. Windows",
+        "D. Canva",
+        "E. Microsoft"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 21,
+      "teks_pertanyaan": "Sistem operasi yang banyak digunakan pada smartphone adalah ....",
+      "pilihan_jawaban": [
+        "A. Linux",
+        "B. Android",
+        "C. Word",
+        "D. Chrome",
+        "E. PowerPoint"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 22,
+      "teks_pertanyaan": "Microsoft Excel dan Google Sheets merupakan ....",
+      "pilihan_jawaban": [
+        "A. browser",
+        "B. sistem operasi",
+        "C. perangkat keras",
+        "D. antivirus",
+        "E. aplikasi pengolah angka"
+      ],
+      "kunci_jawaban": "E"
+    },
+    {
+      "id_soal": 23,
+      "teks_pertanyaan": "Google Chrome adalah contoh ....",
+      "pilihan_jawaban": [
+        "A. sistem operasi",
+        "B. browser",
+        "C. perangkat penyimpanan",
+        "D. aplikasi desain",
+        "E. editor video"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 24,
+      "teks_pertanyaan": "Desktop adalah ....",
+      "pilihan_jawaban": [
+        "A. aplikasi pengolah kata",
+        "B. perangkat input",
+        "C. tampilan utama sistem operasi",
+        "D. media penyimpanan",
+        "E. mesin pencari"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 25,
+      "teks_pertanyaan": "Bagian desktop yang berada di bawah layar disebut ....",
+      "pilihan_jawaban": [
+        "A. wallpaper",
+        "B. ikon",
+        "C. folder",
+        "D. taskbar",
+        "E. recycle bin"
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 26,
+      "teks_pertanyaan": "Ikon yang digunakan untuk membuka program pada Windows adalah menu ....",
+      "pilihan_jawaban": [
+        "A. File",
+        "B. Edit",
+        "C. Start",
+        "D. View",
+        "E. Help"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 27,
+      "teks_pertanyaan": "Klik kanan pada mouse digunakan untuk ....",
+      "pilihan_jawaban": [
+        "A. membuka file",
+        "B. menampilkan menu pilihan",
+        "C. memilih objek",
+        "D. menghapus file",
+        "E. mencetak dokumen"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 28,
+      "teks_pertanyaan": "Double click berarti ....",
+      "pilihan_jawaban": [
+        "A. menekan tombol dua kali dengan cepat",
+        "B. menggeser halaman",
+        "C. menyalin data",
+        "D. menutup aplikasi",
+        "E. memilih semua teks"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 29,
+      "teks_pertanyaan": "Drag and Drop adalah kegiatan ....",
+      "pilihan_jawaban": [
+        "A. mengetik huruf",
+        "B. memperbesar layar",
+        "C. memindahkan objek dengan mouse",
+        "D. menyimpan dokumen",
+        "E. mencari file"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 30,
+      "teks_pertanyaan": "Shortcut Ctrl + C berfungsi untuk ....",
+      "pilihan_jawaban": [
+        "A. mencetak",
+        "B. menyalin data",
+        "C. mencari",
+        "D. menyimpan",
+        "E. menghapus"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 31,
+      "teks_pertanyaan": "Shortcut Ctrl + V digunakan untuk ....",
+      "pilihan_jawaban": [
+        "A. memotong data",
+        "B. mencari teks",
+        "C. membatalkan perintah",
+        "D. mencetak",
+        "E. menempel hasil salinan"
+      ],
+      "kunci_jawaban": "E"
+    },
+    {
+      "id_soal": 32,
+      "teks_pertanyaan": "Shortcut Ctrl + S digunakan untuk ....",
+      "pilihan_jawaban": [
+        "A. membuka aplikasi",
+        "B. menyimpan dokumen",
+        "C. memilih semua",
+        "D. berpindah jendela",
+        "E. menutup program"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 33,
+      "teks_pertanyaan": "Shortcut Ctrl + Z memiliki fungsi ....",
+      "pilihan_jawaban": [
+        "A. mencetak dokumen",
+        "B. mengulang perintah",
+        "C. membatalkan perintah terakhir",
+        "D. menyalin teks",
+        "E. mencari kata"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 34,
+      "teks_pertanyaan": "Seorang siswa ingin mengerjakan tugas kelompok secara bersamaan dari rumah. Aplikasi yang paling tepat digunakan adalah ....",
+      "pilihan_jawaban": [
+        "A. Paint",
+        "B. Google Sheets",
+        "C. VLC",
+        "D. Calculator",
+        "E. Camera"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 35,
+      "teks_pertanyaan": "Urutan kerja sistem komputer yang benar adalah ....",
+      "pilihan_jawaban": [
+        "A. Output → Input → Proses → Penyimpanan",
+        "B. Input → Proses → Output → Penyimpanan",
+        "C. Penyimpanan → Output → Input → Proses",
+        "D. Proses → Input → Output → Penyimpanan",
+        "E. Input → Output → Penyimpanan → Proses"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 36,
+      "teks_pertanyaan": "Sekumpulan data yang disimpan dengan nama tertentu dan dapat dibuka atau digunakan kembali disebut ....",
+      "pilihan_jawaban": [
+        "A. Folder",
+        "B. File",
+        "C. Browser",
+        "D. Website",
+        "E. Server"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 37,
+      "teks_pertanyaan": "Fungsi utama folder dalam pengelolaan data digital adalah ....",
+      "pilihan_jawaban": [
+        "A. Menghubungkan komputer ke internet",
+        "B. Menjalankan sistem operasi",
+        "C. Menghapus semua data secara otomatis",
+        "D. Mempercepat koneksi internet",
+        "E. Mengelompokkan dan menyimpan file agar terorganisasi"
+      ],
+      "kunci_jawaban": "E"
+    },
+    {
+      "id_soal": 38,
+      "teks_pertanyaan": "Ekstensi file yang umumnya digunakan untuk dokumen Microsoft Word adalah ....",
+      "pilihan_jawaban": [
+        "A. .docx",
+        "B. .mp3",
+        "C. .jpg",
+        "D. .mp4",
+        "E. .exe"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 39,
+      "teks_pertanyaan": "Seorang siswa ingin menggandakan file tugas tanpa menghilangkan file aslinya. Perintah yang tepat adalah ....",
+      "pilihan_jawaban": [
+        "A. Cut dan Paste",
+        "B. Copy dan Paste",
+        "C. Delete dan Restore",
+        "D. Rename dan Delete",
+        "E. Upload dan Download"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 40,
+      "teks_pertanyaan": "Penyimpanan data yang menggunakan layanan internet dan memungkinkan file diakses dari berbagai perangkat disebut ....",
+      "pilihan_jawaban": [
+        "A. Penyimpanan lokal",
+        "B. Cloud storage",
+        "C. RAM",
+        "D. Cache",
+        "E. Recycle Bin"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 41,
+      "teks_pertanyaan": "Berikut ini yang merupakan contoh layanan cloud storage adalah ....",
+      "pilihan_jawaban": [
+        "A. Google Drive",
+        "B. Microsoft Paint",
+        "C. Calculator",
+        "D. Notepad",
+        "E. Windows Media Player"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 42,
+      "teks_pertanyaan": "Internet adalah ....",
+      "pilihan_jawaban": [
+        "A. Aplikasi untuk mengetik dokumen",
+        "B. Perangkat untuk menyimpan file",
+        "C. Jaringan komputer yang saling terhubung secara global",
+        "D. Sistem operasi pada smartphone",
+        "E. Program untuk membuat gambar"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 43,
+      "teks_pertanyaan": "Jaringan yang digunakan secara pribadi dalam lingkungan organisasi tertentu, seperti sekolah atau perusahaan, disebut ....",
+      "pilihan_jawaban": [
+        "A. Internet",
+        "B. Intranet",
+        "C. Browser",
+        "D. Search engine",
+        "E. Websit"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 44,
+      "teks_pertanyaan": "Berikut ini yang termasuk aplikasi browser adalah ....",
+      "pilihan_jawaban": [
+        "A. Google Search",
+        "B. Google Drive",
+        "C. Google Sheets",
+        "D. Google Chrome",
+        "E. Google Docs"
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 45,
+      "teks_pertanyaan": "Google Search merupakan contoh ....",
+      "pilihan_jawaban": [
+        "A. Sistem operasi",
+        "B. Browser",
+        "C. Search engine",
+        "D. Cloud storage",
+        "E. Perangkat keras"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 46,
+      "teks_pertanyaan": "Protokol yang digunakan untuk komunikasi antara browser dan server website serta dilengkapi enkripsi adalah ....",
+      "pilihan_jawaban": [
+        "A. FTP",
+        "B. HTML",
+        "C. HTTP",
+        "D. HTTPS",
+        "E. URL"
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 47,
+      "teks_pertanyaan": "Perhatikan alamat website berikut:<br>https://www.google.com<br>Bagian https menunjukkan ....",
+      "pilihan_jawaban": [
+        "A. Nama folder",
+        "B. Jenis file",
+        "C. Protokol komunikasi yang menggunakan enkripsi",
+        "D. Nama browser",
+        "E. Nama pengguna website"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 48,
+      "teks_pertanyaan": "Seorang siswa ingin mengambil file materi dari website dan menyimpannya ke smartphone. Kegiatan tersebut disebut ....",
+      "pilihan_jawaban": [
+        "A. Upload",
+        "B. Download",
+        "C. Bookmark",
+        "D. Refresh",
+        "E. History"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 49,
+      "teks_pertanyaan": "Saat membuka sebuah website, muncul peringatan bahwa koneksi tidak aman. Tindakan yang paling tepat adalah ....",
+      "pilihan_jawaban": [
+        "A. Tetap memasukkan kata sandi",
+        "B. Mengirimkan kode OTP kepada pemilik website",
+        "C. Mengabaikan peringatan tersebut",
+        "D. Memasukkan semua data pribadi agar dapat melanjutkan",
+        "E. Tidak melanjutkan akses dan memeriksa alamat website terlebih dahulu"
+      ],
+      "kunci_jawaban": "E"
+    },
+    {
+      "id_soal": 50,
+      "teks_pertanyaan": "Ekstensi file yang umumnya digunakan untuk dokumen Gambar adalah ....",
+      "pilihan_jawaban": [
+        "A. .mp3",
+        "B. .jpg",
+        "C. .mp4",
+        "D. .docx",
+        "E. .exe"
+      ],
+      "kunci_jawaban": "B"
+    }
+  ]
+}
