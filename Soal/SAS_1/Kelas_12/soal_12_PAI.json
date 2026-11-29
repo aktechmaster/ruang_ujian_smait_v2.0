@@ -1,0 +1,610 @@
+{
+  "metadata": {
+    "mata_pelajaran": "Pendidikan Agama Islam",
+    "jenis_ujian": "ASAS",
+    "jumlah_soal": 50,
+    "durasi_menit": 90
+  },
+  "bank_soal": [
+    {
+      "id_soal": 1,
+      "teks_pertanyaan": "Dalam sebuah kecelakaan, seorang korban mengalami luka berat dan membutuhkan pertolongan segera. Beberapa orang yang berada di lokasi memilih merekam kejadian untuk disebarkan di media sosial, sedangkan yang lain berusaha memberikan pertolongan dan menghubungi tenaga medis. Dalam perspektif Islam, tindakan memberikan pertolongan paling tepat didasarkan pada prinsip ...",
+      "pilihan_jawaban": [
+        "A. Menjaga kehormatan diri agar tidak terlibat dalam urusan orang lain yang berisiko.",
+        "B. Mengutamakan kepentingan pribadi karena setiap manusia bertanggung jawab atas keselamatan dirinya sendiri.",
+        "C. <i>Hifz an-nafs</i>, yaitu menjaga jiwa manusia yang menuntut upaya nyata menyelamatkan kehidupan dan mencegah bahaya.",
+        "D. Menjaga kebebasan individu karena pertolongan hanya wajib dilakukan jika diminta secara langsung.",
+        "E. Menghindari tindakan yang dapat menimbulkan konsekuensi hukum meskipun korban membutuhkan pertolongan."
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 2,
+      "teks_pertanyaan": "Allah berfirman dalam QS. Al-Baqarah: 155 bahwa manusia akan diuji dengan rasa takut, lapar, berkurangnya harta, jiwa, dan buah-buahan. Ayat ini menunjukkan bahwa …",
+      "pilihan_jawaban": [
+        "A. Musibah hanya terjadi pada orang berdosa.",
+        "B. Musibah adalah bentuk kasih sayang Allah untuk menguji kesabaran hamba-Nya.",
+        "C. Musibah tidak ada hubungannya dengan iman.",
+        "D. Musibah harus selalu dihindari dengan segala cara.",
+        "E. Musibah hanya untuk orang kafir."
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 3,
+      "teks_pertanyaan": "Seorang kepala sekolah menyusun kebijakan untuk mencegah perundungan, menyediakan layanan konseling, mengawasi keamanan lingkungan sekolah, dan membangun budaya saling menghargai. Kebijakan tersebut tidak hanya bertujuan menghindari cedera fisik, tetapi juga mencegah dampak serius terhadap kondisi psikologis peserta didik.<br>Jika dikaitkan dengan <i>maqashid syariah</i>, kebijakan tersebut paling tepat dipahami sebagai ...",
+      "pilihan_jawaban": [
+        "A. Pelaksanaan <i>hifz al-mal</i>, karena seluruh kebijakan bertujuan menghindari kerugian ekonomi sekolah.",
+        "B. Pelaksanaan <i>hifz ad-din</i>, karena segala bentuk aturan sekolah harus berorientasi pada ritual keagamaan.",
+        "C. Pelaksanaan <i>hifz al-aql</i> semata, sebab kesehatan psikologis tidak berkaitan dengan perlindungan kehidupan.",
+        "D. Pelaksanaan <i>hifz an-nafs</i> dalam cakupan luas, yakni melindungi kehidupan, keselamatan, dan kondisi manusia dari tindakan yang membahayakan.",
+        "E. Pelaksanaan <i>hifz an-nasl</i> semata, karena perundungan selalu berkaitan dengan persoalan keturunan."
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 4,
+      "teks_pertanyaan": "Di sebuah wilayah terjadi bencana yang menyebabkan sejumlah warga terjebak. Tim penyelamat membutuhkan bantuan masyarakat untuk mengumpulkan informasi lokasi korban, menyediakan kebutuhan darurat, dan mendukung proses evakuasi. Seorang warga sebenarnya mampu membantu, tetapi menolak dengan alasan bahwa menyelamatkan korban sepenuhnya merupakan tugas pemerintah. Analisis yang paling tepat menurut prinsip Islam adalah ...",
+      "pilihan_jawaban": [
+        "A. Penolakan tersebut benar karena tanggung jawab penyelamatan jiwa sepenuhnya berada pada aparat pemerintah.",
+        "B. Warga tidak memiliki tanggung jawab selama belum ada keputusan resmi dari lembaga keagamaan.",
+        "C. Keterlibatan masyarakat dalam penyelamatan kehidupan merupakan bentuk tanggung jawab sosial dan dapat menjadi kewajiban sesuai kemampuan serta kebutuhan situasi.",
+        "D. Membantu korban bencana hanya dianjurkan bagi orang yang memiliki kekayaan berlebih.",
+        "E. Masyarakat cukup mendoakan korban karena tindakan nyata tidak termasuk bagian dari ibadah."
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 5,
+      "teks_pertanyaan": "Dalam suatu diskusi, seorang peserta berpendapat bahwa larangan membunuh dalam Islam hanya berlaku terhadap orang Islam, sebab hubungan keimanan merupakan dasar utama perlindungan jiwa.<br>Tanggapan paling tepat berdasarkan pemahaman QS. Al-Maidah ayat 32 adalah ...",
+      "pilihan_jawaban": [
+        "A. Benar, sebab perlindungan kehidupan hanya berlaku bagi orang yang memiliki kesamaan agama.",
+        "B. Benar, karena ayat tersebut tidak membahas nilai kehidupan manusia secara universal.",
+        "C. Kurang tepat, karena prinsip penghormatan terhadap kehidupan manusia menunjukkan nilai kemanusiaan yang luas, meskipun pembahasan hukum memiliki ketentuan dan konteks tersendiri.",
+        "D. Kurang tepat, sebab semua tindakan terhadap manusia dibolehkan selama dilakukan untuk kepentingan mayoritas.",
+        "E. Benar, sebab keselamatan manusia ditentukan oleh status sosial dan kontribusinya kepada masyarakat."
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 6,
+      "teks_pertanyaan": "Dalam suatu keadaan darurat, terdapat beberapa korban yang membutuhkan pertolongan. Tim penyelamat harus menentukan prioritas tindakan berdasarkan tingkat kegawatan, kemungkinan manfaat pertolongan, ketersediaan sumber daya, dan keselamatan petugas.<br>Prinsip pengambilan keputusan yang paling sesuai dengan nilai Islam adalah ...",
+      "pilihan_jawaban": [
+        "A. Menolong korban yang paling dekat dengan petugas tanpa mempertimbangkan kondisi korban lainnya.",
+        "B. Mendahulukan korban yang memiliki kedudukan sosial tinggi agar dampak penyelamatan lebih besar.",
+        "C. Memberikan pertolongan berdasarkan penilaian kebutuhan medis dan kondisi objektif, dengan mempertimbangkan keselamatan serta kemampuan penolong.",
+        "D. Mengutamakan korban yang meminta pertolongan paling keras karena menunjukkan tingkat kebutuhan tertinggi.",
+        "E. Menunggu seluruh informasi lengkap sebelum melakukan tindakan apa pun agar tidak terjadi kesalahan."
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 7,
+      "teks_pertanyaan": "Islam melarang tindakan yang menghilangkan nyawa tanpa alasan yang dibenarkan. Larangan tersebut tidak hanya berkaitan dengan korban secara individual, tetapi juga memiliki dampak terhadap tatanan masyarakat.<br>Penalaran yang paling kuat dalam menjelaskan hubungan tersebut adalah ...",
+      "pilihan_jawaban": [
+        "A. Pembunuhan hanya berdampak pada keluarga korban sehingga masyarakat tidak perlu terlibat dalam pencegahannya.",
+        "B. Hilangnya satu nyawa dapat merusak rasa aman, kepercayaan sosial, dan penghormatan terhadap martabat manusia, sehingga ancamannya meluas pada kehidupan masyarakat.",
+        "C. Larangan membunuh bertujuan mempertahankan stabilitas ekonomi, bukan menjaga nilai kehidupan.",
+        "D. Pembunuhan menjadi persoalan sosial hanya jika dilakukan di tempat umum dan diketahui banyak orang.",
+        "E. Perlindungan jiwa merupakan aturan administratif yang tidak berkaitan dengan moralitas individu."
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 8,
+      "teks_pertanyaan": "Seorang kelompok menyebarkan narasi bahwa tindakan kekerasan terhadap orang yang berbeda pendapat merupakan bentuk perjuangan agama. Mereka menggunakan istilah <i>jihad</i> untuk membenarkan tindakan yang menimbulkan korban dan ketakutan masyarakat.<br>Sikap kritis yang paling tepat berdasarkan ajaran Islam adalah ...",
+      "pilihan_jawaban": [
+        "A. Menerima narasi tersebut karena setiap perjuangan yang mengatasnamakan agama pasti memiliki legitimasi.",
+        "B. Menolak semua konsep <i>jihad</i> karena istilah tersebut selalu identik dengan kekerasan.",
+        "C. Mengkaji tindakan tersebut berdasarkan prinsip syariat, otoritas yang sah, keadilan, larangan melampaui batas, serta perlindungan jiwa; tidak menerima kekerasan sebagai pembenaran hanya karena membawa nama agama.",
+        "D. Membenarkan tindakan tersebut apabila kelompok pelaku merasa memiliki tujuan moral yang kuat.",
+        "E. Menganggap tindakan kekerasan dapat dibenarkan apabila dilakukan terhadap orang yang berbeda pandangan."
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 9,
+      "teks_pertanyaan": "Dalam kaidah fikih dikenal prinsip:<br><bdi>لَا ضَرَرَ وَلَا ضِرَارَ</bdi><br>“Tidak boleh menimbulkan bahaya dan tidak boleh membalas bahaya dengan bahaya.”<br>Penerapan kaidah tersebut paling tepat ditunjukkan oleh ...",
+      "pilihan_jawaban": [
+        "A. Membiarkan tindakan yang berbahaya selama pelaku tidak bermaksud menyakiti orang lain.",
+        "B. Membalas tindakan merugikan dengan tindakan yang sama agar tercipta keseimbangan.",
+        "C. Menghindari tindakan yang membahayakan orang lain, menghilangkan risiko yang dapat dicegah, serta tidak melakukan tindakan balasan yang menimbulkan kerusakan baru.",
+        "D. Menolak semua aktivitas yang memiliki risiko, meskipun bermanfaat bagi masyarakat.",
+        "E. Mengutamakan kebebasan bertindak tanpa mempertimbangkan dampaknya terhadap keselamatan orang lain."
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 10,
+      "teks_pertanyaan": "Sebuah komunitas menghadapi berbagai persoalan: kecelakaan lalu lintas, perundungan, penyebaran informasi yang memicu konflik, kurangnya kepedulian terhadap orang sakit, dan perilaku yang mengabaikan keselamatan orang lain. Pengurus komunitas ingin membangun program berdasarkan nilai <i>hifz an-nafs</i>.<br>Program yang paling komprehensif dan mencerminkan pemahaman mendalam terhadap prinsip tersebut adalah ...",
+      "pilihan_jawaban": [
+        "A. Membuat aturan tertulis tentang larangan kekerasan tanpa melibatkan masyarakat dalam pelaksanaannya.",
+        "B. Memusatkan program pada bantuan materi kepada korban, tanpa melakukan edukasi atau pencegahan.",
+        "C. Mengadakan kegiatan keagamaan rutin, tetapi mengabaikan persoalan keselamatan dan kepedulian sosial.",
+        "D. Menyusun program edukasi, pencegahan risiko, bantuan kepada korban, peningkatan kepedulian, penegakan aturan, dan pembentukan budaya menghargai kehidupan secara berkelanjutan.",
+        "E. Menyerahkan seluruh persoalan keselamatan kepada aparat agar komunitas tidak terlibat dalam tanggung jawab sosial."
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 11,
+      "teks_pertanyaan": "Dalam ajaran Islam, menaati pemerintah merupakan salah satu bentuk pengamalan iman. Hal ini didasarkan pada QS. An-Nisa ayat 59 yang memerintahkan orang beriman untuk menaati Allah, Rasul, dan <i>ulil amri</i>. Makna <i>ulil amri</i> dalam ayat tersebut adalah ...",
+      "pilihan_jawaban": [
+        "A. Setiap orang yang memiliki kekayaan dan pengaruh dalam masyarakat.",
+        "B. Pemimpin atau pihak yang memiliki kewenangan mengatur urusan umat dan masyarakat.",
+        "C. Orang yang memiliki kedudukan tinggi dalam bidang ekonomi.",
+        "D. Seluruh masyarakat yang memiliki hak untuk membuat peraturan sendiri.",
+        "E. Orang yang hanya bertugas mengurus kegiatan keagamaan."
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 12,
+      "teks_pertanyaan": "Setiap manusia menginginkan hidup yang bahagia dan berarti. Namun, Islam mengajarkan bahwa kebahagiaan sejati bukan hanya diukur dari banyaknya harta atau kedudukan, melainkan dari seberapa besar manusia mampu mendekatkan diri kepada Allah dan menebar manfaat bagi sesama. Oleh karena itu, kehidupan yang bermakna menurut Islam adalah …",
+      "pilihan_jawaban": [
+        "A. Hidup dengan mencari kesenangan dunia semata.",
+        "B. Hidup dengan menumpuk harta tanpa peduli orang lain.",
+        "C. Hidup dengan mendekat kepada Allah dan memberi manfaat bagi orang lain.",
+        "D. Hidup hanya mengejar jabatan dan kekuasaan.",
+        "E. Hidup yang penuh kesombongan dan kebanggaan diri."
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 13,
+      "teks_pertanyaan": "Orang yang hidupnya bermakna akan selalu memiliki tujuan mulia dalam hidupnya. Seorang pelajar yang ingin hidupnya bermakna tentu tidak hanya belajar untuk dirinya sendiri, melainkan juga …",
+      "pilihan_jawaban": [
+        "A. Belajar agar bisa menguasai teman-temannya.",
+        "B. Belajar untuk membanggakan dirinya saja.",
+        "C. Belajar dengan niat agar ilmunya bermanfaat bagi keluarga, bangsa, dan agama.",
+        "D. Belajar hanya untuk mendapatkan nilai tinggi semata.",
+        "E. Belajar agar bisa lebih populer di sekolah."
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 14,
+      "teks_pertanyaan": "Kehidupan bermakna tidak dapat dipisahkan dari sikap syukur dan sabar. Orang yang sabar dalam ujian dan syukur dalam nikmat akan menjalani hidup dengan lebih tenang dan penuh makna, karena …",
+      "pilihan_jawaban": [
+        "A. Ia tahu bahwa semua yang terjadi hanya kebetulan.",
+        "B. Ia meyakini bahwa semua berasal dari Allah dan akan kembali kepada-Nya.",
+        "C. Ia tidak peduli dengan segala nikmat yang diterima.",
+        "D. Ia tidak percaya bahwa ujian hidup adalah bagian dari takdir.",
+        "E. Ia menganggap bahwa hidup hanya sekadar permainan."
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 15,
+      "teks_pertanyaan": "Dalam Islam, kehidupan bermakna bukan hanya dinilai dari kesuksesan pribadi, melainkan juga dari kontribusi untuk kebaikan masyarakat. Seorang muslim yang berhasil dalam hidupnya adalah yang …",
+      "pilihan_jawaban": [
+        "A. Hidup hanya untuk kepentingan keluarga sendiri.",
+        "B. Menjadi kaya namun enggan berbagi.",
+        "C. Memberi manfaat seluas-luasnya bagi lingkungan sekitar.",
+        "D. Menganggap diri paling benar dibanding orang lain.",
+        "E. Hidup menyendiri tanpa peduli keadaan sekitar."
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 16,
+      "teks_pertanyaan": "Orang yang mengisi hidup dengan amal saleh dan ibadah akan merasakan hidupnya penuh arti. Salah satu wujud nyata kehidupan bermakna dalam keseharian adalah …",
+      "pilihan_jawaban": [
+        "A. Membantu orang lain yang kesusahan meski dengan kemampuan terbatas.",
+        "B. Membiarkan tetangga kelaparan karena merasa tidak bertanggung jawab.",
+        "C. Hanya beribadah tanpa peduli keadaan sosial.",
+        "D. Menumpuk harta agar dihormati orang lain.",
+        "E. Menyombongkan diri karena banyak amal."
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 17,
+      "teks_pertanyaan": "Kehidupan bermakna lahir dari kesadaran bahwa hidup ini hanya sementara dan akan dipertanggungjawabkan di akhirat. Dengan keyakinan ini, seorang muslim akan …",
+      "pilihan_jawaban": [
+        "A. Hidup semaunya tanpa aturan.",
+        "B. Mengisi hidup dengan perbuatan baik dan menjauhi larangan Allah.",
+        "C. Lebih mementingkan dunia daripada akhirat.",
+        "D. Merasa hidup tidak punya arti.",
+        "E. Tidak peduli dengan perintah agama."
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 18,
+      "teks_pertanyaan": "Salah satu indikator kehidupan yang bermakna adalah kemampuan menjaga hubungan baik dengan sesama manusia. Hal ini dalam Islam disebut …",
+      "pilihan_jawaban": [
+        "A. Silaturahmi yang mempererat persaudaraan.",
+        "B. Hidup menyendiri agar tidak terganggu orang lain.",
+        "C. Menjauhi semua orang demi ketenangan diri.",
+        "D. Hanya bergaul dengan orang kaya saja.",
+        "E. Menyendiri tanpa peduli sosial."
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 19,
+      "teks_pertanyaan": "Rasulullah SAW bersabda bahwa sebaik-baik manusia adalah yang paling bermanfaat bagi manusia lainnya. Hal ini berarti …",
+      "pilihan_jawaban": [
+        "A. Kehidupan bermakna hanya untuk orang kaya.",
+        "B. Kehidupan bermakna diukur dari popularitas.",
+        "C. Kehidupan bermakna ditandai dengan memberi manfaat bagi orang lain.",
+        "D. Kehidupan bermakna hanya dicapai dengan banyak ibadah pribadi.",
+        "E. Kehidupan bermakna hanya untuk para ulama."
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 20,
+      "teks_pertanyaan": "Orang yang hidupnya bermakna akan menjalani setiap aktivitasnya dengan niat ibadah. Contohnya, seorang pelajar yang belajar dengan sungguh-sungguh bukan hanya untuk meraih nilai tinggi, melainkan …",
+      "pilihan_jawaban": [
+        "A. Agar bisa menyaingi teman-temannya.",
+        "B. Agar dapat penghargaan dari sekolah.",
+        "C. Agar ilmu yang dimiliki dapat bermanfaat untuk kebaikan umat.",
+        "D. Agar lebih terkenal di lingkungan sekolah.",
+        "E. Agar terlihat pintar di hadapan guru."
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 21,
+      "teks_pertanyaan": "Hidup bermakna juga tampak pada cara seseorang menghadapi kesulitan. Orang yang mengisi hidup dengan kesabaran ketika diuji akan …",
+      "pilihan_jawaban": [
+        "A. Mudah putus asa.",
+        "B. Menyalahkan keadaan.",
+        "C. Menjadi pribadi yang lebih tegar dan kuat imannya.",
+        "D. Menjadi orang yang rendah diri dan minder.",
+        "E. Menganggap hidupnya sia-sia."
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 22,
+      "teks_pertanyaan": "Kehidupan bermakna adalah kehidupan yang dipenuhi dengan nilai ibadah. Hal ini sesuai dengan tujuan penciptaan manusia dalam QS. Adz-Dzariyat: 56, yaitu …",
+      "pilihan_jawaban": [
+        "A. Manusia diciptakan untuk hidup sesuka hati.",
+        "B. Manusia diciptakan hanya untuk mengejar dunia.",
+        "C. Manusia diciptakan untuk beribadah kepada Allah.",
+        "D. Manusia diciptakan agar berkuasa di bumi.",
+        "E. Manusia diciptakan untuk mencari kebahagiaan duniawi."
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 23,
+      "teks_pertanyaan": "Islam mengajarkan umatnya untuk saling menolong dalam kebaikan sebagaimana terkandung dalam QS. Al-Maidah ayat 2. Prinsip utama yang terkandung dalam ayat tersebut adalah ...",
+      "pilihan_jawaban": [
+        "A. Menolong siapa saja tanpa mempertimbangkan tujuan perbuatannya.",
+        "B. Membantu orang lain hanya apabila mendapatkan keuntungan.",
+        "C. Bekerja sama dalam kebaikan dan ketakwaan serta menjauhi kerja sama dalam dosa dan permusuhan.",
+        "D. Mengutamakan kepentingan kelompok sendiri dibandingkan kepentingan masyarakat.",
+        "E. Menyerahkan seluruh urusan kebaikan kepada pemimpin agama."
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 24,
+      "teks_pertanyaan": "Perhatikan perilaku berikut!<br>1. Mematuhi peraturan lalu lintas.<br>2. Membayar pajak sesuai ketentuan.<br>3. Menyebarkan berita bohong tentang kebijakan pemerintah.<br>4. Menjaga fasilitas umum.<br>5. Melanggar aturan karena tidak diawasi petugas.<br>Perilaku yang mencerminkan ketaatan kepada pemerintah ditunjukkan oleh nomor ...",
+      "pilihan_jawaban": [
+        "A. 1, 2, dan 3.",
+        "B. 1, 2, dan 4.",
+        "C. 1, 3, dan 5.",
+        "D. 2, 3, dan 5.",
+        "E. 3, 4, dan 5."
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 25,
+      "teks_pertanyaan": "Ketaatan kepada pemerintah dalam Islam memiliki batasan tertentu. Seorang muslim tidak diperbolehkan menaati perintah pemimpin apabila perintah tersebut ...",
+      "pilihan_jawaban": [
+        "A. Mengharuskan masyarakat membayar pajak sesuai ketentuan.",
+        "B. Mengatur ketertiban dan keamanan lingkungan.",
+        "C. Mengajak masyarakat menjaga kebersihan fasilitas umum.",
+        "D. Bertentangan dengan perintah Allah dan mengandung kemaksiatan.",
+        "E. Mengharuskan masyarakat menaati peraturan lalu lintas."
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 26,
+      "teks_pertanyaan": "Islam memandang pernikahan bukan sekadar hubungan antara laki-laki dan perempuan, melainkan ikatan yang memiliki tujuan ibadah, menjaga kehormatan, dan membangun keluarga <i>sakinah</i>. Hal ini sesuai dengan QS. Ar-Rum ayat 21 yang menjelaskan bahwa Allah menciptakan pasangan agar manusia memperoleh ketenteraman serta kasih sayang. Tiga konsep utama yang terkandung dalam ayat tersebut adalah ...",
+      "pilihan_jawaban": [
+        "A. <i>Mahabbah</i>, <i>ukhuwah</i>, dan <i>tawakal</i>.",
+        "B. <i>Sakinah</i>, <i>mawaddah</i>, dan <i>rahmah</i>.",
+        "C. <i>Iffah</i>, <i>zuhud</i>, dan <i>qanaah</i>.",
+        "D. <i>Amanah</i>, <i>istiqamah</i>, dan <i>syaja'ah</i>.",
+        "E. <i>Taaruf</i>, <i>tafahum</i>, dan <i>takaful</i>."
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 27,
+      "teks_pertanyaan": "Dalam sebuah akad pernikahan, terdapat calon suami, calon istri, wali, dua orang saksi, dan ijab kabul. Berdasarkan ketentuan fikih <i>munakahat</i>, unsur-unsur tersebut merupakan ...",
+      "pilihan_jawaban": [
+        "A. Syarat administratif pernikahan yang dapat digantikan oleh surat keterangan.",
+        "B. Rukun nikah yang harus dipenuhi agar akad pernikahan sah menurut ketentuan fikih.",
+        "C. Ketentuan tambahan yang hanya berlaku dalam pernikahan masyarakat Arab.",
+        "D. Tradisi pernikahan yang tidak memiliki dasar hukum dalam Islam.",
+        "E. Persyaratan yang dapat dihilangkan apabila kedua calon mempelai saling mencintai."
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 28,
+      "teks_pertanyaan": "Dalam sebuah akad pernikahan, terdapat calon suami, calon istri, wali, dua orang saksi, dan ijab kabul. Berdasarkan ketentuan fikih <i>munakahat</i>, unsur-unsur tersebut merupakan ...",
+      "pilihan_jawaban": [
+        "A. Syarat administratif pernikahan yang dapat digantikan oleh surat keterangan.",
+        "B. Rukun nikah yang harus dipenuhi agar akad pernikahan sah menurut ketentuan fikih.",
+        "C. Ketentuan tambahan yang hanya berlaku dalam pernikahan masyarakat Arab.",
+        "D. Tradisi pernikahan yang tidak memiliki dasar hukum dalam Islam.",
+        "E. Persyaratan yang dapat dihilangkan apabila kedua calon mempelai saling mencintai."
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 29,
+      "teks_pertanyaan": "Seorang laki-laki hendak menikahi seorang perempuan. Namun, setelah dilakukan penelusuran, ternyata perempuan tersebut merupakan saudara sepersusuan dengannya. Meskipun keduanya tidak memiliki hubungan darah dan tidak mengetahui hubungan tersebut sebelumnya, pernikahan mereka dilarang dalam Islam. Larangan tersebut didasarkan pada ...",
+      "pilihan_jawaban": [
+        "A. Hubungan <i>mushaharah</i> yang mengharamkan pernikahan dengan keluarga pasangan.",
+        "B. Hubungan nasab yang mengharamkan pernikahan dengan keturunan langsung.",
+        "C. Hubungan <i>radha'ah</i> yang menimbulkan hubungan mahram karena persusuan.",
+        "D. Hubungan perwalian yang membatasi hak seseorang untuk menikah.",
+        "E. Hubungan sosial yang tidak sesuai dengan kebiasaan masyarakat."
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 30,
+      "teks_pertanyaan": "Perhatikan beberapa keadaan berikut!<br>1. Seorang laki-laki menikahi ibu kandungnya.<br>2. Seorang laki-laki menikahi saudara perempuan istrinya ketika istrinya masih menjadi istrinya.<br>3. Seorang laki-laki menikahi mantan istrinya yang telah ditalak tiga sebelum terpenuhi ketentuan syariat untuk menikah kembali.<br>4. Seorang laki-laki menikahi perempuan yang sedang menjalani masa idah.<br>5. Seorang laki-laki menikahi perempuan yang tidak memiliki hubungan mahram dengannya dan memenuhi persyaratan pernikahan.<br>Berdasarkan ketentuan larangan pernikahan dalam Islam, keadaan yang termasuk larangan sementara (<i>mahram muaqqat</i>) adalah ...",
+      "pilihan_jawaban": [
+        "A. 1, 2, dan 3.",
+        "B. 1, 3, dan 5.",
+        "C. 2, 3, dan 4.",
+        "D. 1, 2, dan 4.",
+        "E. 2, 4, dan 5."
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 31,
+      "teks_pertanyaan": "Dalam Islam, hukum menikah dapat berbeda antara satu orang dengan orang lain bergantung pada kondisi dan kemampuannya. Seseorang memiliki kemampuan finansial, fisik, dan mental untuk menikah serta khawatir terjerumus dalam perbuatan zina apabila tidak segera menikah. Berdasarkan kondisi tersebut, hukum menikah baginya adalah ...",
+      "pilihan_jawaban": [
+        "A. Mubah, karena menikah sepenuhnya merupakan pilihan pribadi.",
+        "B. Makruh, karena kekhawatiran melakukan zina belum tentu menjadi kenyataan.",
+        "C. Sunnah, karena menikah hanya dianjurkan bagi orang yang mampu.",
+        "D. Wajib, karena terdapat kekhawatiran kuat terjerumus dalam perbuatan zina dan ia mampu memenuhi hak-hak pernikahan.",
+        "E. Haram, karena menikah dalam keadaan memiliki dorongan biologis yang kuat tidak diperbolehkan."
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 32,
+      "teks_pertanyaan": "Dalam sebuah pernikahan, seorang wali menikahkan putrinya dengan seorang laki-laki yang memenuhi syarat. Akan tetapi, akad tersebut hanya disaksikan oleh satu orang saksi. Berdasarkan ketentuan fikih pernikahan yang mensyaratkan dua orang saksi, bagaimana kedudukan akad tersebut?",
+      "pilihan_jawaban": [
+        "A. Sah karena wali telah memberikan persetujuan.",
+        "B. Sah karena calon suami dan calon istri telah menyepakati pernikahan.",
+        "C. Tidak memenuhi ketentuan rukun nikah karena jumlah saksi tidak mencukupi.",
+        "D. Sah apabila mahar yang diberikan bernilai tinggi.",
+        "E. Sah apabila akad dilakukan di hadapan masyarakat umum."
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 33,
+      "teks_pertanyaan": "Mahar merupakan salah satu hak istri yang wajib diberikan oleh suami dalam pernikahan. Dalam suatu pernikahan, calon suami dan calon istri sepakat menggunakan sejumlah uang sebagai mahar. Namun, setelah akad berlangsung, suami belum menyerahkan mahar tersebut. Pernyataan yang paling tepat adalah ...",
+      "pilihan_jawaban": [
+        "A. Istri kehilangan hak atas mahar apabila tidak menagihnya setelah akad.",
+        "B. Mahar hanya merupakan simbol adat sehingga tidak memiliki konsekuensi hukum.",
+        "C. Mahar merupakan hak istri yang wajib dipenuhi suami, tetapi penyerahannya dapat ditangguhkan berdasarkan kesepakatan dan ketentuan syariat.",
+        "D. Mahar wajib diberikan oleh wali perempuan, bukan oleh suami.",
+        "E. Pernikahan otomatis batal karena mahar harus diserahkan sebelum akad."
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 34,
+      "teks_pertanyaan": "QS. An-Nisa ayat 3 menjelaskan kebolehan menikahi perempuan lebih dari satu dengan ketentuan mampu berlaku adil. Apabila seorang laki-laki khawatir tidak mampu berlaku adil, maka Al-Qur'an memberikan petunjuk agar ...",
+      "pilihan_jawaban": [
+        "A. Tetap menikahi lebih dari satu perempuan selama memiliki kemampuan ekonomi.",
+        "B. Menikahi sebanyak mungkin perempuan selama memperoleh persetujuan keluarga.",
+        "C. Mengutamakan pernikahan dengan lebih dari satu istri untuk memperluas keturunan.",
+        "D. Menikahi satu perempuan saja karena hal tersebut lebih dekat kepada tindakan tidak berbuat zalim.",
+        "E. Menunda pernikahan sampai mampu memberikan seluruh keinginan calon istri."
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 35,
+      "teks_pertanyaan": "Dalam kehidupan rumah tangga, suami dan istri memiliki hak serta kewajiban yang harus dijalankan secara seimbang. Salah satu prinsip yang ditekankan dalam QS. An-Nisa ayat 19 adalah <i>mu'asyarah bil ma'ruf</i>. Makna prinsip tersebut adalah ...",
+      "pilihan_jawaban": [
+        "A. Suami memiliki kewenangan mutlak untuk menentukan seluruh keputusan keluarga tanpa mempertimbangkan istri.",
+        "B. Istri wajib memenuhi semua keinginan suami tanpa memperhatikan hak-haknya sendiri.",
+        "C. Suami dan istri harus membangun hubungan rumah tangga berdasarkan perlakuan yang baik, penghormatan, dan tanggung jawab.",
+        "D. Kehidupan rumah tangga harus mengutamakan kepentingan ekonomi dibandingkan kasih sayang.",
+        "E. Perselisihan rumah tangga harus diselesaikan dengan mengutamakan kepentingan salah satu pihak."
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 36,
+      "teks_pertanyaan": "Sebuah keluarga mengalami konflik berkepanjangan akibat kurangnya komunikasi, tidak terpenuhinya hak dan kewajiban, serta hilangnya rasa saling menghargai. Dalam perspektif tujuan pernikahan Islam, upaya paling tepat untuk memperbaiki kondisi tersebut adalah ...",
+      "pilihan_jawaban": [
+        "A. Mempertahankan hubungan rumah tangga tanpa melakukan perubahan karena perceraian selalu menjadi satu-satunya persoalan.",
+        "B. Menyerahkan seluruh tanggung jawab penyelesaian konflik kepada salah satu pasangan.",
+        "C. Mengutamakan pemenuhan kebutuhan materi karena kebahagiaan rumah tangga hanya ditentukan oleh ekonomi.",
+        "D. Membangun komunikasi yang baik, menjalankan hak dan kewajiban, saling memaafkan, serta menghidupkan kembali nilai <i>sakinah</i>, <i>mawaddah</i>, dan <i>rahmah</i>.",
+        "E. Menghindari pembicaraan tentang konflik agar permasalahan tidak semakin diketahui keluarga besar."
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 37,
+      "teks_pertanyaan": "Islam mengajarkan umatnya untuk menjaga hubungan baik dengan sesama manusia. Salah satu bentuk pengamalan ajaran tersebut adalah menjalin silaturahim. Makna silaturahim yang paling tepat adalah ...",
+      "pilihan_jawaban": [
+        "A. Menjalin hubungan sosial hanya dengan orang yang memiliki kesamaan status ekonomi.",
+        "B. Mempererat hubungan kasih sayang dan persaudaraan, khususnya dengan keluarga dan kerabat.",
+        "C. Mengunjungi orang lain hanya ketika membutuhkan bantuan.",
+        "D. Menjalin hubungan dengan orang lain untuk memperoleh keuntungan pribadi.",
+        "E. Menghindari hubungan dengan orang yang memiliki perbedaan pendapat."
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 38,
+      "teks_pertanyaan": "Islam mengajarkan umatnya untuk menjaga hubungan baik dengan sesama manusia. Salah satu bentuk pengamalan ajaran tersebut adalah menjalin silaturahim. Makna silaturahim yang paling tepat adalah ...",
+      "pilihan_jawaban": [
+        "A. Menjalin hubungan sosial hanya dengan orang yang memiliki kesamaan status ekonomi.",
+        "B. Mempererat hubungan kasih sayang dan persaudaraan, khususnya dengan keluarga dan kerabat.",
+        "C. Mengunjungi orang lain hanya ketika membutuhkan bantuan.",
+        "D. Menjalin hubungan dengan orang lain untuk memperoleh keuntungan pribadi.",
+        "E. Menghindari hubungan dengan orang yang memiliki perbedaan pendapat."
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 39,
+      "teks_pertanyaan": "Rasulullah SAW menjelaskan bahwa orang yang beriman kepada Allah dan hari akhir hendaknya memuliakan tetangganya. Pesan utama hadis tersebut adalah ...",
+      "pilihan_jawaban": [
+        "A. Memuliakan tetangga hanya diwajibkan apabila tetangga memiliki hubungan keluarga.",
+        "B. Hubungan dengan tetangga tidak memiliki kaitan dengan kualitas keimanan seseorang.",
+        "C. Memuliakan tetangga merupakan salah satu bentuk nyata pengamalan iman dalam kehidupan sosial.",
+        "D. Memuliakan tetangga hanya dilakukan dengan memberikan hadiah yang mahal.",
+        "E. Hak tetangga hanya berlaku bagi orang yang memiliki agama yang sama."
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 40,
+      "teks_pertanyaan": "Perhatikan beberapa perilaku berikut!<br>1. Mengucapkan salam ketika bertemu tetangga.<br>2. Memutar musik dengan suara keras hingga mengganggu tetangga.<br>3. Membantu tetangga yang sedang mengalami kesulitan.<br>4. Menyebarkan kekurangan tetangga kepada orang lain.<br>5. Menjaga kebersihan lingkungan bersama.<br>Perilaku yang mencerminkan adab bertetangga ditunjukkan oleh nomor ...",
+      "pilihan_jawaban": [
+        "A. 1, 2, dan 3.",
+        "B. 1, 3, dan 5.",
+        "C. 2, 3, dan 4.",
+        "D. 2, 4, dan 5.",
+        "E. 1, 4, dan 5."
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 41,
+      "teks_pertanyaan": "Kemajuan ilmu pengetahuan pada masa Dinasti Abbasiyah mencapai puncaknya, terutama pada masa Khalifah Harun ar-Rasyid dan Al-Ma’mun. Salah satu lembaga penting yang menjadi pusat penerjemahan dan pengembangan ilmu pengetahuan di Baghdad adalah ....",
+      "pilihan_jawaban": [
+        "A. Dar al-Arqam",
+        "B. Baitul Hikmah",
+        "C. Al-Azhar",
+        "D. Nizamiyah",
+        "E. Darun Nadwah"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 42,
+      "teks_pertanyaan": "Peradaban Islam di Andalusia memberikan pengaruh besar terhadap perkembangan ilmu pengetahuan di Eropa. Kota yang dikenal sebagai pusat ilmu pengetahuan, kebudayaan, dan perpustakaan pada masa kejayaan Islam di Andalusia adalah ....",
+      "pilihan_jawaban": [
+        "A. Damaskus",
+        "B. Kairo",
+        "C. Cordoba",
+        "D. Baghdad",
+        "E. Samarkand"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 43,
+      "teks_pertanyaan": "Salah satu faktor yang mendorong kemajuan peradaban Islam pada masa klasik adalah keterbukaan umat Islam dalam menyerap dan mengembangkan ilmu dari berbagai bangsa. Sikap tersebut tampak dalam kegiatan ....",
+      "pilihan_jawaban": [
+        "A. Menolak seluruh pemikiran dari luar wilayah Islam",
+        "B. Membatasi ilmu pengetahuan hanya pada bidang agama",
+        "C. Menerjemahkan dan mengkaji karya-karya ilmiah dari Yunani, Persia, dan India",
+        "D. Menghentikan penelitian setelah ilmu fikih berkembang",
+        "E. Melarang penggunaan ilmu untuk kepentingan masyarakat"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 44,
+      "teks_pertanyaan": "Tokoh Muslim yang dikenal sebagai perintis ilmu aljabar melalui karyanya <i>Al-Jabr wa al-Muqabalah</i> adalah ....",
+      "pilihan_jawaban": [
+        "A. Ibnu Sina",
+        "B. Al-Khawarizmi",
+        "C. Ibnu Rusyd",
+        "D. Al-Farabi",
+        "E. Jabir bin Hayyan"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 45,
+      "teks_pertanyaan": "Dinasti Utsmani (Ottoman) berkembang menjadi salah satu kekuatan besar dunia Islam. Peristiwa penting yang menandai berakhirnya Kekaisaran Bizantium dan memperkuat posisi Utsmani terjadi pada tahun 1453, yaitu ....",
+      "pilihan_jawaban": [
+        "A. Penaklukan Konstantinopel oleh Sultan Muhammad Al-Fatih",
+        "B. Pendirian Dinasti Abbasiyah oleh Abu al-Abbas",
+        "C. Pemindahan ibu kota ke Kairo oleh Salahuddin Al-Ayyubi",
+        "D. Penaklukan Andalusia oleh Tariq bin Ziyad",
+        "E. Pembangunan Baitul Hikmah oleh Al-Ma’mun"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 46,
+      "teks_pertanyaan": "Kerajaan Mughal di India mencapai masa kejayaan dalam bidang pemerintahan, ekonomi, seni, dan arsitektur terutama pada masa pemerintahan ....",
+      "pilihan_jawaban": [
+        "A. Babur",
+        "B. Humayun",
+        "C. Akbar",
+        "D. Aurangzeb",
+        "E. Bahadur Syah II"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 47,
+      "teks_pertanyaan": "Bangunan Taj Mahal merupakan salah satu warisan arsitektur peradaban Islam di India. Bangunan tersebut didirikan atas perintah ....",
+      "pilihan_jawaban": [
+        "A. Sultan Akbar",
+        "B. Sultan Babur",
+        "C. Sultan Aurangzeb",
+        "D. Syah Jahan",
+        "E. Humayun"
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 48,
+      "teks_pertanyaan": "Dinasti Safawi memiliki peran penting dalam sejarah peradaban Islam di Persia. Dinasti ini menjadikan mazhab Syiah Itsna Asyariyah sebagai mazhab resmi negara. Tokoh yang dikenal sebagai pendiri Dinasti Safawi adalah ....",
+      "pilihan_jawaban": [
+        "A. Ismail I",
+        "B. Abbas I",
+        "C. Nadir Syah",
+        "D. Tahmasp I",
+        "E. Sulaiman I"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 49,
+      "teks_pertanyaan": "Salah satu kontribusi peradaban Islam terhadap dunia adalah berkembangnya rumah sakit, pendidikan kedokteran, dan kajian farmasi. Tokoh Muslim yang terkenal melalui karya kedokterannya <i>Al-Qanun fi al-Tibb</i> adalah ....",
+      "pilihan_jawaban": [
+        "A. Al-Biruni",
+        "B. Ibnu Sina",
+        "C. Al-Kindi",
+        "D. Al-Ghazali",
+        "E. Ibnu Khaldun"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 50,
+      "teks_pertanyaan": "Kemunduran sejumlah pusat peradaban Islam dipengaruhi oleh berbagai faktor internal dan eksternal. Sikap yang paling tepat untuk mengambil pelajaran dari sejarah tersebut adalah ....",
+      "pilihan_jawaban": [
+        "A. Menganggap kemajuan peradaban hanya ditentukan oleh kekuatan militer",
+        "B. Menolak perkembangan ilmu pengetahuan modern",
+        "C. Membangun persatuan, mengembangkan ilmu, dan memperkuat etos kerja serta keadilan",
+        "D. Membatasi pendidikan bagi kelompok tertentu",
+        "E. Mengutamakan persaingan antar kelompok daripada kerja sama"
+      ],
+      "kunci_jawaban": "C"
+    }
+  ]
+}
