@@ -1,0 +1,560 @@
+{
+  "metadata": {
+    "mata_pelajaran": "Bahasa Indonesia",
+    "jenis_ujian": "SAS_1",
+    "jumlah_soal": 50,
+    "durasi_menit": 90
+  },
+  "bank_soal": [
+    {
+      "id_soal": 1,
+      "teks_pertanyaan": "Sebuah laporan yang didapatkan dari hasil pengamatan terhadap suatu objek disebut?",
+      "pilihan_jawaban": [
+        "A. Laporan Kejadian",
+        "B. Laporan Ilmiah",
+        "C. Laporan Hasil observasi",
+        "D. Laporan kegiatan"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 2,
+      "teks_pertanyaan": "Dalam menyusun laporan hasil observasi, pengamat diharuskan untuk menyajikan data secara...",
+      "pilihan_jawaban": [
+        "A. Subjektif",
+        "B. Objektif",
+        "C. Kolektif",
+        "D. Persuasif"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 3,
+      "teks_pertanyaan": "Di bawah ini yang merupakan struktur teks laporan hasil observasi yang baik dan benar adalah...",
+      "pilihan_jawaban": [
+        "A. Deskripsi umum, deskripsi bagian, dan isi",
+        "B. Deskripsi umum, isi, dan deskripsi bagian",
+        "C. Deskripsi bagian, deskripsi umum, dan deskripsi manfaat",
+        "D. Deskripsi umum, deskripsi bagian, dan deskripsi manfaat"
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 4,
+      "teks_pertanyaan": "Bagian dari teks laporan hasil observasi yang menjelaskan tentang jenis tanaman, tempat hidup, asal-usul secara umum terdapat pada...",
+      "pilihan_jawaban": [
+        "A. Deskripsi manfaat",
+        "B. Deskripsi umum",
+        "C. Deskripsi bagian",
+        "D. Simpulan"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 5,
+      "teks_pertanyaan": "Cermatilah data berikut!<br>Fakta Unik Binturong:<br>- Memiliki aroma seperti popcorn<br>- Hewan nokturnal, yaitu hewan yang mencari makan di malam hari<br>- Termasuk hewan yang dilindungi di Indonesia<br>- Wajahnya mirip dengan beruang dan kucing<br>- Termasuk spesies musang yang paling besar<br>- Suka makan hewan kecil dan buah-buahan<br>- Dapat menunda kelahiran<br>- Dapat menciptakan berbagai macam suara yang unik<br><br>Pernyataan berikut yang tidak sesuai dengan isi teks tersebut",
+      "pilihan_jawaban": [
+        "A. Binturong memiliki ciri yang unik, yaitu memiliki bau seperti popcorn dan tidak melahirkan",
+        "B. Binturong adalah jenis spesies musang terbesar",
+        "C. Sebagai salah satu hewan yang dilindungi, maka binturong tidak boleh dipelihara",
+        "D. Binturong merupakan hewan nokturnal yang mencari makan di malam hari"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 6,
+      "teks_pertanyaan": "Sebagian besar orang yang melihat binturong akan merasa ketakutan bahkan lari untuk menghindari hewan tersebut. Kalimat tersebut termasuk dalam deskripsi laporan hasil observasi, berupa...",
+      "pilihan_jawaban": [
+        "A. Fakta",
+        "B. Opini",
+        "C. Imajinasi",
+        "D. Renungan"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 7,
+      "teks_pertanyaan": "Teks laporan hasil observasi adalah teks yang berisi penjabaran umum mengenai sesuatu yang berupa hasil dari...",
+      "pilihan_jawaban": [
+        "A. Pengamatan",
+        "B. Penilaian",
+        "C. Koreksi",
+        "D. Peluang"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 8,
+      "teks_pertanyaan": "Pada laporan hasil observasi, data yang disajikan harus memiliki akurasi yang sesuai dan dapat dipertanggungjawabkan. Oleh karena itu, dalam melakukan pengamatan dan menyusun laporan hasil observasi harus tercantum data berupa...",
+      "pilihan_jawaban": [
+        "A. Imajinasi",
+        "B. Khayalan",
+        "C. Opini",
+        "D. Fakta"
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 9,
+      "teks_pertanyaan": "Kucing memiliki kelopak mata ketiga yang disebut membran niktitans. Kelopak ketiga ini terdiri dari suatu lapisan tipis yang dapat menutupi mata dan tampak ketika mata kucing terbuka. Membran ini menutup sebagian ketika kucing sedang sakit. Kadang kucing yang amat sangat mengantuk atau gembira juga akan memperlihatkan membran ini.<br><br>Penggalan paragraf tersebut termasuk ke dalam ... teks laporan hasil observasi.",
+      "pilihan_jawaban": [
+        "A. Deskripsi umum/pernyataan umum",
+        "B. Deskripsi bagian/isi",
+        "C. Deskripsi manfaat",
+        "D. Kesimpulan"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 10,
+      "teks_pertanyaan": "Salah satu verba yang digunakan untuk menunjukkan tindakan suatu objek yang terlihat nyata adalah...",
+      "pilihan_jawaban": [
+        "A. Verba pengelompok",
+        "B. Verba keadaan",
+        "C. Verba material",
+        "D. Kopula"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 11,
+      "teks_pertanyaan": "Ciri kebahasaan teks laporan hasil observasi, kecuali...",
+      "pilihan_jawaban": [
+        "A. Penyangkalan",
+        "B. Verba material",
+        "C. Kopula",
+        "D. Verba pengelompok"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 12,
+      "teks_pertanyaan": "Langkah berikut ini yang tidak termasuk ke dalam langkah menyusun teks laporan observasi adalah...",
+      "pilihan_jawaban": [
+        "A. Menentukan topik dan objek yang akan diobservasi",
+        "B. Mengumpulkan data observasi",
+        "C. Menyajikan opini penulis ke dalam seluruh teks",
+        "D. Menyunting atau editing secara keseluruhan untuk mengantisipasi kesalahan"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 13,
+      "teks_pertanyaan": "Bacalah kutipan teks berikut untuk menjawab soal nomor 13–15!<br><br>Pohon enau punya bagian tumbuhan yang agak sedikit mirip dengan pohon kelapa. Hampir semua bagian tumbuhan dapat dimanfaatkan seperti halnya pohon kelapa. Batang pohon bisa digunakan untuk membuat berbagai macam peralatan dan bangunan. Daun pohon yang muda biasanya digunakan sebagai pembungkus makanan, ijuk atau serabut dari pohon enau biasanya digunakan untuk pembuatan keset atau sapu. Lidi pada daun digunakan untuk membuat anyaman atau sapu lidi. Air nira dari pohon enau juga bisa digunakan sebagai bahan membuat gula aren dan cuka aren. Buah enau menghasilkan bahan makanan berupa kolang-kaling yang nggak bisa dikonsumsi secara langsung, melainkan mesti diolah terlebih dahulu karena getahnya amat sangat gatal dan beracun.<br><br>Ciri-ciri teks observasi yang tidak tampak dalam teks tersebut adalah...",
+      "pilihan_jawaban": [
+        "A. Ditulis berdasarkan fakta lapangan",
+        "B. Penjelasan yang runtut dan sistematis",
+        "C. Tidak menggunakan majas atau kata kiasan",
+        "D. Penggunaan diksi yang baku dan kalimat efektif"
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 14,
+      "teks_pertanyaan": "Interpretasi yang tepat berdasarkan isi teks tersebut adalah...",
+      "pilihan_jawaban": [
+        "A. Kolang-kaling merupakan nama lain dari buah aren",
+        "B. Pohon enau tidak memiliki cabang dan hanya tumbuh di daerah tropis",
+        "C. Kolang-kaling direndam dalam air kapur untuk menghilangkan getahnya",
+        "D. Gula aren, cuka aren, dan kolang-kaling adalah produk pangan yang dihasilkan pohon enau"
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 15,
+      "teks_pertanyaan": "\"...pohon enau punya bagian tumbuhan yang agak sedikit mirip dengan pohon kelapa.\" Perbaikan dari kalimat tersebut beserta alasannya yang tepat adalah...",
+      "pilihan_jawaban": [
+        "A. Menghapus kata pohon karena enau sudah menunjukkan nama pohon",
+        "B. Menambahkan tanda koma setelah kata enau karena merupakan subjek",
+        "C. Menghapus kata sedikit agar kalimat efektif dan tidak boros",
+        "D. Kata punya seharusnya diganti dengan kata milik agar menjadi baku"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 16,
+      "teks_pertanyaan": "Hal pertama yang perlu dilakukan dalam membuat teks observasi adalah...",
+      "pilihan_jawaban": [
+        "A. Menentukan objek pengamatan",
+        "B. Membuat kerangka teks",
+        "C. Menentukan struktur teks",
+        "D. Melakukan pengamatan terhadap objek"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 17,
+      "teks_pertanyaan": "Hal utama yang perlu diperhatikan dalam melakukan pengamatan adalah...",
+      "pilihan_jawaban": [
+        "A. Objek dan tempat pengamatan terjangkau kemampuan pengamat",
+        "B. Data sesuai dengan kerangka teks yang ditentukan",
+        "C. Keberadaan narasumber bersifat wajib",
+        "D. Menentukan kerangka-kerangka terlebih dahulu"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 18,
+      "teks_pertanyaan": "Dalam menulis teks laporan hasil observasi, langkah yang harus ditempuh secara berurutan adalah...",
+      "pilihan_jawaban": [
+        "A. Menentukan topik dan objek observasi, mengumpulkan data observasi, mengembangkan laporan, menyunting, dan menyusun kerangka laporan",
+        "B. Menentukan topik dan objek observasi, mengumpulkan data observasi, menyusun kerangka laporan, mengembangkan gagasan laporan, dan menyunting laporan",
+        "C. Mengumpulkan data observasi, menentukan topik dan objek observasi, menyusun kerangka laporan",
+        "D. Mengumpulkan data observasi, menyusun kerangka laporan, menentukan topik dan objek observasi"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 19,
+      "teks_pertanyaan": "Kegiatan menyunting/editing dalam penyusunan laporan observasi bertujuan untuk...",
+      "pilihan_jawaban": [
+        "A. Mencari opini sebanyak-banyaknya",
+        "B. Menghilangkan fakta lapangan hasil pengamatan",
+        "C. Mengoreksi dan memastikan teks telah objektif, logis, sistematis dan impersonal",
+        "D. Mengembangkan gagasan"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 20,
+      "teks_pertanyaan": "Bacalah teks berikut untuk menjawab soal nomor 20–22!<br><br>Salah satu hewan yang paling banyak dijadikan peliharaan adalah kucing. Kucing adalah jenis hewan mamalia yang termasuk keluarga felidae. Kucing juga termasuk hewan pemakan daging atau biasa disebut karnivor. Jika kita kelompokkan, kucing terbagi menjadi dua yakni kucing besar dan kucing rumahan. Kucing besar di antaranya harimau, singa, citah, dan lainnya. Sementara kucing rumahan adalah jenis hewan peliharaan.<br><br>Kucing rumahan memiliki berat mencapai 16 kg, panjang 60 cm, dan tinggi 45 cm. Penglihatan yang dimiliki hewan ini sangat bagus. Selain itu, hewan ini memiliki taring yang runcing dan cakar yang bisa ditarik serta dikeluarkan sesuai kebutuhan. Kucing merupakan hewan penyendiri yang memiliki wilayah sendiri. Jika ada kucing asing yang masuk, biasanya akan terjadi perkelahian singkat. Kucing yang sedang berkelahi akan menegakkan rambut tubuhnya dan melengkungkan tubuhnya agar tampak lebih besar. Serangan kucing umumnya berupa cakaran, gigitan, dan tamparan. Jenis yang biasanya aktif terlibat perkelahian adalah pejantan.<br><br>Meskipun memiliki tubuh yang kecil dan tidak berbahaya bagi manusia, kucing bisa menularkan penyakit. Salah satu penyakit yang mungkin ditularkan adalah rabies. Penularan rabies terjadi melalui gigitan atau luka yang terbuka yang kemudian akan menyerang susunan saraf pusat manusia.<br><br>Bagian teks di atas yang termasuk pernyataan umum terdapat pada...",
+      "pilihan_jawaban": [
+        "A. Paragraf 1",
+        "B. Paragraf 2",
+        "C. Paragraf 2 dan 3",
+        "D. Paragraf 3"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 21,
+      "teks_pertanyaan": "Kalimat yang merupakan fakta berdasarkan teks tersebut adalah...",
+      "pilihan_jawaban": [
+        "A. Kucing biasanya memiliki taring yang runcing",
+        "B. Salah satu hewan yang paling banyak dijadikan hewan peliharaan adalah kucing",
+        "C. Kucing termasuk hewan pemakan daging atau disebut karnivor",
+        "D. Kucing peliharaan tidak berbahaya bagi manusia"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 22,
+      "teks_pertanyaan": "Deskripsi bagian yang dilaporkan teks tersebut adalah...",
+      "pilihan_jawaban": [
+        "A. Kucing peliharaan tidak berbahaya bagi manusia",
+        "B. Penyakit yang mungkin ditularkan adalah rabies",
+        "C. Serangan kucing umumnya berupa cakaran, gigitan dan tamparan",
+        "D. Taring yang runcing, cakar yang bisa ditarik serta dikeluarkan, penglihatan yang sangat bagus, dan termasuk hewan penyendiri"
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 23,
+      "teks_pertanyaan": "Isi paragraf kedua struktur teks observasi berupa...",
+      "pilihan_jawaban": [
+        "A. Pernyataan umum",
+        "B. Pernyataan khusus",
+        "C. Deskripsi manfaat",
+        "D. Deskripsi bagian"
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 24,
+      "teks_pertanyaan": "Teks cerita yang tidak biasa dan unik, biasanya berupa cerita singkat yang lucu dan berisi kritik disebut...",
+      "pilihan_jawaban": [
+        "A. Teks narasi",
+        "B. Teks argumentasi",
+        "C. Teks anekdot",
+        "D. Teks persuasi"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 25,
+      "teks_pertanyaan": "Salah satu daya tarik dalam teks anekdot adalah rangkaian cerita yang memiliki unsur...",
+      "pilihan_jawaban": [
+        "A. Sarkasme",
+        "B. Menyedihkan",
+        "C. Humor",
+        "D. Paksaan"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 26,
+      "teks_pertanyaan": "Pada teks anekdot, biasanya mengandung makna tersirat yang bertujuan untuk...",
+      "pilihan_jawaban": [
+        "A. Mengelabui pembaca",
+        "B. Mengkritisi objek dengan cara yang unik",
+        "C. Menjebak pembaca",
+        "D. Menjelaskan secara rinci"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 27,
+      "teks_pertanyaan": "Di bawah ini adalah struktur teks anekdot, kecuali...",
+      "pilihan_jawaban": [
+        "A. Abstraksi",
+        "B. Kritis",
+        "C. Reaksi",
+        "D. Deskripsi bagian"
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 28,
+      "teks_pertanyaan": "Bagian struktur teks anekdot yang menjelaskan tentang gambaran umum suatu kejadian atau objek disebut...",
+      "pilihan_jawaban": [
+        "A. Abstraksi",
+        "B. Orientasi",
+        "C. Kritis",
+        "D. Reaksi"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 29,
+      "teks_pertanyaan": "Bagian struktur teks anekdot yang menjelaskan inti peristiwa yang memuat kelucuan...",
+      "pilihan_jawaban": [
+        "A. Abstraksi",
+        "B. Orientasi",
+        "C. Kritis",
+        "D. Reaksi"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 30,
+      "teks_pertanyaan": "Urutan struktur teks anekdot yang benar adalah...",
+      "pilihan_jawaban": [
+        "A. Abstraksi, kritis, orientasi, reaksi, koda",
+        "B. Abstraksi, orientasi, kritis, reaksi, koda",
+        "C. Abstraksi, reaksi, kritis, orientasi, koda",
+        "D. Abstraksi, koda, orientasi, kritis, reaksi"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 31,
+      "teks_pertanyaan": "Ciri kebahasaan teks anekdot di antaranya, kecuali...",
+      "pilihan_jawaban": [
+        "A. Konjungsi temporal",
+        "B. Majas",
+        "C. Retoris",
+        "D. tidak menggunakan konjungsi"
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 32,
+      "teks_pertanyaan": "Di bawah ini adalah langkah dalam menulis teks anekdot, kecuali...",
+      "pilihan_jawaban": [
+        "A. Melakukan observasi untuk mendapatkan inspirasi",
+        "B. Menyusun kerangka sesuai struktur anekdot",
+        "C. Mengembangkan kerangka dengan memperhatikan kebahasaan anekdot",
+        "D. Menulis apa adanya tanpa ada pengembangan kerangka"
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 33,
+      "teks_pertanyaan": "Cermatilah teks berikut ini untuk menjawab soal nomor 33–34!<br><br><b>Tidak Mengenal Waktu</b><br>1. Suatu sore saat pejalan kaki digigit oleh seekor hewan liar, ia cepat-cepat pergi mencari dokter.<br>2. Namun, waktu itu hari sudah pukul 6 sore dan dokter sedang siap berkemas hendak pulang kerja.<br>3. Melihat si pejalan kaki masuk ruang periksa, dokter merasa tidak senang, \"Kamu lihat sendiri sekarang sudah pukul berapa, kenapa kamu datang pada jam ini?\"<br>4. \"Maaf Pak Dok. Tapi dia yang menggigitku itu juga tidak kenal waktu,\" kata si pejalan kaki.<br><br>Pada poin berapakah yang memuat kelucuan/humor?",
+      "pilihan_jawaban": [
+        "A. Poin 1",
+        "B. Poin 3",
+        "C. Poin 4",
+        "D. Poin 3 dan 2"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 34,
+      "teks_pertanyaan": "Pernyataan berikut yang tidak sesuai dengan isi teks di atas adalah...",
+      "pilihan_jawaban": [
+        "A. Teks tersebut termasuk teks anekdot karena memiliki bagian krisis yang lucu",
+        "B. Bagian orientasi tersirat dalam kalimat kedua",
+        "C. Bagian akhir teks tersebut berisi reaksi",
+        "D. Fungsi sosial teks tersebut cenderung menghibur saja"
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 35,
+      "teks_pertanyaan": "Ciri-ciri teks anekdot di bawah ini, kecuali...",
+      "pilihan_jawaban": [
+        "A. Memiliki karakteristik humor/lucu",
+        "B. Bersifat mengkritik",
+        "C. Berdasarkan peristiwa nyata",
+        "D. Tidak mengandung nilai pelajaran hidup"
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 36,
+      "teks_pertanyaan": "Teks yang berisi informasi singkat dan padat tentang masalah yang dibahas oleh penulis disebut?",
+      "pilihan_jawaban": [
+        "A. Teks persuasi",
+        "B. Teks deskripsi",
+        "C. Teks eksposisi",
+        "D. Teks biasa"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 37,
+      "teks_pertanyaan": "Struktur teks eksposisi secara berturut-turut yaitu...",
+      "pilihan_jawaban": [
+        "A. Tesis, argumentasi, penegasan ulang",
+        "B. Argumentasi, tesis, penegasan ulang",
+        "C. Penegasan ulang, argumentasi",
+        "D. Koda, tesis, penegasan ulang"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 38,
+      "teks_pertanyaan": "Gagasan utama pada teks eksposisi terletak pada bagian?",
+      "pilihan_jawaban": [
+        "A. Tesis",
+        "B. Koda",
+        "C. Penegasan ulang",
+        "D. Argumentasi"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 39,
+      "teks_pertanyaan": "Yang TIDAK termasuk ke dalam ciri teks eksposisi adalah...",
+      "pilihan_jawaban": [
+        "A. Berisi informasi dan pengetahuan",
+        "B. Objektif dan tidak memihak",
+        "C. Menggunakan bahasa baku",
+        "D. Menggunakan kalimat perintah"
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 40,
+      "teks_pertanyaan": "Yang TIDAK termasuk contoh konjungsi sebab akibat yaitu...",
+      "pilihan_jawaban": [
+        "A. Karena",
+        "B. Sehingga",
+        "C. Sebab",
+        "D. Tetapi"
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 41,
+      "teks_pertanyaan": "Dalam struktur teks eksposisi, paragraf yang berisi penjelasan atau argumen yang mendukung tesis disebut...",
+      "pilihan_jawaban": [
+        "A. Tesis",
+        "B. Argumentasi",
+        "C. Judul",
+        "D. Koda"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 42,
+      "teks_pertanyaan": "Bacalah teks berikut untuk menjawab soal nomor 42–44!<br><br>Permukiman kumuh biasanya terdapat di wilayah perkotaan di kota-kota besar, seperti Jakarta, Surabaya, Semarang, Medan, dan lain-lain. Munculnya permukiman kumuh ini dipicu oleh tingginya arus urbanisasi. Mereka yang datang dari desa untuk mengadu nasib, biasanya tidak memiliki tujuan yang jelas, ditambah kondisi ekonomi mereka yang pas-pasan. Mereka akhirnya tinggal di permukiman kumuh.<br><br>Persoalan rendahnya kondisi ekonomi penghuni di permukiman kumuh berdampak pada tingkat pendidikan anak-anaknya. Tidak jarang seorang anak harus putus sekolah karena berbagai alasan. Akhirnya, akan lahir tenaga kerja yang tidak terdidik dan tidak terlatih. Mereka bekerja dengan lebih mengandalkan kekuatan fisiknya.<br><br>Topik yang dibahas dalam kutipan teks tersebut adalah...",
+      "pilihan_jawaban": [
+        "A. Banyaknya arus urbanisasi sebagai penyebab permukiman kumuh",
+        "B. Sebab dan akibat adanya permukiman kumuh di kota besar",
+        "C. Persoalan ekonomi di permukiman kumuh",
+        "D. Permukiman kumuh pemicu tenaga kerja tidak terdidik"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 43,
+      "teks_pertanyaan": "Penyebab para urban tidak menempati permukiman yang sehat adalah...",
+      "pilihan_jawaban": [
+        "A. Terimpit kebutuhan ekonomi dengan penghasilan pas-pasan",
+        "B. Makin menyempitnya lahan pemukiman di kota besar",
+        "C. Mindset hidup sederhana yang dibawa sejak dari desa",
+        "D. Mereka lebih mendekatkan diri pada tempat pekerjaan"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 44,
+      "teks_pertanyaan": "\"Oleh sebab itu, perlu penanganan khusus untuk menghindari timbulnya permukiman kumuh baru setelah tempat mereka direlokasi.\"<br>Kutipan paragraf tersebut dalam struktur teks eksposisi termasuk bagian...",
+      "pilihan_jawaban": [
+        "A. Tesis",
+        "B. Argumen",
+        "C. Deskripsi umum",
+        "D. Penegasan ulang"
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 45,
+      "teks_pertanyaan": "Pendidikan adalah hal yang paling efektif dalam memperbarui dunia. Hal tersebut dikarenakan pendidikan dapat digunakan sebagai batu loncatan untuk mengetahui segala informasi serta ilmu yang ada.<br><br>Penggalan teks tersebut termasuk bagian dari...",
+      "pilihan_jawaban": [
+        "A. Tesis",
+        "B. Koda",
+        "C. Isi",
+        "D. Argumentasi"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 46,
+      "teks_pertanyaan": "Cermatilah teks berikut!<br><br>Pendidikan adalah hal yang paling efektif dalam memperbarui dunia. Hal tersebut dikarenakan pendidikan dapat digunakan sebagai batu loncatan untuk mengetahui segala informasi serta ilmu yang ada.<br><br>Banyak sekali upaya yang dilakukan oleh pihak pemerintah contohnya Indonesia dalam melakukan pembangunan gedung sekolah bahkan sampai melakukan kegiatan bebas biaya sekolah atau sekolah gratis. Di Indonesia peningkatan upaya pendidikan memang tergolong lumayan baik. Selain itu hal paling utama ialah harus ada minat siswa untuk berprestasi dan belajar.<br><br>Jika peserta didik semakin aktif serta diimbangi dengan fasilitas yang baik dapat melakukan kerja sama akan meningkatkan martabat Indonesia di kalangan negara-negara di dunia. Jika hal tersebut terjadi maka akan menarik perhatian investor asing untuk menanamkan modalnya di negara ini sehingga tingkat ekonomi masyarakat dalam negeri semakin meningkat. Peningkatan pendidikan tersebut harus diimbangi dengan kompetensi maupun kualitas guru yang bagus.<br><br>Bagian argumentasi pada teks tersebut ditunjukkan pada paragraf...",
+      "pilihan_jawaban": [
+        "A. 2",
+        "B. 1",
+        "C. 3",
+        "D. Tidak ada"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 47,
+      "teks_pertanyaan": "Pendidikan adalah hal yang paling efektif dalam memperbarui dunia. Hal tersebut dikarenakan pendidikan dapat digunakan sebagai batu loncatan untuk mengetahui segala informasi serta ilmu yang ada.<br><br>Konjungsi sebab akibat pada teks tersebut yakni...",
+      "pilihan_jawaban": [
+        "A. adalah",
+        "B. dapat",
+        "C. dikarenakan",
+        "D. untuk"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 48,
+      "teks_pertanyaan": "Banyak migran di perkotaan tidak bisa menempati rumah layak huni. Hal ini disebabkan oleh kondisi ekonomi yang rendah. Akhirnya mereka membangun rumah sendiri dengan bahan ala kadarnya dan mudah rusak, seperti kardus, tripleks dan seng bekas. Tidak hanya itu, di lingkungan permukiman tersebut juga tidak dilengkapi dengan sarana penunjang yang memadai. Sarana ini misalnya penerangan listrik dengan sambungan resmi, fasilitas air bersih, drainase, dan tempat pembuangan sampah. Buruknya drainase di permukiman tersebut mengakibatkan kawasan sering tergenang air dan terjadi banjir. Kawasan kumuh yang dialiri limbah pabrik tentu berdampak kepada kualitas air bersih di sana. Meskipun begitu, air itu tetap dimanfaatkan penduduk baik untuk mencuci dan mandi.<br><br>Jika dilihat dari isinya, kutipan tersebut termasuk dalam struktur teks eksposisi bagian...",
+      "pilihan_jawaban": [
+        "A. Tesis",
+        "B. Argumen",
+        "C. Penegasan ulang",
+        "D. Deskripsi bagian"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 49,
+      "teks_pertanyaan": "Bacalah teks berikut untuk menjawab soal nomor 49–50!<br><br>Arkian telah beberapa lamanya dengan demikian, maka Isma Yatim pun mengaranglah pula beberapa hikayat lagi dengan tamsil ibaratnya yang memberi kegemaran dan menambahi akal serta menyukakan hati segala orang yang membacanya dan yang mendengar ia, karena banyaklah ada di dalamnya itu pengajaran yang membawa faedah pada segala mereka yang berkehendak adanya. Maka dengan membuat hikayat itulah menjadikan murah rezekinya serta limpah makmurlah bagi kedua ibu bapaknya, dikaruniai Allah subhanahu wata'ala dengan anugerah-Nya pada tiap-tiap hari adanya.<br><br>Maka tatkala itu masyhurlah namanya akan kepandaian bijaksananya Isma Yatim dan berhimpunlah segala orang yang muda-muda kepadanya belajar ilmu. Hatta maka beberapa lamanya dengan takdir Allah datanglah suatu pikiran pada hatinya, \"Baiklah aku mengarang suatu hikayat yang boleh menjadi pengajaran bagi raja-raja.\"<br>(Hikayat Isma Yatim)<br><br>Apa kepandaian yang dimiliki Isma Yatim?",
+      "pilihan_jawaban": [
+        "A. Menasihati Orang",
+        "B. Membuat Tamsil",
+        "C. Menulis cerita",
+        "D. Mengarang tamsil"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 50,
+      "teks_pertanyaan": "Makna kata \"Arkian\" pada teks hikayat tersebut adalah...",
+      "pilihan_jawaban": [
+        "A. Tidak lagi",
+        "B. Kemudian",
+        "C. Apakah",
+        "D. Tetapi"
+      ],
+      "kunci_jawaban": "B"
+    }
+  ]
+}
