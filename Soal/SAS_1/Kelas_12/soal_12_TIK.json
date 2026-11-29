@@ -1,0 +1,610 @@
+{
+  "metadata": {
+    "mata_pelajaran": "Informatika",
+    "jenis_ujian": "ASAS_GANJIL",
+    "jumlah_soal": 50,
+    "durasi_menit": 90
+  },
+  "bank_soal": [
+    {
+      "id_soal": 1,
+      "teks_pertanyaan": "Google Docs merupakan aplikasi yang digunakan untuk ....",
+      "pilihan_jawaban": [
+        "A. Mengolah dan membuat dokumen teks secara online",
+        "B. Mengolah data angka dan perhitungan",
+        "C. Membuat animasi tiga dimensi",
+        "D. Mengedit video secara profesional",
+        "E. Membuat sistem operasi komputer"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 2,
+      "teks_pertanyaan": "Salah satu keunggulan Google Docs dibandingkan aplikasi pengolah kata offline adalah ....",
+      "pilihan_jawaban": [
+        "A. Hanya dapat digunakan pada komputer tertentu",
+        "B. Dokumen dapat diedit bersama secara real-time",
+        "C. Tidak membutuhkan koneksi internet dalam semua fitur",
+        "D. Tidak dapat menyimpan dokumen secara otomatis",
+        "E. Tidak mendukung penyisipan gambar"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 3,
+      "teks_pertanyaan": "Jika beberapa siswa mengerjakan satu dokumen Google Docs secara bersamaan, perubahan yang dilakukan setiap anggota akan ....",
+      "pilihan_jawaban": [
+        "A. Terhapus ketika anggota lain mengetik",
+        "B. Tersimpan dan dapat dilihat oleh anggota lain secara langsung",
+        "C. Hanya tersimpan pada perangkat pembuat dokumen",
+        "D. Menunggu persetujuan pemilik akun",
+        "E. Mengubah dokumen menjadi file PDF secara otomatis"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 4,
+      "teks_pertanyaan": "Untuk memberikan akses kepada teman agar dapat mengedit dokumen, pemilik dokumen harus memilih izin ....",
+      "pilihan_jawaban": [
+        "A. Viewer",
+        "B. Commenter",
+        "C. Editor",
+        "D. Reader",
+        "E. Guest"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 5,
+      "teks_pertanyaan": "Kelemahan Google Docs yang dapat terjadi ketika digunakan secara online adalah ....",
+      "pilihan_jawaban": [
+        "A. Tidak dapat membuat tabel",
+        "B. Tidak dapat memasukkan gambar",
+        "C. Membutuhkan koneksi internet untuk mengakses sebagian besar fitur kolaborasi",
+        "D. Tidak dapat menyimpan dokumen",
+        "E. Tidak dapat digunakan melalui smartphone"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 6,
+      "teks_pertanyaan": "Dokumen yang dibuat menggunakan Google Docs secara otomatis tersimpan pada ....",
+      "pilihan_jawaban": [
+        "A. Recycle Bin",
+        "B. Control Panel",
+        "C. File Explorer",
+        "D. Bluetooth",
+        "E. Google Drive"
+      ],
+      "kunci_jawaban": "E"
+    },
+    {
+      "id_soal": 7,
+      "teks_pertanyaan": "Perbedaan utama antara Viewer dan Editor dalam Google Docs adalah ....",
+      "pilihan_jawaban": [
+        "A. Viewer dapat menghapus dokumen, sedangkan Editor hanya membaca",
+        "B. Viewer dapat mengatur semua akses, sedangkan Editor tidak",
+        "C. Viewer dapat mengedit, sedangkan Editor hanya membaca",
+        "D. Keduanya memiliki hak akses yang sama",
+        "E. Viewer hanya dapat melihat, sedangkan Editor dapat mengubah isi dokumen"
+      ],
+      "kunci_jawaban": "E"
+    },
+    {
+      "id_soal": 8,
+      "teks_pertanyaan": "Google Sheets merupakan aplikasi yang digunakan untuk ....",
+      "pilihan_jawaban": [
+        "A. Membuat dan mengolah data dalam bentuk spreadsheet",
+        "B. Membuat presentasi",
+        "C. Mengedit foto",
+        "D. Membuat animasi",
+        "E. Mengelola sistem operasi"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 9,
+      "teks_pertanyaan": "Dalam Google Sheets, pertemuan antara baris dan kolom disebut ....",
+      "pilihan_jawaban": [
+        "A. Workbook",
+        "B. Worksheet",
+        "C. Cell",
+        "D. Folder",
+        "E. Slide"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 10,
+      "teks_pertanyaan": "Rumus yang digunakan untuk menjumlahkan sekumpulan angka adalah ....",
+      "pilihan_jawaban": [
+        "A. =AVERAGE()",
+        "B. =COUNT()",
+        "C. =SUM()",
+        "D. =MAX()",
+        "E. =MIN()"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 11,
+      "teks_pertanyaan": "Jika ingin menghitung nilai rata-rata dari beberapa data, rumus yang tepat adalah ....",
+      "pilihan_jawaban": [
+        "A. =SUM()",
+        "B. =AVERAGE()",
+        "C. =COUNT()",
+        "D. =MAX()",
+        "E. =IF()"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 12,
+      "teks_pertanyaan": "Rumus COUNT pada Google Sheets digunakan untuk ....",
+      "pilihan_jawaban": [
+        "A. Menghitung jumlah seluruh nilai angka",
+        "B. Menghitung banyaknya sel yang berisi angka",
+        "C. Menentukan nilai tertinggi",
+        "D. Menentukan nilai terendah",
+        "E. Menghitung nilai rata-rata"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 13,
+      "teks_pertanyaan": "Seorang guru ingin mengetahui nilai tertinggi dari seluruh nilai siswa. Rumus yang tepat adalah ....",
+      "pilihan_jawaban": [
+        "A. =MAX()",
+        "B. =MIN()",
+        "C. =COUNT()",
+        "D. =AVERAGE()",
+        "E. =SUM()"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 14,
+      "teks_pertanyaan": "Rumus MIN digunakan untuk ....",
+      "pilihan_jawaban": [
+        "A. Menjumlahkan seluruh data",
+        "B. Menghitung jumlah sel berisi angka",
+        "C. Menentukan nilai terkecil",
+        "D. Menentukan nilai terbesar",
+        "E. Menghitung rata-rata"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 15,
+      "teks_pertanyaan": "Fungsi IF dalam Google Sheets digunakan untuk ....",
+      "pilihan_jawaban": [
+        "A. Mengurutkan data berdasarkan abjad",
+        "B. Menguji kondisi dan menghasilkan nilai berdasarkan kondisi tersebut",
+        "C. Menggabungkan beberapa gambar",
+        "D. Menghapus seluruh data",
+        "E. Membuat presentasi otomatis"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 16,
+      "teks_pertanyaan": "Jika ingin menyajikan data penjualan dalam bentuk diagram batang, fitur yang digunakan adalah ....",
+      "pilihan_jawaban": [
+        "A. Insert Chart",
+        "B. Page Setup",
+        "C. Word Count",
+        "D. Slide Transition",
+        "E. Spell Check"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 17,
+      "teks_pertanyaan": "Salah satu keunggulan Google Sheets dalam pekerjaan kelompok adalah ....",
+      "pilihan_jawaban": [
+        "A. Hanya satu orang yang dapat membuka file",
+        "B. Data dapat dikerjakan dan diperbarui bersama secara langsung",
+        "C. Tidak dapat digunakan melalui smartphone",
+        "D. Tidak memiliki fitur rumus",
+        "E. Tidak dapat menyimpan data secara otomatis"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 18,
+      "teks_pertanyaan": "Kekurangan Google Sheets dibandingkan aplikasi spreadsheet desktop dalam kondisi tertentu adalah ....",
+      "pilihan_jawaban": [
+        "A. Tidak dapat menggunakan rumus",
+        "B. Tidak dapat membuat tabel",
+        "C. Tidak dapat menyimpan file",
+        "D. Tidak dapat membuat grafik",
+        "E. Beberapa fitur lanjutan dan pengolahan data besar lebih terbatas atau kurang nyaman"
+      ],
+      "kunci_jawaban": "E"
+    },
+    {
+      "id_soal": 19,
+      "teks_pertanyaan": "Google Slides merupakan aplikasi yang digunakan untuk ....",
+      "pilihan_jawaban": [
+        "A. Mengolah angka",
+        "B. Membuat dan menyajikan presentasi",
+        "C. Mengelola database",
+        "D. Membuat program komputer",
+        "E. Mengedit sistem operasi"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 20,
+      "teks_pertanyaan": "Keunggulan Google Slides dibandingkan aplikasi presentasi offline adalah ....",
+      "pilihan_jawaban": [
+        "A. Tidak dapat digunakan bersama orang lain",
+        "B. Dapat dikerjakan secara kolaboratif melalui internet",
+        "C. Tidak dapat menambahkan gambar",
+        "D. Hanya dapat dibuka pada satu perangkat",
+        "E. Tidak dapat menyimpan perubahan"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 21,
+      "teks_pertanyaan": "Dalam Google Slides, satu halaman presentasi disebut ....",
+      "pilihan_jawaban": [
+        "A. Slide",
+        "B. Cell",
+        "C. Sheet",
+        "D. Page Folder",
+        "E. Workbook"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 22,
+      "teks_pertanyaan": "Fitur Theme pada Google Slides berfungsi untuk ....",
+      "pilihan_jawaban": [
+        "A. Mengatur tampilan desain dan gaya presentasi",
+        "B. Menghitung jumlah data",
+        "C. Mengurutkan angka",
+        "D. Menghapus file",
+        "E. Mengatur izin akun"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 23,
+      "teks_pertanyaan": "Efek perpindahan dari satu slide ke slide berikutnya disebut ....",
+      "pilihan_jawaban": [
+        "A. Animation",
+        "B. Transition",
+        "C. Filter",
+        "D. Formula",
+        "E. Comment"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 24,
+      "teks_pertanyaan": "Jika ingin membuat objek seperti teks atau gambar bergerak ketika presentasi ditampilkan, fitur yang digunakan adalah ....",
+      "pilihan_jawaban": [
+        "A. Animation",
+        "B. Sort",
+        "C. Filter",
+        "D. Version History",
+        "E. Page Number"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 25,
+      "teks_pertanyaan": "Dalam membuat presentasi yang baik, sebaiknya isi setiap slide ....",
+      "pilihan_jawaban": [
+        "A. Memuat poin-poin penting secara ringkas dan jelas",
+        "B. Berisi seluruh isi laporan secara lengkap",
+        "C. Menggunakan sebanyak mungkin warna dan animasi",
+        "D. Menggunakan tulisan sekecil mungkin",
+        "E. Tidak menggunakan gambar atau ilustrasi"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 26,
+      "teks_pertanyaan": "Google Slides dapat digunakan untuk mempresentasikan hasil proyek kelompok karena ....",
+      "pilihan_jawaban": [
+        "A. Tidak membutuhkan persiapan materi",
+        "B. Anggota kelompok dapat berkolaborasi menyusun dan memperbaiki presentasi",
+        "C. Tidak dapat dibagikan kepada orang lain",
+        "D. Hanya dapat digunakan oleh pemilik akun",
+        "E. Tidak dapat diakses melalui smartphone"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 27,
+      "teks_pertanyaan": "Salah satu kekurangan Google Slides adalah ....",
+      "pilihan_jawaban": [
+        "A. Tidak dapat membuat lebih dari satu slide",
+        "B. Tidak dapat memasukkan teks",
+        "C. Membutuhkan internet untuk fitur kolaborasi dan sebagian besar penggunaan online",
+        "D. Tidak dapat menampilkan gambar",
+        "E. Tidak dapat digunakan untuk presentasi"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 28,
+      "teks_pertanyaan": "Agar presentasi mudah dipahami oleh audiens, hal yang paling penting diperhatikan adalah ....",
+      "pilihan_jawaban": [
+        "A. Jumlah animasi sebanyak mungkin",
+        "B. Penggunaan warna yang selalu berbeda",
+        "C. Kejelasan isi, keteraturan susunan, dan keterbacaan teks",
+        "D. Banyaknya paragraf pada setiap slide",
+        "E. Penggunaan huruf berukuran sangat kecil"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 29,
+      "teks_pertanyaan": "Kolaborasi digital adalah kegiatan ....",
+      "pilihan_jawaban": [
+        "A. Bekerja sendiri tanpa bantuan teknologi",
+        "B. Bekerja bersama menggunakan perangkat dan teknologi digital",
+        "C. Menggunakan komputer hanya untuk bermain",
+        "D. Mengirim pesan tanpa tujuan tertentu",
+        "E. Menyimpan seluruh data secara offline"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 30,
+      "teks_pertanyaan": "Contoh kegiatan kolaborasi digital di lingkungan sekolah adalah ....",
+      "pilihan_jawaban": [
+        "A. Setiap siswa membuat tugas sendiri tanpa berkomunikasi",
+        "B. Kelompok menyusun proposal bersama melalui Google Docs",
+        "C. Siswa menyalin tugas tanpa membaca",
+        "D. Guru menyimpan dokumen tanpa membagikannya",
+        "E. Siswa mengerjakan tugas tanpa mengikuti instruksi"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 31,
+      "teks_pertanyaan": "Manfaat utama kolaborasi digital adalah ....",
+      "pilihan_jawaban": [
+        "A. Memperlambat penyelesaian pekerjaan",
+        "B. Mengurangi komunikasi antaranggota",
+        "C. Memudahkan pembagian tugas dan penyelesaian pekerjaan bersama",
+        "D. Membatasi akses informasi",
+        "E. Menghilangkan tanggung jawab individu"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 32,
+      "teks_pertanyaan": "Dalam kerja kelompok menggunakan Google Drive, seseorang yang diberi akses Editor dapat ....",
+      "pilihan_jawaban": [
+        "A. Hanya melihat dokumen",
+        "B. Mengubah dan mengedit dokumen sesuai izin yang diberikan",
+        "C. Mengakses seluruh file pribadi pemilik akun",
+        "D. Menghapus akun Google pemilik file",
+        "E. Mengubah kata sandi akun anggota lain"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 33,
+      "teks_pertanyaan": "Salah satu sikap yang harus diterapkan dalam kolaborasi digital adalah ....",
+      "pilihan_jawaban": [
+        "A. Mengubah pekerjaan teman tanpa berdiskusi",
+        "B. Menghapus hasil kerja anggota lain",
+        "C. Menghargai pendapat dan kontribusi setiap anggota",
+        "D. Membagikan dokumen kepada siapa saja tanpa izin",
+        "E. Mengabaikan pembagian tugas"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 34,
+      "teks_pertanyaan": "Jika dua anggota kelompok mengedit dokumen yang sama, tindakan yang paling tepat ketika terjadi perbedaan pendapat adalah ....",
+      "pilihan_jawaban": [
+        "A. Menghapus hasil kerja anggota lain",
+        "B. Menghentikan seluruh pekerjaan",
+        "C. Berdiskusi dan menyepakati perubahan bersama",
+        "D. Membuat dokumen baru tanpa memberi tahu anggota lain",
+        "E. Membiarkan dokumen tidak selesai"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 35,
+      "teks_pertanyaan": "Risiko memberikan akses dokumen kepada orang yang tidak dikenal adalah ....",
+      "pilihan_jawaban": [
+        "A. Dokumen menjadi lebih rapi",
+        "B. Data dapat diubah, disalahgunakan, atau dihapus",
+        "C. Kapasitas penyimpanan bertambah",
+        "D. Koneksi internet menjadi lebih cepat",
+        "E. Dokumen otomatis menjadi publikasi resmi"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 36,
+      "teks_pertanyaan": "Cloud storage adalah layanan penyimpanan data yang ....",
+      "pilihan_jawaban": [
+        "A. Hanya menggunakan flashdisk",
+        "B. Menyimpan data melalui server yang dapat diakses melalui jaringan internet",
+        "C. Hanya tersedia pada komputer sekolah",
+        "D. Tidak membutuhkan perangkat digital",
+        "E. Menyimpan data hanya di dalam RAM"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 37,
+      "teks_pertanyaan": "Berikut ini yang merupakan contoh layanan cloud storage adalah ....",
+      "pilihan_jawaban": [
+        "A. Google Drive",
+        "B. Microsoft Paint",
+        "C. Notepad",
+        "D. Calculator",
+        "E. Device Manager"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 38,
+      "teks_pertanyaan": "Salah satu keuntungan utama cloud storage adalah ....",
+      "pilihan_jawaban": [
+        "A. File hanya dapat dibuka pada satu perangkat",
+        "B. File dapat diakses dari berbagai perangkat selama memiliki akses dan koneksi yang sesuai",
+        "C. File tidak dapat dibagikan",
+        "D. Data selalu hilang ketika perangkat dimatikan",
+        "E. Tidak memerlukan akun atau pengaturan akses"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 39,
+      "teks_pertanyaan": "Jika laptop atau smartphone rusak, file yang telah tersimpan di cloud storage umumnya ....",
+      "pilihan_jawaban": [
+        "A. Ikut rusak dan hilang secara otomatis",
+        "B. Tetap tersedia di server dan dapat diakses kembali melalui akun yang sesuai",
+        "C. Berubah menjadi file kosong",
+        "D. Hanya dapat dibuka melalui perangkat yang rusak",
+        "E. Terhapus dari internet"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 40,
+      "teks_pertanyaan": "Kelemahan cloud storage yang perlu diperhatikan adalah ....",
+      "pilihan_jawaban": [
+        "A. Tidak dapat menyimpan dokumen",
+        "B. Membutuhkan koneksi internet untuk mengakses dan menyinkronkan file dalam banyak situasi",
+        "C. Tidak dapat digunakan untuk berbagi file",
+        "D. Tidak dapat menyimpan foto",
+        "E. Tidak dapat digunakan melalui smartphone"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 41,
+      "teks_pertanyaan": "Google Drive memiliki fitur berbagi file yang memungkinkan pengguna ....",
+      "pilihan_jawaban": [
+        "A. Membagikan dokumen dengan mengatur izin akses",
+        "B. Mengubah semua file menjadi aplikasi",
+        "C. Menghapus akun Google orang lain",
+        "D. Mengakses seluruh data pribadi pengguna lain",
+        "E. Menggunakan internet tanpa jaringan"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 42,
+      "teks_pertanyaan": "Salah satu risiko keamanan dalam penggunaan cloud storage adalah ....",
+      "pilihan_jawaban": [
+        "A. File dapat diakses melalui berbagai perangkat",
+        "B. Kapasitas penyimpanan dapat ditingkatkan",
+        "C. Akun diambil alih orang lain akibat kata sandi yang lemah atau bocor",
+        "D. Dokumen dapat dibagikan",
+        "E. File dapat diunduh"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 43,
+      "teks_pertanyaan": "Cara yang tepat untuk menjaga keamanan file di Google Drive adalah ....",
+      "pilihan_jawaban": [
+        "A. Membagikan kata sandi kepada teman",
+        "B. Menggunakan kata sandi yang kuat dan mengaktifkan verifikasi dua langkah",
+        "C. Mengatur semua file menjadi publik",
+        "D. Menggunakan satu kata sandi untuk semua akun",
+        "E. Mengabaikan pemberitahuan keamanan"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 44,
+      "teks_pertanyaan": "Perbedaan penyimpanan lokal dan cloud storage adalah ....",
+      "pilihan_jawaban": [
+        "A. Penyimpanan lokal menggunakan perangkat sendiri, sedangkan cloud storage menggunakan server melalui jaringan internet",
+        "B. Penyimpanan lokal selalu gratis, sedangkan cloud storage selalu berbayar",
+        "C. Cloud storage tidak dapat menyimpan dokumen",
+        "D. Penyimpanan lokal hanya dapat digunakan melalui smartphone",
+        "E. Keduanya tidak memiliki perbedaan"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 45,
+      "teks_pertanyaan": "Salah satu kekurangan penggunaan layanan cloud storage gratis adalah ....",
+      "pilihan_jawaban": [
+        "A. Tidak dapat menyimpan dokumen",
+        "B. Tidak dapat digunakan untuk berbagi file",
+        "C. Tidak dapat menyimpan gambar",
+        "D. Kapasitas penyimpanan biasanya memiliki batas tertentu",
+        "E. Tidak dapat diakses melalui akun pengguna"
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 46,
+      "teks_pertanyaan": "Ketika seseorang menghapus file dari Google Drive, tindakan yang sebaiknya dilakukan jika file tersebut masih dibutuhkan adalah ....",
+      "pilihan_jawaban": [
+        "A. Menghapus akun Google",
+        "B. Memeriksa folder Sampah/Trash dan memulihkan file jika masih tersedia",
+        "C. Mengganti perangkat",
+        "D. Menghapus semua dokumen lain",
+        "E. Membuat akun baru tanpa memeriksa file"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 47,
+      "teks_pertanyaan": "Keuntungan menggunakan Google Docs, Google Sheets, dan Google Slides dalam satu proyek sekolah adalah ....",
+      "pilihan_jawaban": [
+        "A. Setiap aplikasi hanya dapat digunakan secara terpisah",
+        "B. Ketiganya dapat saling mendukung dalam membuat proposal, mengolah anggaran, dan menyajikan presentasi",
+        "C. Ketiganya hanya digunakan untuk menyimpan foto",
+        "D. Semua pekerjaan harus dilakukan secara offline",
+        "E. Tidak dapat digunakan secara bersama-sama"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 48,
+      "teks_pertanyaan": "Google Slides digunakan untuk membuat presentasi proyek sekolah. Agar tampilan presentasi seragam dari awal hingga akhir, fitur yang paling tepat digunakan adalah ....",
+      "pilihan_jawaban": [
+        "A. Animation",
+        "B. Theme",
+        "C. Filter",
+        "D. Sort",
+        "E. Comment"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 49,
+      "teks_pertanyaan": "Ketika pemilik file Google Drive mengubah pengaturan akses dari Restricted menjadi Anyone with the link, maka ....",
+      "pilihan_jawaban": [
+        "A. File otomatis terhapus",
+        "B. File hanya dapat dibuka oleh pemilik",
+        "C. Orang yang memiliki tautan dapat mengakses file sesuai izin yang ditetapkan",
+        "D. Semua orang dapat mengedit file tanpa batas",
+        "E. File berpindah ke akun Google orang lain"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 50,
+      "teks_pertanyaan": "Dalam kolaborasi Google Drive, seorang anggota kelompok tidak dapat membuka file yang dibagikan karena muncul pesan meminta akses. Tindakan yang tepat adalah ....",
+      "pilihan_jawaban": [
+        "A. Menghapus file dari Google Drive",
+        "B. Membuat akun Google baru",
+        "C. Mengubah nama file",
+        "D. Meminta pemilik file memberikan izin akses yang sesuai",
+        "E. Menghapus aplikasi Google Drive dari smartphone"
+      ],
+      "kunci_jawaban": "D"
+    }
+  ]
+}
