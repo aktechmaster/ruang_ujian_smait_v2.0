@@ -1,0 +1,610 @@
+{
+  "metadata": {
+    "mata_pelajaran": "PAI",
+    "jenis_ujian": "ASAS_GANJIL",
+    "jumlah_soal": 50,
+    "durasi_menit": 60
+  },
+  "bank_soal": [
+    {
+      "id_soal": 1,
+      "teks_pertanyaan": "Islam menekankan pentingnya penggunaan akal untuk berpikir kritis. Dalam kehidupan sehari-hari, seorang Muslim yang kritis tidak sekadar menerima informasi begitu saja, tetapi menimbang kebenarannya dengan dalil dan bukti. Dari uraian ini, sikap berpikir kritis yang benar adalah ....",
+      "pilihan_jawaban": [
+        "A. Menolak semua pendapat yang berbeda",
+        "B. Mengikuti mayoritas tanpa berpikir panjang",
+        "C. Menggunakan akal untuk menimbang dan menguji kebenaran berdasarkan Al-Qur’an dan hadis",
+        "D. Berdebat hanya untuk menunjukkan kepintaran",
+        "E. Membantah semua informasi dari orang lain"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 2,
+      "teks_pertanyaan": "Dalam Al-Qur’an banyak dijumpai seruan <i>afala ta‘qilun</i> (apakah kamu tidak berakal?). Seruan ini merupakan ajakan Allah agar manusia tidak hidup secara pasif, tetapi aktif menggunakan pikirannya untuk menelaah ciptaan Allah. Hal ini menunjukkan bahwa Islam sangat mendorong ....",
+      "pilihan_jawaban": [
+        "A. Pemanfaatan akal untuk berpikir kritis dalam memahami tanda-tanda kebesaran Allah",
+        "B. Larangan berpikir terlalu jauh agar tidak salah",
+        "C. Menjadikan akal sebagai pengganti wahyu",
+        "D. Mengabaikan pengetahuan modern",
+        "E. Mengandalkan intuisi tanpa belajar"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 3,
+      "teks_pertanyaan": "Seorang pelajar yang terbiasa berpikir kritis akan selalu berhati-hati dalam menerima pendapat, tidak tergesa-gesa, dan tetap menghargai orang lain. Dengan demikian, berpikir kritis dalam Islam selalu berkaitan dengan sikap ....",
+      "pilihan_jawaban": [
+        "A. Menganggap semua pendapatnya paling benar",
+        "B. Berani menolak setiap pendapat guru",
+        "C. Mencari kebenaran dengan tetap rendah hati dan menghargai pendapat orang lain",
+        "D. Tidak mau menerima masukan dari siapa pun",
+        "E. Hanya mendengarkan kelompoknya sendiri"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 4,
+      "teks_pertanyaan": "Allah memerintahkan manusia untuk memperhatikan langit, bumi, dan segala isinya. Ayat-ayat yang mengandung perintah tersebut dikenal dengan istilah ayat kauniyah, yaitu ....",
+      "pilihan_jawaban": [
+        "A. Ayat-ayat tentang hukum halal dan haram",
+        "B. Ayat-ayat tentang kisah para nabi",
+        "C. Ayat-ayat yang berhubungan dengan fenomena alam semesta sebagai tanda kebesaran Allah",
+        "D. Ayat-ayat tentang perintah salat",
+        "E. Ayat-ayat tentang ganjaran surga dan neraka"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 5,
+      "teks_pertanyaan": "Dalam era modern, membiasakan berpikir kritis bagi generasi muda sangat penting. Mereka akan mampu menghadapi banyak informasi yang beredar, termasuk berita bohong (hoaks). Dampak positif dari berpikir kritis adalah ....",
+      "pilihan_jawaban": [
+        "A. Mudah terpengaruh oleh berita bohong",
+        "B. Selalu ragu dalam mengambil keputusan",
+        "C. Mampu menyeleksi informasi secara bijak dan bertanggung jawab",
+        "D. Menolak semua perkembangan zaman",
+        "E. Menganggap dirinya paling hebat dalam segala hal"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 6,
+      "teks_pertanyaan": "Rasulullah saw. bersabda bahwa menuntut ilmu adalah kewajiban setiap Muslim. Hadis ini menunjukkan bahwa dalam Islam, ilmu tidak terbatas pada agama saja, melainkan juga ilmu umum yang bermanfaat. Oleh karena itu, mencintai IPTEK dalam Islam berarti ....",
+      "pilihan_jawaban": [
+        "A. Hanya ilmu agama yang wajib dipelajari",
+        "B. Ilmu umum lebih penting dari agama",
+        "C. Semua ilmu bermanfaat, baik agama maupun sains, wajib dipelajari dengan sungguh-sungguh",
+        "D. Ilmu pengetahuan modern boleh dipelajari asal tidak lebih tinggi dari agama",
+        "E. Hanya laki-laki yang wajib menuntut ilmu"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 7,
+      "teks_pertanyaan": "Pada masa kejayaan Islam, banyak lahir ilmuwan Muslim yang menghasilkan karya besar dalam bidang sains, kedokteran, dan teknologi. Tokoh-tokoh seperti Ibnu Sina, Al-Khawarizmi, dan Al-Biruni menunjukkan bahwa ....",
+      "pilihan_jawaban": [
+        "A. Islam hanya membahas hukum fikih",
+        "B. Islam menolak filsafat dan logika",
+        "C. Islam mendorong pengembangan ilmu pengetahuan dan teknologi",
+        "D. Islam menutup diri dari peradaban lain",
+        "E. Islam tidak melahirkan ilmuwan berpengaruh"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 8,
+      "teks_pertanyaan": "Semangat mencintai ilmu pengetahuan dan teknologi dalam Islam tidak boleh lepas dari nilai akhlak. Artinya, setiap ilmu yang dipelajari harus diarahkan untuk ....",
+      "pilihan_jawaban": [
+        "A. Kesombongan pribadi karena memiliki banyak ilmu",
+        "B. Memanfaatkan ilmu demi kemaslahatan umat manusia",
+        "C. Menjadikan ilmu sebagai tujuan hidup satu-satunya",
+        "D. Mengabaikan aspek keimanan",
+        "E. Membandingkan kehebatan diri dengan orang lain"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 9,
+      "teks_pertanyaan": "Berpikir kritis menurut Islam tidaklah bebas sebebas-bebasnya, melainkan memiliki rambu-rambu. Rambu utama tersebut adalah ....",
+      "pilihan_jawaban": [
+        "A. Pengaruh media sosial",
+        "B. Hawa nafsu dan keinginan pribadi",
+        "C. Bimbingan Al-Qur’an dan hadis sebagai pedoman utama hidup",
+        "D. Tradisi masyarakat setempat",
+        "E. Perasaan semata tanpa dalil"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 10,
+      "teks_pertanyaan": "Globalisasi membawa banyak pengaruh, baik positif maupun negatif. Seorang pelajar Muslim yang mencintai IPTEK harus bisa mengambil manfaat dari globalisasi dengan sikap ....",
+      "pilihan_jawaban": [
+        "A. Menolak semua budaya asing tanpa pertimbangan",
+        "B. Menerima semua budaya baru tanpa seleksi",
+        "C. Memilih teknologi yang bermanfaat dan tidak bertentangan dengan ajaran Islam",
+        "D. Mengabaikan perkembangan zaman agar tetap sederhana",
+        "E. Menggunakan teknologi hanya untuk hiburan"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 11,
+      "teks_pertanyaan": "Salah satu tanda seseorang mencintai ilmu pengetahuan adalah sikap rajin belajar dan membaca. Seorang pelajar yang menunjukkan cinta pada ilmu akan ....",
+      "pilihan_jawaban": [
+        "A. Belajar hanya jika ada ujian",
+        "B. Malas membaca buku atau mencari referensi",
+        "C. Rajin belajar, membaca, dan berdiskusi untuk menambah wawasan",
+        "D. Menunggu informasi datang dari orang lain",
+        "E. Menyimpan pengetahuan untuk dirinya sendiri"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 12,
+      "teks_pertanyaan": "Di era digital, informasi menyebar dengan cepat. Pelajar Muslim yang berpikir kritis tidak akan langsung percaya, melainkan ....",
+      "pilihan_jawaban": [
+        "A. Langsung menyebarkan berita tanpa memverifikasi",
+        "B. Menolak semua informasi digital",
+        "C. Mengecek kebenaran informasi sebelum menyebarkannya",
+        "D. Mengikuti arus opini tanpa pertimbangan",
+        "E. Tidak peduli terhadap informasi apa pun"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 13,
+      "teks_pertanyaan": "Ilmu pengetahuan dalam Islam bukan sekadar untuk duniawi, tetapi juga sebagai sarana ibadah. Oleh karena itu, ilmu harus diarahkan untuk ....",
+      "pilihan_jawaban": [
+        "A. Mengejar keuntungan materi semata",
+        "B. Memperkuat kedudukan sosial",
+        "C. Memberikan manfaat bagi kehidupan manusia serta menjaga kelestarian alam",
+        "D. Meningkatkan persaingan tidak sehat",
+        "E. Membuat manusia semakin jauh dari Allah"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 14,
+      "teks_pertanyaan": "Jika umat Islam menguasai ilmu pengetahuan dan teknologi dengan benar, maka hasilnya adalah ....",
+      "pilihan_jawaban": [
+        "A. Cinta dunia berlebihan",
+        "B. Ilmu digunakan untuk kebaikan umat dan jalan mendekatkan diri kepada Allah",
+        "C. Timbul kesombongan karena merasa pintar",
+        "D. Agama tidak lagi dibutuhkan",
+        "E. Ilmu hanya untuk kepentingan individu"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 15,
+      "teks_pertanyaan": "Rasulullah saw. bersabda bahwa orang yang hari ini lebih baik dari kemarin adalah orang yang beruntung. Hadis ini mendorong umat Islam agar ....",
+      "pilihan_jawaban": [
+        "A. Terus meningkatkan kualitas diri melalui ilmu dan amal",
+        "B. Tidak perlu belajar ilmu pengetahuan",
+        "C. Hidup apa adanya tanpa usaha",
+        "D. Menolak IPTEK karena hanya urusan dunia",
+        "E. Tidak berusaha memperbaiki diri"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 16,
+      "teks_pertanyaan": "Dalam Islam, berpikir kritis tidak hanya soal logika rasional, melainkan juga ....",
+      "pilihan_jawaban": [
+        "A. Mengikuti pendapat tokoh tertentu saja",
+        "B. Mengabaikan hati nurani",
+        "C. Menggunakan akal sehat yang disinari dengan iman dan takwa",
+        "D. Menolak semua tradisi masyarakat",
+        "E. Mengandalkan emosi semata"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 17,
+      "teks_pertanyaan": "Sejarah mencatat banyak tokoh Muslim yang berjasa dalam IPTEK. Misalnya, penemu sistem aljabar yang sangat penting dalam matematika adalah ....",
+      "pilihan_jawaban": [
+        "A. Ibnu Khaldun",
+        "B. Al-Ghazali",
+        "C. Al-Khawarizmi",
+        "D. Imam Syafi'i",
+        "E. Ibnu Katsir"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 18,
+      "teks_pertanyaan": "Mencintai IPTEK berarti memanfaatkan waktu sebaik-baiknya, sebab ....",
+      "pilihan_jawaban": [
+        "A. Waktu tidak berharga bagi seorang pelajar",
+        "B. Ilmu hanya bisa dipahami saat ujian",
+        "C. Waktu yang hilang tidak dapat kembali, sedangkan ilmu diperoleh dengan ketekunan dan disiplin",
+        "D. Belajar bisa ditunda kapan saja",
+        "E. Ilmu pengetahuan tidak membutuhkan usaha"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 19,
+      "teks_pertanyaan": "Cara seorang pelajar Muslim menunjukkan etos belajar dan cinta IPTEK adalah ....",
+      "pilihan_jawaban": [
+        "A. Rajin membaca Al-Qur’an sekaligus mempelajari ilmu pengetahuan modern",
+        "B. Menghabiskan waktu dengan gadget tanpa arah",
+        "C. Menghindari diskusi dan penelitian",
+        "D. Meremehkan pelajaran sains",
+        "E. Belajar hanya jika disuruh orang tua"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 20,
+      "teks_pertanyaan": "Wahyu pertama yang turun kepada Nabi Muhammad saw. adalah <i>Iqra’</i> (bacalah). Hal ini menjadi dasar bahwa ....",
+      "pilihan_jawaban": [
+        "A. Islam hanya menekankan membaca Al-Qur’an",
+        "B. Membaca tidak penting selain untuk ibadah",
+        "C. Membaca adalah pintu ilmu pengetahuan dan dasar mencintai ilmu serta teknologi",
+        "D. Umat Islam tidak perlu mempelajari ilmu umum",
+        "E. Membaca hanya untuk kalangan tertentu"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 21,
+      "teks_pertanyaan": "Seorang siswa berjanji kepada temannya untuk belajar bersama sebelum ujian. Namun, ketika hari yang dijanjikan tiba, ia sengaja tidak datang tanpa alasan yang jelas. Sikap seperti ini dalam pandangan Islam akan menyebabkan ....",
+      "pilihan_jawaban": [
+        "A. Mendapat lebih banyak teman baru",
+        "B. Menjadi lebih dipercaya dalam pergaulan",
+        "C. Hilangnya kepercayaan dari orang lain dan tergolong sifat munafik",
+        "D. Tetap dipuji karena dianggap sibuk",
+        "E. Mendapatkan keuntungan pribadi"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 22,
+      "teks_pertanyaan": "Dalam QS. Al-Isra’ ayat 34, Allah memerintahkan agar manusia menepati janji karena janji akan diminta pertanggungjawaban. Hal ini menunjukkan bahwa ....",
+      "pilihan_jawaban": [
+        "A. Janji hanya berlaku untuk urusan besar saja",
+        "B. Janji boleh diabaikan jika lupa",
+        "C. Janji adalah amanah yang wajib dijaga",
+        "D. Janji dapat dipermainkan sesuai keinginan",
+        "E. Janji hanya berlaku kepada keluarga"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 23,
+      "teks_pertanyaan": "Orang yang senantiasa bersyukur akan merasa cukup dan tidak mudah iri terhadap orang lain. Sikap ini menjadikannya ....",
+      "pilihan_jawaban": [
+        "A. Selalu gelisah dan resah",
+        "B. Mudah menyalahkan keadaan",
+        "C. Rendah hati, tenang, dan dekat dengan Allah",
+        "D. Sombong dengan nikmat yang dimiliki",
+        "E. Mudah menyerah dalam kesulitan"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 24,
+      "teks_pertanyaan": "Bersyukur dengan nikmat harta berarti seseorang ....",
+      "pilihan_jawaban": [
+        "A. Menggunakannya hanya untuk kepentingan diri sendiri",
+        "B. Menimbunnya agar terlihat kaya",
+        "C. Membelanjakannya untuk kemewahan berlebihan",
+        "D. Memanfaatkannya untuk membantu sesama dan berinfak di jalan Allah",
+        "E. Menggunakannya untuk bersaing dalam kemewahan"
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 25,
+      "teks_pertanyaan": "Syukur tidak hanya dilakukan dengan lisan, tetapi juga perbuatan. Contoh nyata syukur dalam perbuatan adalah ....",
+      "pilihan_jawaban": [
+        "A. Mengucapkan doa setiap pagi lalu tidak berusaha",
+        "B. Menggunakan kesehatan untuk beribadah dan menolong sesama",
+        "C. Membicarakan nikmat agar dipuji orang lain",
+        "D. Membandingkan nikmat dengan milik orang lain",
+        "E. Menyembunyikan nikmat agar tidak diketahui orang"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 26,
+      "teks_pertanyaan": "Rasulullah saw. mengingatkan bahwa banyak orang masuk neraka karena tidak bisa menjaga lisannya. Hal ini menunjukkan bahwa ....",
+      "pilihan_jawaban": [
+        "A. Lisan tidak begitu berbahaya",
+        "B. Ucapan tidak akan dimintai pertanggungjawaban",
+        "C. Setiap kata yang keluar dari mulut harus dijaga kebenarannya",
+        "D. Menghina orang lain boleh dilakukan jika bercanda",
+        "E. Lisan bebas digunakan tanpa batas"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 27,
+      "teks_pertanyaan": "Dalam kehidupan sehari-hari, menjaga lisan berarti ....",
+      "pilihan_jawaban": [
+        "A. Berkata sesuai fakta, menghindari bohong, dan tidak menyakiti hati orang lain",
+        "B. Berbicara sepuasnya meski menyakitkan",
+        "C. Mengumbar kata-kata kotor agar terlihat berani",
+        "D. Membicarakan kekurangan orang lain di belakangnya",
+        "E. Menghina orang lain supaya dihormati"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 28,
+      "teks_pertanyaan": "Hadis Nabi saw. menyebutkan, \"Barang siapa beriman kepada Allah dan hari akhir, hendaklah berkata baik atau diam.\" Dari hadis ini dapat dipahami bahwa ....",
+      "pilihan_jawaban": [
+        "A. Diam lebih utama daripada berkata benar",
+        "B. Semua perkataan tidak ada nilainya",
+        "C. Berbicara hanya ketika ada manfaatnya",
+        "D. Mengkritik orang lain harus dengan kasar",
+        "E. Menggunakan lisan untuk memalukan orang lain"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 29,
+      "teks_pertanyaan": "Menutupi aib orang lain adalah perbuatan mulia. Sebaliknya, orang yang suka membuka aib saudaranya akan ....",
+      "pilihan_jawaban": [
+        "A. Mendapat banyak teman baru",
+        "B. Dihormati masyarakat",
+        "C. Dibalas Allah dengan membuka aibnya di dunia dan akhirat",
+        "D. Mendapatkan pahala besar",
+        "E. Dianggap sebagai orang bijak"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 30,
+      "teks_pertanyaan": "Dalam kehidupan bermasyarakat, orang yang suka menutupi aib orang lain akan menciptakan suasana ....",
+      "pilihan_jawaban": [
+        "A. Penuh kebencian",
+        "B. Saling menghormati dan penuh kasih sayang",
+        "C. Sering terjadi perpecahan",
+        "D. Saling menjelekkan",
+        "E. Tidak saling percaya"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 31,
+      "teks_pertanyaan": "Memenuhi janji, bersyukur, menjaga lisan, dan menutupi aib orang lain adalah perilaku yang menunjukkan ....",
+      "pilihan_jawaban": [
+        "A. Kepandaian berbicara",
+        "B. Kepintaran dalam bergaul",
+        "C. Bukti keimanan yang kuat kepada Allah Swt.",
+        "D. Kemampuan menguasai orang lain",
+        "E. Kecerdasan dalam berdiskusi"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 32,
+      "teks_pertanyaan": "Seorang pelajar yang terbiasa menepati janji akan ....",
+      "pilihan_jawaban": [
+        "A. Sulit dipercaya orang lain",
+        "B. Mudah dianggap pembohong",
+        "C. Dipercaya guru dan teman-temannya",
+        "D. Selalu dimarahi orang tua",
+        "E. Dijauhi teman sekelasnya"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 33,
+      "teks_pertanyaan": "Orang yang tidak mau bersyukur akan selalu merasa kurang dengan apa yang dimiliki. Sikap ini akan menjadikannya ....",
+      "pilihan_jawaban": [
+        "A. Tenang dan sabar dalam hidup",
+        "B. Mudah mengeluh dan tidak pernah puas",
+        "C. Lebih dekat dengan Allah Swt.",
+        "D. Semakin ikhlas dalam ibadah",
+        "E. Disiplin dan rajin berusaha"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 34,
+      "teks_pertanyaan": "Dalam kehidupan modern, menjaga lisan di media sosial sangat penting karena ....",
+      "pilihan_jawaban": [
+        "A. Semua komentar akan dihapus otomatis",
+        "B. Perkataan di media sosial tidak berpengaruh",
+        "C. Tulisan dan ucapan juga akan dimintai pertanggungjawaban di akhirat",
+        "D. Media sosial bebas digunakan untuk apa pun",
+        "E. Ucapan kasar akan selalu dianggap wajar"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 35,
+      "teks_pertanyaan": "Menutupi aib orang lain bukan berarti membiarkan kesalahannya, melainkan ....",
+      "pilihan_jawaban": [
+        "A. Menasihati secara bijak tanpa mempermalukan di depan umum",
+        "B. Membiarkan kesalahan terus berulang",
+        "C. Mengumumkan kesalahan agar orang lain tahu",
+        "D. Membicarakan kekurangan dengan banyak orang",
+        "E. Membalas kesalahan dengan kesalahan"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 36,
+      "teks_pertanyaan": "Wali Songo merupakan sembilan tokoh ulama yang memiliki peran penting dalam penyebaran Islam di Pulau Jawa. Salah satu keberhasilan dakwah Wali Songo adalah menggunakan pendekatan budaya dan tradisi masyarakat setempat tanpa meninggalkan prinsip-prinsip akidah Islam. Nilai keteladanan yang dapat diambil dari metode dakwah tersebut adalah ....",
+      "pilihan_jawaban": [
+        "A. Menghilangkan seluruh kebudayaan masyarakat agar mudah menerima Islam",
+        "B. Mengutamakan kekuasaan politik dalam menyebarkan ajaran Islam",
+        "C. Menggunakan pendekatan yang bijaksana dan menyesuaikan metode dakwah dengan kondisi masyarakat",
+        "D. Membatasi dakwah hanya kepada masyarakat yang memiliki pendidikan tinggi",
+        "E. Menyebarkan Islam dengan memaksakan perubahan tradisi secara langsung"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 37,
+      "teks_pertanyaan": "Syekh Muhammad Arsyad al-Banjari merupakan salah satu ulama besar dari Kalimantan Selatan. Beliau dikenal melalui karya tulisnya yang berjudul <i>Sabilal Muhtadin</i>. Peran penting beliau dalam perkembangan Islam di Indonesia adalah ....",
+      "pilihan_jawaban": [
+        "A. Mengembangkan pemikiran politik Islam di wilayah Sumatra Barat",
+        "B. Menyebarkan Islam melalui perdagangan rempah-rempah di Maluku",
+        "C. Mengembangkan ilmu fikih dan pendidikan Islam melalui karya-karya keilmuan",
+        "D. Mendirikan organisasi Muhammadiyah di Yogyakarta",
+        "E. Memperkenalkan ajaran Islam melalui kesenian wayang kulit"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 38,
+      "teks_pertanyaan": "KH. Ahmad Dahlan dikenal sebagai pendiri organisasi Muhammadiyah pada tahun 1912. Salah satu gagasan pembaruannya adalah mengembangkan pendidikan Islam yang memadukan ilmu agama dan ilmu pengetahuan umum. Tujuan utama gagasan tersebut adalah ....",
+      "pilihan_jawaban": [
+        "A. Menghapus seluruh sistem pendidikan tradisional yang berkembang di masyarakat",
+        "B. Memisahkan pendidikan agama dari kehidupan sosial masyarakat",
+        "C. Mencetak generasi Muslim yang memiliki pemahaman agama sekaligus kemampuan menghadapi perkembangan zaman",
+        "D. Mengutamakan pendidikan umum dan menghilangkan pembelajaran Al-Qur'an",
+        "E. Membatasi pendidikan hanya bagi masyarakat perkotaan"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 39,
+      "teks_pertanyaan": "Buya Hamka merupakan ulama, sastrawan, dan pemikir Islam Indonesia yang menghasilkan karya tafsir terkenal, yaitu <i>Tafsir Al-Azhar</i>. Kontribusi utama beliau dalam perkembangan Islam di Indonesia adalah ....",
+      "pilihan_jawaban": [
+        "A. Mengembangkan dakwah Islam melalui karya tafsir, sastra, dan pemikiran yang mudah dipahami masyarakat",
+        "B. Memperkenalkan metode dakwah melalui pertunjukan wayang kulit",
+        "C. Mendirikan organisasi Nahdlatul Ulama bersama KH. Hasyim Asy'ari",
+        "D. Mengembangkan ilmu fikih melalui kitab Sabilal Muhtadin",
+        "E. Memimpin penyebaran Islam di wilayah Maluku pada abad ke-15"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 40,
+      "teks_pertanyaan": "Syekh Nawawi al-Bantani merupakan ulama Indonesia yang dikenal luas di dunia Islam, khususnya di Makkah. Beliau menghasilkan banyak karya kitab yang dipelajari di berbagai pesantren. Hal yang menunjukkan keistimewaan peran beliau adalah ....",
+      "pilihan_jawaban": [
+        "A. Mengembangkan dakwah Islam hanya melalui kegiatan perdagangan",
+        "B. Mengutamakan penyebaran Islam melalui jalur pemerintahan",
+        "C. Menjadi ulama produktif yang memberikan kontribusi besar dalam pengembangan ilmu keislaman melalui karya tulis",
+        "D. Menolak penggunaan kitab-kitab klasik dalam pendidikan pesantren",
+        "E. Mengembangkan pendidikan Islam dengan menghilangkan pembelajaran ilmu fikih"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 41,
+      "teks_pertanyaan": "Dalam sejarah perkembangan Islam di Indonesia, ulama tidak hanya berperan sebagai pendidik agama, tetapi juga sebagai pembimbing masyarakat dalam kehidupan sosial dan kebangsaan. Contoh peran tersebut adalah ....",
+      "pilihan_jawaban": [
+        "A. Membatasi kegiatan dakwah hanya pada pengajaran ibadah mahdhah",
+        "B. Menghindari keterlibatan dalam persoalan pendidikan dan kemasyarakatan",
+        "C. Memberikan pendidikan, membimbing moral masyarakat, serta ikut memperjuangkan kemerdekaan dan persatuan bangsa",
+        "D. Mengutamakan kepentingan kelompok tertentu daripada kepentingan umat",
+        "E. Mengembangkan ajaran Islam hanya melalui kegiatan politik praktis"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 42,
+      "teks_pertanyaan": "Seorang siswa ingin meneladani perjuangan para ulama Indonesia dalam mengembangkan Islam. Ia kemudian aktif mengikuti kegiatan keagamaan, rajin belajar, menghormati perbedaan, serta menggunakan media sosial untuk menyampaikan pesan-pesan kebaikan. Perilaku tersebut mencerminkan ....",
+      "pilihan_jawaban": [
+        "A. Keinginan memperoleh popularitas melalui kegiatan keagamaan",
+        "B. Pengamalan nilai perjuangan ulama melalui pendidikan, akhlak, toleransi, dan dakwah yang sesuai dengan perkembangan zaman",
+        "C. Upaya meniru seluruh kebiasaan ulama tanpa mempertimbangkan perkembangan zaman",
+        "D. Sikap membatasi dakwah hanya kepada teman yang memiliki pemikiran sama",
+        "E. Keinginan menggantikan peran ulama dalam seluruh persoalan keagamaan"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 43,
+      "teks_pertanyaan": "Syekh Yusuf al-Makassari merupakan ulama besar asal Sulawesi Selatan yang dikenal sebagai tokoh penyebar Islam sekaligus pejuang melawan penjajahan. Beliau bahkan diasingkan oleh pemerintah kolonial karena perjuangannya. Keteladanan utama yang dapat diambil dari perjuangan beliau adalah ....",
+      "pilihan_jawaban": [
+        "A. Mengutamakan pengembangan perdagangan daripada pendidikan agama",
+        "B. Memisahkan perjuangan keagamaan dari kehidupan sosial masyarakat",
+        "C. Memiliki keberanian, keteguhan iman, dan semangat memperjuangkan keadilan",
+        "D. Menghindari konflik dengan mengorbankan prinsip-prinsip agama",
+        "E. Membatasi dakwah hanya kepada masyarakat yang memiliki kedudukan tinggi"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 44,
+      "teks_pertanyaan": "Abdurrauf as-Singkili merupakan ulama besar dari Aceh yang memiliki kontribusi penting dalam perkembangan ilmu tafsir di Nusantara. Salah satu karya terkenalnya adalah <i>Tarjuman al-Mustafid</i>. Kontribusi utama karya tersebut bagi umat Islam Indonesia adalah ....",
+      "pilihan_jawaban": [
+        "A. Menjadi salah satu karya tafsir Al-Qur'an berbahasa Melayu yang membantu masyarakat memahami kandungan Al-Qur'an",
+        "B. Menjadi kitab utama dalam pembahasan sejarah kerajaan Islam di Jawa",
+        "C. Menjelaskan metode dakwah melalui kesenian dan kebudayaan",
+        "D. Menjadi pedoman utama dalam sistem pemerintahan kerajaan Islam",
+        "E. Mengembangkan ilmu perdagangan berdasarkan prinsip ekonomi Islam"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 45,
+      "teks_pertanyaan": "Perkembangan dakwah Islam di Indonesia menunjukkan bahwa para ulama memiliki metode yang beragam, mulai dari pendidikan pesantren, penulisan kitab, perdagangan, hingga pendekatan budaya. Faktor utama yang menyebabkan dakwah para ulama dapat diterima oleh masyarakat adalah ....",
+      "pilihan_jawaban": [
+        "A. Para ulama menggunakan kekuasaan politik untuk memaksa masyarakat memeluk Islam",
+        "B. Para ulama menghindari interaksi dengan tradisi dan kebudayaan masyarakat",
+        "C. Para ulama hanya menyampaikan ajaran Islam kepada kelompok masyarakat tertentu",
+        "D. Para ulama menggabungkan keteladanan akhlak, pendekatan persuasif, pendidikan, dan pemahaman terhadap kondisi masyarakat",
+        "E. Para ulama lebih mengutamakan pembangunan fisik dibandingkan pembinaan akidah"
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 46,
+      "teks_pertanyaan": "Sunan Kalijaga dikenal sebagai salah satu Wali Songo yang menggunakan media seni dan budaya dalam berdakwah. Salah satu media dakwah yang terkenal digunakan adalah wayang kulit. Tujuan utama penggunaan media tersebut adalah ....",
+      "pilihan_jawaban": [
+        "A. Mempertahankan seluruh cerita pewayangan tanpa melakukan penyesuaian nilai",
+        "B. Menarik perhatian masyarakat agar pesan-pesan Islam dapat diterima melalui media budaya yang sudah dikenal",
+        "C. Menggantikan seluruh ajaran Islam dengan tradisi masyarakat Jawa",
+        "D. Mengembangkan seni pertunjukan sebagai tujuan utama dakwah",
+        "E. Menjadikan hiburan sebagai satu-satunya sarana pendidikan agama"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 47,
+      "teks_pertanyaan": "Seorang pelajar menggunakan teknologi kecerdasan buatan untuk membantu memahami materi pelajaran. Namun, ia tetap memeriksa kebenaran informasi dan tidak menyalin hasilnya begitu saja. Sikap tersebut mencerminkan ....",
+      "pilihan_jawaban": [
+        "A. Mengikuti perkembangan teknologi tanpa batas",
+        "B. Mengutamakan hasil daripada proses belajar",
+        "C. Berpikir kritis dan bertanggung jawab dalam memanfaatkan IPTEK",
+        "D. Menolak seluruh informasi dari teknologi",
+        "E. Mengandalkan teknologi dalam setiap pekerjaan"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 48,
+      "teks_pertanyaan": "Ketika mengetahui temannya melakukan kesalahan yang bersifat pribadi, seorang muslim tidak menyebarkannya kepada orang lain dan justru menasihatinya secara baik. Perilaku tersebut merupakan penerapan ....",
+      "pilihan_jawaban": [
+        "A. Berani menyampaikan kekurangan orang lain",
+        "B. Menjaga jarak dari teman yang berbuat salah",
+        "C. Membiarkan kesalahan tanpa nasihat",
+        "D. Menutupi aib dan menjaga kehormatan sesama muslim",
+        "E. Menghindari tanggung jawab sosial"
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 49,
+      "teks_pertanyaan": "Salah satu strategi dakwah Wali Songo yang membuat ajaran Islam mudah diterima masyarakat Indonesia adalah ....",
+      "pilihan_jawaban": [
+        "A. Menghapus seluruh tradisi masyarakat secara langsung",
+        "B. Mengutamakan kekuasaan dalam penyebaran Islam",
+        "C. Menggunakan pendekatan budaya selama tidak bertentangan dengan ajaran Islam",
+        "D. Membatasi dakwah hanya kepada kalangan bangsawan",
+        "E. Menolak seluruh bentuk kesenian lokal"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 50,
+      "teks_pertanyaan": "Seorang siswa telah berjanji kepada gurunya untuk menyelesaikan tugas kelompok tepat waktu. Ia berusaha memenuhi janji tersebut meskipun menghadapi kesulitan. Perilaku ini menunjukkan ....",
+      "pilihan_jawaban": [
+        "A. Sikap ingin dipuji oleh guru",
+        "B. Keinginan memperoleh keuntungan pribadi",
+        "C. Sikap menghindari tanggung jawab",
+        "D. Kebiasaan mengikuti perintah tanpa pertimbangan",
+        "E. Komitmen menepati janji sebagai bentuk tanggung jawab dan keimanan"
+      ],
+      "kunci_jawaban": "E"
+    }
+  ]
+}
