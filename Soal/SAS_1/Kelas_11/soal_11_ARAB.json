@@ -1,0 +1,490 @@
+{
+  "metadata": {
+    "mata_pelajaran": "Bahasa Arab",
+    "jenis_ujian": "ASAS_GANJIL",
+    "jumlah_soal": 40,
+    "durasi_menit": 60
+  },
+  "bank_soal": [
+    {
+      "id_soal": 1,
+      "teks_pertanyaan": "مَا مَعْنَى كَلِمَةِ \"مَدْرَسَة\" ؟",
+      "pilihan_jawaban": [
+        "a. Rumah",
+        "b. Sekolah",
+        "c. Masjid",
+        "d. Kantor",
+        "e. Pasar"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 2,
+      "teks_pertanyaan": "أَنَا ... إِلَى الْمَدْرَسَةِ كُلَّ يَوْمٍ.",
+      "pilihan_jawaban": [
+        "a. يَذْهَبُ",
+        "b. تَذْهَبُ",
+        "c. أَذْهَبُ",
+        "d. نَذْهَبُ",
+        "e. ذَهَبَ"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 3,
+      "teks_pertanyaan": "مَا ضِدُّ كَلِمَةِ \"كَبِير\" ؟",
+      "pilihan_jawaban": [
+        "a. جَدِيد",
+        "b. صَغِير",
+        "c. قَدِيم",
+        "d. طَوِيل",
+        "e. قَصِير"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 4,
+      "teks_pertanyaan": "الْمُدَرِّسُ يَشْرَحُ الدَّرْسَ فِي ...",
+      "pilihan_jawaban": [
+        "a. الْفَصْلِ",
+        "b. الْمَطْعَمِ",
+        "c. السُّوقِ",
+        "d. الْمَكْتَبَةِ",
+        "e. الْحَدِيقَةِ"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 5,
+      "teks_pertanyaan": "مَا مَعْنَى \"كِتَاب\" ؟",
+      "pilihan_jawaban": [
+        "a. Pena",
+        "b. Tas",
+        "c. Buku",
+        "d. Meja",
+        "e. Kursi"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 6,
+      "teks_pertanyaan": "نَحْنُ ... اللُّغَةَ الْعَرَبِيَّةَ.",
+      "pilihan_jawaban": [
+        "a. يَدْرُسُ",
+        "b. أَدْرُسُ",
+        "c. تَدْرُسُ",
+        "d. نَدْرُسُ",
+        "e. دَرَسَ"
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 7,
+      "teks_pertanyaan": "مَا الْجَمْعُ مِنْ \"طَالِب\" ؟",
+      "pilihan_jawaban": [
+        "a. طَالِبَة",
+        "b. طُلَّاب",
+        "c. مَكْتَب",
+        "d. أُسْتَاذ",
+        "e. فُصُول"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 8,
+      "teks_pertanyaan": "أَيْنَ تَسْكُنُ؟",
+      "pilihan_jawaban": [
+        "a. أَسْكُنُ فِي بَنْكُولُو",
+        "b. أَنَا طَالِبٌ",
+        "c. عِنْدِي كِتَابٌ",
+        "d. هَذَا قَلَمٌ",
+        "e. أُحِبُّ الْعَرَبِيَّةَ"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 9,
+      "teks_pertanyaan": "هَذَا ... جَدِيدٌ.",
+      "pilihan_jawaban": [
+        "a. سَيَّارَةٌ",
+        "b. مَدْرَسَةٌ",
+        "c. حَقِيبَةٌ",
+        "d. كِتَابٌ",
+        "e. سَبُّورَةٌ"
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 10,
+      "teks_pertanyaan": "مَا مَعْنَى \"مَكْتَبَة\" ؟",
+      "pilihan_jawaban": [
+        "a. Kantin",
+        "b. Perpustakaan",
+        "c. Laboratorium",
+        "d. Kelas",
+        "e. Lapangan"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 11,
+      "teks_pertanyaan": "الطَّالِبَاتُ ... فِي الْفَصْلِ.",
+      "pilihan_jawaban": [
+        "a. يَجْلِسُ",
+        "b. تَجْلِسُ",
+        "c. يَجْلِسْنَ",
+        "d. تَجْلِسْنَ",
+        "e. جَلَسَ"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 12,
+      "teks_pertanyaan": "مَا اسْمُكَ؟",
+      "pilihan_jawaban": [
+        "a. أَنَا فِي الْفَصْلِ",
+        "b. اسْمِي أَحْمَد",
+        "c. أَنَا مِنْ إِنْدُونِيسِيَا",
+        "d. أُحِبُّ الرِّيَاضَةَ",
+        "e. هَذَا بَيْتِي"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 13,
+      "teks_pertanyaan": "مَا مُفْرَدُ \"مَعَالِم\" ؟",
+      "pilihan_jawaban": [
+        "a. عِلْم",
+        "b. مَعْلَم",
+        "c. عَلَّمَ",
+        "d. مُعَلِّم",
+        "e. تَعْلِيم"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 14,
+      "teks_pertanyaan": "أَبِي يَعْمَلُ فِي ...",
+      "pilihan_jawaban": [
+        "a. الْمُسْتَشْفَى",
+        "b. الْفَاكِهَةِ",
+        "c. الْقَلَمِ",
+        "d. السَّاعَةِ",
+        "e. الْمَاءِ"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 15,
+      "teks_pertanyaan": "مَا مَعْنَى \"جَمِيل\" ؟",
+      "pilihan_jawaban": [
+        "a. Besar",
+        "b. Tinggi",
+        "c. Cantik/Indah",
+        "d. Cepat",
+        "e. Mahal"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 16,
+      "teks_pertanyaan": "عِنْدِي ... وَاحِدٌ.",
+      "pilihan_jawaban": [
+        "a. أَقْلَامٌ",
+        "b. كُتُبٌ",
+        "c. طُلَّابٌ",
+        "d. قَلَمٌ",
+        "e. حَقَائِبُ"
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 17,
+      "teks_pertanyaan": "يَذْهَبُ عَلِيٌّ إِلَى الْمَسْجِدِ لِـ ...",
+      "pilihan_jawaban": [
+        "a. الْقِرَاءَةِ",
+        "b. الصَّلَاةِ",
+        "c. الطَّعَامِ",
+        "d. اللَّعِبِ",
+        "e. النَّوْمِ"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 18,
+      "teks_pertanyaan": "مَا مَعْنَى \"سَيَّارَة\" ؟",
+      "pilihan_jawaban": [
+        "a. Kereta",
+        "b. Pesawat",
+        "c. Motor",
+        "d. Mobil",
+        "e. Kapal"
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 19,
+      "teks_pertanyaan": "التِّلْمِيذُ ... الْوَاجِبَ الْمَنْزِلِيَّ.",
+      "pilihan_jawaban": [
+        "a. يَكْتُبُ",
+        "b. تَكْتُبُ",
+        "c. نَكْتُبُ",
+        "d. أَكْتُبُ",
+        "e. كَتَبْنَا"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 20,
+      "teks_pertanyaan": "مَا مَعْنَى \"حَدِيقَة\" ؟",
+      "pilihan_jawaban": [
+        "a. Sekolah",
+        "b. Rumah",
+        "c. Kebun/Taman",
+        "d. Jalan",
+        "e. Pasar"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 21,
+      "teks_pertanyaan": "مَا مَعْنَى: \"الْمُعَلِّمُ\" ؟",
+      "pilihan_jawaban": [
+        "a. Siswa",
+        "b. Guru",
+        "c. Kepala sekolah",
+        "d. Pegawai",
+        "e. Dokter"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 22,
+      "teks_pertanyaan": "أُمِّي تَطْبُخُ فِي الْمَطْبَخِ.\n<span dir=\"ltr\">Arti kata \"<bdi>الْمَطْبَخِ</bdi>\" adalah ....</span>",
+      "pilihan_jawaban": [
+        "a. Kamar",
+        "b. Sekolah",
+        "c. Dapur",
+        "d. Ruang tamu",
+        "e. Toko"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 23,
+      "teks_pertanyaan": "مَا تَرْجَمَةُ: \"أَنَا أُحِبُّ اللُّغَةَ الْعَرَبِيَّةَ\" ؟",
+      "pilihan_jawaban": [
+        "a. Saya belajar bahasa Arab",
+        "b. Saya mengajar bahasa Arab",
+        "c. Saya menyukai bahasa Arab",
+        "d. Saya menulis bahasa Arab",
+        "e. Saya membaca bahasa Arab"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 24,
+      "teks_pertanyaan": "الطَّبِيبُ فِي الْمُسْتَشْفَى.\n<span dir=\"ltr\">Makna kata \"<bdi>الطَّبِيبُ</bdi>\" adalah ....</span>",
+      "pilihan_jawaban": [
+        "a. Guru",
+        "b. Polisi",
+        "c. Perawat",
+        "d. Dokter",
+        "e. Petani"
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 25,
+      "teks_pertanyaan": "مَا مَعْنَى: \"الْمَاءُ بَارِدٌ\" ؟",
+      "pilihan_jawaban": [
+        "a. Air itu panas",
+        "b. Air itu dingin",
+        "c. Air itu kotor",
+        "d. Air itu sedikit",
+        "e. Air itu mahal"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 26,
+      "teks_pertanyaan": "Fi'il madhi adalah kata kerja yang menunjukkan ....",
+      "pilihan_jawaban": [
+        "a. Pekerjaan yang sedang dilakukan",
+        "b. Pekerjaan yang telah dilakukan",
+        "c. Pekerjaan yang akan dilakukan",
+        "d. Perintah untuk melakukan sesuatu",
+        "e. Larangan melakukan sesuatu"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 27,
+      "teks_pertanyaan": "<span dir=\"ltr\">Kata kerja \"<bdi>كَتَبَ</bdi>\" memiliki arti ....</span>",
+      "pilihan_jawaban": [
+        "a. Sedang menulis",
+        "b. Tulislah!",
+        "c. Telah menulis",
+        "d. Akan membaca",
+        "e. Telah membaca"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 28,
+      "teks_pertanyaan": "<span dir=\"ltr\">Bentuk fi'il madhi dari kata \"<bdi>يَذْهَبُ</bdi>\" adalah ....</span>",
+      "pilihan_jawaban": [
+        "a. اِذْهَبْ",
+        "b. ذَهَبَ",
+        "c. ذَاهِبٌ",
+        "d. يَذْهَبُ",
+        "e. ذَهَابٌ"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 29,
+      "teks_pertanyaan": "<span dir=\"ltr\">Perhatikan kalimat berikut!</span>\n\"<bdi>قَرَأَ أَحْمَدُ الْقُرْآنَ</bdi>\"\n<span dir=\"ltr\">Arti kalimat tersebut adalah ....</span>",
+      "pilihan_jawaban": [
+        "a. Ahmad sedang membaca Al-Qur'an",
+        "b. Ahmad telah membaca Al-Qur'an",
+        "c. Ahmad akan membaca Al-Qur'an",
+        "d. Ahmad diperintahkan membaca Al-Qur'an",
+        "e. Ahmad menghafalkan Al-Qur'an"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 30,
+      "teks_pertanyaan": "<span dir=\"ltr\">Bentuk fi'il madhi dari kata \"<bdi>يَجْلِسُ</bdi>\" adalah ....</span>",
+      "pilihan_jawaban": [
+        "a. اِجْلِسْ",
+        "b. جَالِسٌ",
+        "c. جَلَسَ",
+        "d. جُلُوسٌ",
+        "e. يَجْلِسُ"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 31,
+      "teks_pertanyaan": "Fi'il mudhari' adalah kata kerja yang menunjukkan pekerjaan ....",
+      "pilihan_jawaban": [
+        "a. Telah selesai dilakukan",
+        "b. Sedang atau akan dilakukan",
+        "c. Berupa perintah",
+        "d. Berupa larangan",
+        "e. Tidak memiliki waktu"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 32,
+      "teks_pertanyaan": "<span dir=\"ltr\">Kata \"<bdi>يَكْتُبُ</bdi>\" memiliki arti ....</span>",
+      "pilihan_jawaban": [
+        "a. Telah menulis",
+        "b. Sedang atau akan menulis",
+        "c. Tulislah!",
+        "d. Telah membaca",
+        "e. Bacalah!"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 33,
+      "teks_pertanyaan": "<span dir=\"ltr\">Bentuk fi'il mudhari' dari kata \"<bdi>ذَهَبَ</bdi>\" untuk dhamir <bdi>أَنَا</bdi> adalah ....</span>",
+      "pilihan_jawaban": [
+        "a. يَذْهَبُ",
+        "b. تَذْهَبُ",
+        "c. أَذْهَبُ",
+        "d. نَذْهَبُ",
+        "e. ذَهَبَ"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 34,
+      "teks_pertanyaan": "<span dir=\"ltr\">Lengkapilah kalimat berikut dengan bentuk fi'il yang tepat!</span>\n\"<bdi>هِيَ ... الدَّرْسَ فِي الْفَصْلِ</bdi>\"",
+      "pilihan_jawaban": [
+        "a. يَكْتُبُ",
+        "b. تَكْتُبُ",
+        "c. أَكْتُبُ",
+        "d. نَكْتُبُ",
+        "e. كَتَبَ"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 35,
+      "teks_pertanyaan": "Kata kerja yang termasuk fi'il mudhari' adalah ....",
+      "pilihan_jawaban": [
+        "a. ذَهَبَ",
+        "b. كَتَبَ",
+        "c. اِقْرَأْ",
+        "d. يَقْرَأُ",
+        "e. جَلَسَ"
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 36,
+      "teks_pertanyaan": "Fi'il amr adalah kata kerja yang menunjukkan ....",
+      "pilihan_jawaban": [
+        "a. Pekerjaan yang telah terjadi",
+        "b. Pekerjaan yang sedang terjadi",
+        "c. Pekerjaan yang akan terjadi",
+        "d. Perintah untuk melakukan sesuatu",
+        "e. Keterangan tempat"
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 37,
+      "teks_pertanyaan": "<span dir=\"ltr\">Arti kata \"<bdi>اِقْرَأْ</bdi>\" adalah ....</span>",
+      "pilihan_jawaban": [
+        "a. Telah membaca",
+        "b. Sedang membaca",
+        "c. Bacalah!",
+        "d. Akan membaca",
+        "e. Membaca"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 38,
+      "teks_pertanyaan": "<span dir=\"ltr\">Bentuk fi'il amr dari kata \"<bdi>يَجْلِسُ</bdi>\" adalah ....</span>",
+      "pilihan_jawaban": [
+        "a. جَلَسَ",
+        "b. يَجْلِسُ",
+        "c. اِجْلِسْ",
+        "d. جَالِسٌ",
+        "e. مَجْلِسٌ"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 39,
+      "teks_pertanyaan": "Kalimat yang menggunakan fi'il amr adalah ....",
+      "pilihan_jawaban": [
+        "a. ذَهَبَ مُحَمَّدٌ إِلَى الْمَدْرَسَةِ",
+        "b. يَكْتُبُ عَلِيٌّ الدَّرْسَ",
+        "c. اِفْتَحِ الْكِتَابَ!",
+        "d. قَرَأَ أَحْمَدُ الْقُرْآنَ",
+        "e. يَذْهَبُ الطَّالِبُ إِلَى الْمَسْجِدِ"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 40,
+      "teks_pertanyaan": "<span dir=\"ltr\">Perhatikan perubahan kata kerja berikut!</span>\n<bdi>كَتَبَ – يَكْتُبُ – اُكْتُبْ</bdi>\n<span dir=\"ltr\">Urutan jenis fi'il yang benar adalah ....</span>",
+      "pilihan_jawaban": [
+        "a. Mudhari' – Madhi – Amr",
+        "b. Madhi – Mudhari' – Amr",
+        "c. Amr – Madhi – Mudhari'",
+        "d. Madhi – Amr – Mudhari'",
+        "e. Amr – Mudhari' – Madhi"
+      ],
+      "kunci_jawaban": "B"
+    }
+  ]
+}
