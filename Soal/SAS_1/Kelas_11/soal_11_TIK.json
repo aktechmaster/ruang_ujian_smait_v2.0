@@ -1,0 +1,610 @@
+{
+  "metadata": {
+    "mata_pelajaran": "Informatika",
+    "jenis_ujian": "SAS_1",
+    "jumlah_soal": 50,
+    "durasi_menit": 90
+  },
+  "bank_soal": [
+    {
+      "id_soal": 1,
+      "teks_pertanyaan": "Manajemen file bertujuan untuk …",
+      "pilihan_jawaban": [
+        "A. Menghapus semua dokumen",
+        "B. Mengelompokkan dan mengatur file",
+        "C. Memperbesar ukuran file",
+        "D. Mempercepat internet",
+        "E. Mengganti sistem operasi"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 2,
+      "teks_pertanyaan": "Ekstensi dokumen Microsoft Word adalah …",
+      "pilihan_jawaban": [
+        "A. .jpg",
+        "B. .ppt",
+        "C. .xlsx",
+        "D. .docx",
+        "E. .mp3"
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 3,
+      "teks_pertanyaan": "Folder digunakan untuk …",
+      "pilihan_jawaban": [
+        "A. Mengedit gambar",
+        "B. Menjalankan aplikasi",
+        "C. Menghapus virus",
+        "D. Menyimpan dan mengelompokkan file",
+        "E. Membuat rumus"
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 4,
+      "teks_pertanyaan": "Google Drive merupakan contoh …",
+      "pilihan_jawaban": [
+        "A. Browser",
+        "B. Cloud Storage",
+        "C. Antivirus",
+        "D. Sistem Operasi",
+        "E. Mesin Pencari"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 5,
+      "teks_pertanyaan": "Fitur Bold berfungsi untuk …",
+      "pilihan_jawaban": [
+        "A. Menebalkan tulisan",
+        "B. Memiringkan tulisan",
+        "C. Menggaris bawahi tulisan",
+        "D. Menghapus tulisan",
+        "E. Memperbesar halaman"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 6,
+      "teks_pertanyaan": "Fitur Center digunakan untuk …",
+      "pilihan_jawaban": [
+        "A. Rata kiri",
+        "B. Rata kanan",
+        "C. Rata tengah",
+        "D. Menyalin teks",
+        "E. Menghapus paragraf"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 7,
+      "teks_pertanyaan": "Aplikasi pengolah angka adalah …",
+      "pilihan_jawaban": [
+        "A. Microsoft Word",
+        "B. Microsoft Paint",
+        "C. Microsoft PowerPoint",
+        "D. Microsoft Excel",
+        "E. Google Chrome"
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 8,
+      "teks_pertanyaan": "Kumpulan beberapa worksheet disebut …",
+      "pilihan_jawaban": [
+        "A. Folder",
+        "B. Workbook",
+        "C. Cell",
+        "D. Range",
+        "E. Column"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 9,
+      "teks_pertanyaan": "Pertemuan baris dan kolom dinamakan …",
+      "pilihan_jawaban": [
+        "A. Sheet",
+        "B. Workbook",
+        "C. Cell",
+        "D. Folder",
+        "E. Header"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 10,
+      "teks_pertanyaan": "Kolom pada Excel ditandai dengan …",
+      "pilihan_jawaban": [
+        "A. Angka",
+        "B. Huruf",
+        "C. Warna",
+        "D. Simbol",
+        "E. Nomor"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 11,
+      "teks_pertanyaan": "Baris pada Excel ditandai dengan …",
+      "pilihan_jawaban": [
+        "A. Huruf",
+        "B. Angka",
+        "C. Simbol",
+        "D. Warna",
+        "E. Gambar"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 12,
+      "teks_pertanyaan": "Alamat sel pada kolom C baris 7 adalah …",
+      "pilihan_jawaban": [
+        "A. 7C",
+        "B. C7",
+        "C. C-7",
+        "D. CC7",
+        "E. 77"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 13,
+      "teks_pertanyaan": "Data “Ahmad” termasuk jenis data …",
+      "pilihan_jawaban": [
+        "A. Teks",
+        "B. Angka",
+        "C. Mata uang",
+        "D. Persentase",
+        "E. Tanggal"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 14,
+      "teks_pertanyaan": "Data 85 termasuk jenis data …",
+      "pilihan_jawaban": [
+        "A. Audio",
+        "B. Video",
+        "C. Angka",
+        "D. Teks",
+        "E. Gambar"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 15,
+      "teks_pertanyaan": "Format mata uang digunakan untuk …",
+      "pilihan_jawaban": [
+        "A. Nama siswa",
+        "B. Nilai ujian",
+        "C. Jumlah uang",
+        "D. Tanggal",
+        "E. Persentase"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 16,
+      "teks_pertanyaan": "Fungsi Border adalah …",
+      "pilihan_jawaban": [
+        "A. Menghapus data",
+        "B. Memberi garis pada tabel",
+        "C. Mengurutkan data",
+        "D. Menghitung nilai",
+        "E. Menyimpan file"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 17,
+      "teks_pertanyaan": "Jika tulisan terpotong, solusi yang tepat adalah …",
+      "pilihan_jawaban": [
+        "A. Menghapus kolom",
+        "B. Memperlebar kolom",
+        "C. Menghapus teks",
+        "D. Menutup Excel",
+        "E. Mengubah warna"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 18,
+      "teks_pertanyaan": "Semua rumus Excel diawali dengan tanda …",
+      "pilihan_jawaban": [
+        "A. *",
+        "B. =",
+        "C. %",
+        "D. <",
+        "E. +"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 19,
+      "teks_pertanyaan": "Fungsi SUM digunakan untuk …",
+      "pilihan_jawaban": [
+        "A. Menjumlahkan data",
+        "B. Menghitung rata-rata",
+        "C. Menghitung jumlah siswa",
+        "D. Nilai tertinggi",
+        "E. Nilai terendah"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 20,
+      "teks_pertanyaan": "Rumus SUM yang benar adalah …",
+      "pilihan_jawaban": [
+        "A. SUM(A1)",
+        "B. =SUM(A1)",
+        "C. =TOTAL(A1)",
+        "D. =COUNT(A1)",
+        "E. =ADD(A1)"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 21,
+      "teks_pertanyaan": "Fungsi AVERAGE digunakan untuk …",
+      "pilihan_jawaban": [
+        "A. Nilai tertinggi",
+        "B. Jumlah data",
+        "C. Nilai rata-rata",
+        "D. Nilai terkecil",
+        "E. Mengurutkan data"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 22,
+      "teks_pertanyaan": "Rumus rata-rata yang benar adalah …",
+      "pilihan_jawaban": [
+        "A. =SUM(B2)",
+        "B. =AVERAGE(B2)",
+        "C. =COUNT(B2)",
+        "D. =MAX(B2)",
+        "E. =MIN(B2)"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 23,
+      "teks_pertanyaan": "Fungsi MAX digunakan untuk …",
+      "pilihan_jawaban": [
+        "A. Nilai terbesar",
+        "B. Nilai terkecil",
+        "C. Nilai rata-rata",
+        "D. Jumlah data",
+        "E. Total nilai"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 24,
+      "teks_pertanyaan": "Fungsi MIN digunakan untuk …",
+      "pilihan_jawaban": [
+        "A. Nilai terbesar",
+        "B. Nilai terkecil",
+        "C. Jumlah data",
+        "D. Total nilai",
+        "E. Rata-rata"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 25,
+      "teks_pertanyaan": "Fungsi COUNT digunakan untuk …",
+      "pilihan_jawaban": [
+        "A. Menjumlahkan nilai",
+        "B. Menghitung banyak data angka",
+        "C. Mengurutkan data",
+        "D. Mencari nilai terbesar",
+        "E. Menghapus data"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 26,
+      "teks_pertanyaan": "Jika terdapat 20 nilai siswa, hasil COUNT adalah …",
+      "pilihan_jawaban": [
+        "A. 18",
+        "B. 19",
+        "C. 20",
+        "D. 21",
+        "E. 22"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 27,
+      "teks_pertanyaan": "Perbedaan SUM dan COUNT adalah …",
+      "pilihan_jawaban": [
+        "A. SUM menghitung jumlah data",
+        "B. COUNT menjumlahkan nilai",
+        "C. Keduanya sama",
+        "D. COUNT mencari rata-rata",
+        "E. SUM menjumlahkan nilai, COUNT menghitung banyak data"
+      ],
+      "kunci_jawaban": "E"
+    },
+    {
+      "id_soal": 28,
+      "teks_pertanyaan": "Fungsi IF digunakan untuk …",
+      "pilihan_jawaban": [
+        "A. Mengurutkan data",
+        "B. Menjumlahkan data",
+        "C. Mengambil keputusan berdasarkan kondisi",
+        "D. Menghapus data",
+        "E. Menggambar grafik"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 29,
+      "teks_pertanyaan": "Bentuk umum fungsi IF adalah …",
+      "pilihan_jawaban": [
+        "A. =SUM()",
+        "B. =AVERAGE()",
+        "C. =COUNT()",
+        "D. =MAX()",
+        "E. =IF(kondisi, benar, salah)"
+      ],
+      "kunci_jawaban": "E"
+    },
+    {
+      "id_soal": 30,
+      "teks_pertanyaan": "Berdasarkan praktek yang sudah dilakukan, Jika KKM 75 dan nilai 80, statusnya adalah …",
+      "pilihan_jawaban": [
+        "A. Remedial",
+        "B. Belum Tuntas",
+        "C. Tuntas",
+        "D. Kosong",
+        "E. Salah"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 31,
+      "teks_pertanyaan": "Rumus IF yang benar adalah …",
+      "pilihan_jawaban": [
+        "A. =IF(I2>=75,Tuntas,Belum)",
+        "B. =IF(I2>=75,\"Tuntas\",\"Belum Tuntas\")",
+        "C. IF(I2>=75)",
+        "D. =STATUS(I2)",
+        "E. =IF(75)"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 32,
+      "teks_pertanyaan": "Fitur SORT berfungsi untuk …",
+      "pilihan_jawaban": [
+        "A. Menjumlahkan nilai",
+        "B. Mengurutkan data",
+        "C. Menghapus data",
+        "D. Menghitung rata-rata",
+        "E. Menyimpan file"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 33,
+      "teks_pertanyaan": "Fitur FILTER berfungsi untuk …",
+      "pilihan_jawaban": [
+        "A. Menghapus baris",
+        "B. Menampilkan data tertentu",
+        "C. Mengganti warna",
+        "D. Menjumlahkan data",
+        "E. Menyalin worksheet"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 34,
+      "teks_pertanyaan": "Rumus untuk mencari peringkat berdasarkan nilai tertinggi adalah …",
+      "pilihan_jawaban": [
+        "A. =SUM()",
+        "B. =RANK(I2,$I$2:$I$21,0)",
+        "C. =COUNT()",
+        "D. =IF()",
+        "E. =MIN()"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 35,
+      "teks_pertanyaan": "Keuntungan menggunakan spreadsheet adalah …",
+      "pilihan_jawaban": [
+        "A. Semua dihitung manual",
+        "B. Perhitungan lebih cepat dan akurat",
+        "C. Tidak bisa diedit",
+        "D. Harus tanpa internet",
+        "E. Hanya untuk mengetik teks"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 36,
+      "teks_pertanyaan": "Pada praktik spreadsheet, Jika nilai berubah, hasil rumus akan …",
+      "pilihan_jawaban": [
+        "A. Tetap",
+        "B. Hilang",
+        "C. Berubah otomatis",
+        "D. Menjadi nol",
+        "E. Error selalu"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 37,
+      "teks_pertanyaan": "Formula spreadsheet digunakan untuk ....",
+      "pilihan_jawaban": [
+        "A. Mengolah dan menghitung data",
+        "B. Menghias tampilan layar",
+        "C. Menghapus seluruh lembar kerja",
+        "D. Mengganti warna komputer",
+        "E. Membuat akun email"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 38,
+      "teks_pertanyaan": "Penulisan Formula untuk menunjukkan rentang A1 sampai A20 yang benar yaitu ....",
+      "pilihan_jawaban": [
+        "A. (A1-A20)",
+        "B. (A1,A20)",
+        "C. (A1;A20)",
+        "D. (A1:A20)",
+        "E. A1=A20)"
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 39,
+      "teks_pertanyaan": "Fungsi COUNTIF digunakan untuk ....",
+      "pilihan_jawaban": [
+        "A. Menjumlahkan seluruh angka",
+        "B. Menghitung rata-rata data",
+        "C. Menghitung data berdasarkan kriteria tertentu",
+        "D. Mencari nilai terbesar",
+        "E. Menghapus data yang tidak sesuai"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 40,
+      "teks_pertanyaan": "Bentuk umum formula COUNTIF yang benar adalah ....",
+      "pilihan_jawaban": [
+        "A. =COUNTIF(criteria,range)",
+        "B. =COUNTIF(range,criteria)",
+        "C. =COUNT(range,criteria)",
+        "D. =SUMIF(range)",
+        "E. =IF(range,criteria)"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 41,
+      "teks_pertanyaan": "Fungsi AND digunakan untuk memeriksa beberapa kondisi dan menghasilkan TRUE jika ....",
+      "pilihan_jawaban": [
+        "A. Semua kondisi benar",
+        "B. Semua kondisi salah",
+        "C. Hanya satu kondisi benar",
+        "D. Tidak ada data",
+        "E. Data berupa teks"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 42,
+      "teks_pertanyaan": "Bentuk umum formula AND yang benar adalah ....",
+      "pilihan_jawaban": [
+        "A. =AND(range)",
+        "B. =AND(kondisi1,kondisi2)",
+        "C. =AND(criteria,range)",
+        "D. =AND(value)",
+        "E. =AND(SUM)"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 43,
+      "teks_pertanyaan": "Fungsi OR digunakan untuk memeriksa beberapa kondisi dan menghasilkan TRUE jika ....",
+      "pilihan_jawaban": [
+        "A. Semua kondisi harus benar",
+        "B. Semua kondisi harus salah",
+        "C. Minimal satu kondisi benar",
+        "D. Tidak ada kondisi yang benar",
+        "E. Semua sel kosong"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 44,
+      "teks_pertanyaan": "Bentuk umum formula OR yang benar adalah ....",
+      "pilihan_jawaban": [
+        "A. =OR(range)",
+        "B. =OR(kondisi1,kondisi2)",
+        "C. =OR(criteria,range)",
+        "D. =OR(value)",
+        "E. =OR(SUM)"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 45,
+      "teks_pertanyaan": "Salah satu kelebihan Google Spreadsheet dibandingkan aplikasi spreadsheet yang hanya digunakan secara offline adalah ....",
+      "pilihan_jawaban": [
+        "A. Dapat digunakan untuk bekerja secara online",
+        "B. Hanya dapat dibuka di satu komputer",
+        "C. Tidak dapat menyimpan data",
+        "D. Tidak memiliki fitur perhitungan",
+        "E. Hanya dapat digunakan untuk mengetik teks"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 46,
+      "teks_pertanyaan": "Salah satu keuntungan Google Spreadsheet bagi siswa yang menggunakan smartphone adalah ....",
+      "pilihan_jawaban": [
+        "A. Harus menggunakan komputer khusus",
+        "B. Tidak dapat dibuka melalui browser",
+        "C. Dapat digunakan melalui smartphone yang terhubung internet",
+        "D. Hanya dapat digunakan tanpa akun Google",
+        "E. Tidak dapat membuat tabel"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 47,
+      "teks_pertanyaan": "Dokumen Google Spreadsheet secara otomatis tersimpan di ....",
+      "pilihan_jawaban": [
+        "A. Flashdisk",
+        "B. Hard disk komputer saja",
+        "C. Google Drive",
+        "D. Recycle Bin",
+        "E. Folder Download saja"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 48,
+      "teks_pertanyaan": "Ketika siswa mengerjakan tugas kelompok menggunakan Google Spreadsheet, mereka dapat melihat perubahan yang dilakukan anggota lain secara langsung. Keuntungan tersebut disebut ....",
+      "pilihan_jawaban": [
+        "A. Penghapusan otomatis",
+        "B. Kolaborasi secara real-time",
+        "C. Penguncian perangkat",
+        "D. Pengubahan sistem operasi",
+        "E. Pemindahan file otomatis"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 49,
+      "teks_pertanyaan": "Salah satu keuntungan menggunakan Google Spreadsheet untuk tugas kelompok adalah ....",
+      "pilihan_jawaban": [
+        "A. Setiap anggota harus membuat file sendiri",
+        "B. Data tidak dapat diperiksa anggota lain",
+        "C. Memudahkan pengumpulan dan pengolahan data bersama",
+        "D. Hanya ketua kelompok yang dapat melihat data",
+        "E. File harus selalu dikirim melalui flashdisk"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 50,
+      "teks_pertanyaan": "Google Spreadsheet dapat digunakan secara gratis dengan syarat ....",
+      "pilihan_jawaban": [
+        "A. Memiliki akun Google",
+        "B. Membeli komputer baru",
+        "C. Memiliki printer",
+        "D. Membayar setiap kali membuat tabel",
+        "E. Menginstal sistem operasi khusus"
+      ],
+      "kunci_jawaban": "A"
+    }
+  ]
+}
