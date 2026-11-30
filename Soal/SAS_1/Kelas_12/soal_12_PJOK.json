@@ -1,0 +1,610 @@
+{
+  "metadata": {
+    "mata_pelajaran": "PJOK",
+    "jenis_ujian": "ASAS_GANJIL",
+    "jumlah_soal": 50,
+    "durasi_menit": 80
+  },
+  "bank_soal": [
+    {
+      "id_soal": 1,
+      "teks_pertanyaan": "Lempar cakram merupakan salah satu cabang olahraga atletik yang termasuk nomor ....",
+      "pilihan_jawaban": [
+        "A. Lari",
+        "B. Lompat",
+        "C. Lempar",
+        "D. Jalan",
+        "E. Senam"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 2,
+      "teks_pertanyaan": "Tujuan utama dalam olahraga lempar cakram adalah ....",
+      "pilihan_jawaban": [
+        "A. Melempar cakram setinggi mungkin",
+        "B. Melempar cakram sejauh mungkin dengan teknik yang benar",
+        "C. Melempar cakram ke arah sasaran kecil",
+        "D. Mengangkat cakram setinggi mungkin",
+        "E. Memutar cakram di udara"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 3,
+      "teks_pertanyaan": "Alat utama yang digunakan dalam olahraga lempar cakram adalah ....",
+      "pilihan_jawaban": [
+        "A. Bola besi",
+        "B. Lembing",
+        "C. Tongkat",
+        "D. Cakram berbentuk piringan",
+        "E. Bola karet"
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 4,
+      "teks_pertanyaan": "Bentuk alat yang digunakan dalam olahraga lempar cakram adalah ....",
+      "pilihan_jawaban": [
+        "A. Bulat memanjang",
+        "B. Segitiga",
+        "C. Persegi",
+        "D. Kerucut",
+        "E. Piringan berbentuk lingkaran"
+      ],
+      "kunci_jawaban": "E"
+    },
+    {
+      "id_soal": 5,
+      "teks_pertanyaan": "Dalam melakukan lempar cakram, atlet melakukan gerakan ....",
+      "pilihan_jawaban": [
+        "A. Berlari lurus",
+        "B. Melompat ke depan",
+        "C. Memutar tubuh sebelum melempar",
+        "D. Duduk sambil melempar",
+        "E. Berjalan mundur"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 6,
+      "teks_pertanyaan": "Tempat yang digunakan atlet untuk melakukan lempar cakram berbentuk ....",
+      "pilihan_jawaban": [
+        "A. Persegi panjang",
+        "B. Lingkaran",
+        "C. Segitiga",
+        "D. Oval",
+        "E. Trapesium"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 7,
+      "teks_pertanyaan": "Dalam teknik memegang cakram, posisi jari-jari tangan sebaiknya ....",
+      "pilihan_jawaban": [
+        "A. Menggenggam seluruh cakram dengan kuat",
+        "B. Diletakkan pada bagian tepi cakram",
+        "C. Diletakkan di tengah cakram",
+        "D. Hanya menggunakan ibu jari",
+        "E. Tidak menyentuh bagian tepi cakram"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 8,
+      "teks_pertanyaan": "Gerakan awal yang dilakukan sebelum melempar cakram adalah ....",
+      "pilihan_jawaban": [
+        "A. Berlari cepat",
+        "B. Melompat",
+        "C. Mengambil posisi dan memegang cakram dengan benar",
+        "D. Duduk di tengah lingkaran",
+        "E. Membungkukkan badan sepenuhnya"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 9,
+      "teks_pertanyaan": "Teknik lempar cakram yang benar membutuhkan koordinasi antara ....",
+      "pilihan_jawaban": [
+        "A. Mata dan kepala saja",
+        "B. Kaki, pinggul, badan, dan lengan",
+        "C. Jari-jari tangan saja",
+        "D. Leher dan kepala",
+        "E. Lutut dan siku saja"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 10,
+      "teks_pertanyaan": "Salah satu unsur kondisi fisik yang dibutuhkan dalam olahraga lempar cakram adalah ....",
+      "pilihan_jawaban": [
+        "A. Kekuatan dan kecepatan",
+        "B. Kemampuan menyanyi",
+        "C. Ketajaman pendengaran",
+        "D. Kemampuan membaca",
+        "E. Kelenturan jari saja"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 11,
+      "teks_pertanyaan": "Cakram yang dilempar dinyatakan sah apabila jatuh ....",
+      "pilihan_jawaban": [
+        "A. Di luar sektor lemparan",
+        "B. Di belakang atlet",
+        "C. Di dalam sektor lemparan",
+        "D. Di luar lapangan",
+        "E. Di samping lingkaran"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 12,
+      "teks_pertanyaan": "Atlet dinyatakan melakukan pelanggaran apabila ....",
+      "pilihan_jawaban": [
+        "A. Melempar cakram ke dalam sektor",
+        "B. Menggunakan teknik putaran",
+        "C. Memegang cakram dengan benar",
+        "D. Menginjak atau keluar dari lingkaran secara tidak sah",
+        "E. Melakukan pemanasan sebelum melempar"
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 13,
+      "teks_pertanyaan": "Berat cakram standar untuk kategori putra adalah ....",
+      "pilihan_jawaban": [
+        "A. 1 kg",
+        "B. 1,5 kg",
+        "C. 2 kg",
+        "D. 2,5 kg",
+        "E. 3 kg"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 14,
+      "teks_pertanyaan": "Berat cakram standar untuk kategori putri adalah ....",
+      "pilihan_jawaban": [
+        "A. 1 kg",
+        "B. 1,50 kg",
+        "C. 2 kg",
+        "D. 5 kg",
+        "E. 3 kg"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 15,
+      "teks_pertanyaan": "Dalam olahraga lempar cakram, gerakan memutar tubuh bertujuan untuk ....",
+      "pilihan_jawaban": [
+        "A. Mengurangi tenaga lemparan",
+        "B. Menambah momentum dan tenaga lemparan",
+        "C. Menghentikan gerakan tubuh",
+        "D. Memperlambat gerakan tangan",
+        "E. Mengurangi keseimbangan tubuh"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 16,
+      "teks_pertanyaan": "Salah satu hal yang harus diperhatikan untuk menjaga keselamatan saat latihan lempar cakram adalah ....",
+      "pilihan_jawaban": [
+        "A. Berdiri di depan atlet yang sedang melempar",
+        "B. Mengambil cakram ketika atlet sedang bersiap",
+        "C. Memastikan area lemparan aman dan tidak ada orang di sektor pendaratan",
+        "D. Melempar cakram ke segala arah",
+        "E. Bercanda di sekitar area lemparan"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 17,
+      "teks_pertanyaan": "Sikap sportivitas dalam perlombaan lempar cakram dapat ditunjukkan dengan cara ....",
+      "pilihan_jawaban": [
+        "A. Mengganggu konsentrasi lawan",
+        "B. Tidak menerima hasil perlombaan",
+        "C. Memprotes semua keputusan juri",
+        "D. Mengubah hasil pengukuran",
+        "E. Menghormati lawan dan menerima hasil pertandingan"
+      ],
+      "kunci_jawaban": "E"
+    },
+    {
+      "id_soal": 18,
+      "teks_pertanyaan": "Tolak peluru merupakan salah satu cabang olahraga atletik yang termasuk nomor ....",
+      "pilihan_jawaban": [
+        "A. Lari jarak pendek",
+        "B. Lompat",
+        "C. Lempar",
+        "D. Jalan cepat",
+        "E. Lari jarak menengah"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 19,
+      "teks_pertanyaan": "Tujuan utama dalam olahraga tolak peluru adalah ....",
+      "pilihan_jawaban": [
+        "A. Melempar peluru setinggi mungkin",
+        "B. Menolak peluru sejauh mungkin dengan teknik yang benar",
+        "C. Mengangkat peluru selama mungkin",
+        "D. Memukul peluru agar melambung",
+        "E. Membawa peluru sambil berlari"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 20,
+      "teks_pertanyaan": "Alat utama yang digunakan dalam olahraga tolak peluru adalah ....",
+      "pilihan_jawaban": [
+        "A. Bola karet",
+        "B. Bola besi kecil",
+        "C. Cakram",
+        "D. Peluru berbentuk bola yang terbuat dari logam",
+        "E. Lembing"
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 21,
+      "teks_pertanyaan": "Dalam olahraga tolak peluru, peluru tidak boleh dilempar, tetapi harus ....",
+      "pilihan_jawaban": [
+        "A. Dipukul",
+        "B. Diayunkan",
+        "C. Ditendang",
+        "D. Dilambungkan",
+        "E. Ditolak atau didorong dari bahu"
+      ],
+      "kunci_jawaban": "E"
+    },
+    {
+      "id_soal": 22,
+      "teks_pertanyaan": "Posisi peluru yang benar sebelum melakukan tolakan adalah ....",
+      "pilihan_jawaban": [
+        "A. Di atas kepala",
+        "B. Di depan dada dengan kedua tangan",
+        "C. Menempel pada leher atau dekat dagu di bawah telinga",
+        "D. Di belakang punggung",
+        "E. Di pinggang"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 23,
+      "teks_pertanyaan": "Salah satu gaya yang sering digunakan dalam olahraga tolak peluru adalah gaya ....",
+      "pilihan_jawaban": [
+        "A. Fosbury flop",
+        "B. O'Brien (<i>glide</i>)",
+        "C. Gunting",
+        "D. Jongkok",
+        "E. Straddle"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 24,
+      "teks_pertanyaan": "Gaya O'Brien dalam tolak peluru dikenal juga dengan istilah ....",
+      "pilihan_jawaban": [
+        "A. Gaya berjalan",
+        "B. Gaya melayang",
+        "C. Gaya memutar",
+        "D. Gaya membelakangi",
+        "E. Gaya jongkok"
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 25,
+      "teks_pertanyaan": "Dalam melakukan tolakan, tenaga utama sebaiknya berasal dari ....",
+      "pilihan_jawaban": [
+        "A. Jari-jari tangan saja",
+        "B. Pergelangan tangan saja",
+        "C. Kekuatan lengan saja",
+        "D. Koordinasi kaki, pinggul, badan, dan lengan",
+        "E. Gerakan kepala"
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 26,
+      "teks_pertanyaan": "Berat peluru standar untuk kategori putra adalah ....",
+      "pilihan_jawaban": [
+        "A. 3 kg",
+        "B. 4 kg",
+        "C. 5 kg",
+        "D. 6 kg",
+        "E. 1,00 kg"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 27,
+      "teks_pertanyaan": "Berat peluru standar untuk kategori putri adalah ....",
+      "pilihan_jawaban": [
+        "A. 2 kg",
+        "B. 3 kg",
+        "C. 4 kg",
+        "D. 5 kg",
+        "E. 6,00 kg"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 28,
+      "teks_pertanyaan": "Tolakan dinyatakan sah apabila peluru jatuh ....",
+      "pilihan_jawaban": [
+        "A. Di luar sektor pendaratan",
+        "B. Di dalam sektor pendaratan yang telah ditentukan",
+        "C. Di belakang atlet",
+        "D. Di samping lingkaran",
+        "E. Di luar lapangan"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 29,
+      "teks_pertanyaan": "Atlet dinyatakan melakukan pelanggaran (<i>foul</i>) apabila ....",
+      "pilihan_jawaban": [
+        "A. Peluru jatuh di dalam sektor",
+        "B. Atlet melakukan tolakan dengan satu tangan",
+        "C. Atlet menggunakan tenaga dari kaki",
+        "D. Atlet keluar dari lingkaran sebelum peluru mendarat",
+        "E. Atlet menolak peluru dengan kuat"
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 30,
+      "teks_pertanyaan": "Salah satu manfaat latihan tolak peluru bagi kondisi fisik adalah meningkatkan ....",
+      "pilihan_jawaban": [
+        "A. Kelenturan mata",
+        "B. Kekuatan otot dan koordinasi tubuh",
+        "C. Kemampuan menyanyi",
+        "D. Kecepatan membaca",
+        "E. Keseimbangan emosi saja"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 31,
+      "teks_pertanyaan": "Sikap yang harus diterapkan saat mengikuti latihan tolak peluru adalah ....",
+      "pilihan_jawaban": [
+        "A. Mengabaikan instruksi guru",
+        "B. Bercanda ketika teman melakukan tolakan",
+        "C. Mengutamakan keselamatan dan disiplin",
+        "D. Mengambil peluru saat teman melempar",
+        "E. Berdiri di sektor pendaratan"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 32,
+      "teks_pertanyaan": "Nilai sportivitas dalam olahraga tolak peluru dapat ditunjukkan dengan cara ....",
+      "pilihan_jawaban": [
+        "A. Memprotes setiap keputusan wasit",
+        "B. Mengganggu konsentrasi lawan",
+        "C. Mengubah hasil pengukuran",
+        "D. Menolak mengakui kekalahan",
+        "E. Menghormati lawan dan menerima hasil pertandingan"
+      ],
+      "kunci_jawaban": "E"
+    },
+    {
+      "id_soal": 33,
+      "teks_pertanyaan": "Sebelum melakukan olahraga tolak peluru, sebaiknya atlet melakukan ....",
+      "pilihan_jawaban": [
+        "A. Pendinginan",
+        "B. Tidur sejenak",
+        "C. Pemanasan",
+        "D. Makan berat",
+        "E. Istirahat panjang"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 34,
+      "teks_pertanyaan": "Dalam melakukan tolak peluru, tangan yang digunakan untuk menolak peluru adalah ....",
+      "pilihan_jawaban": [
+        "A. Kedua tangan secara bersamaan",
+        "B. Tangan yang paling kuat atau dominan",
+        "C. Kedua tangan secara bergantian",
+        "D. Tangan yang berada di belakang badan",
+        "E. Tangan yang tidak dominan saja"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 35,
+      "teks_pertanyaan": "Posisi tubuh yang baik ketika memegang peluru adalah ....",
+      "pilihan_jawaban": [
+        "A. Tubuh dalam keadaan siap dan seimbang",
+        "B. Tubuh membungkuk sepenuhnya",
+        "C. Kedua kaki dirapatkan tanpa keseimbangan",
+        "D. Tubuh menghadap ke bawah",
+        "E. Tubuh dalam posisi duduk"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 36,
+      "teks_pertanyaan": "Peluru dalam olahraga tolak peluru harus memiliki bentuk ....",
+      "pilihan_jawaban": [
+        "A. Kubus",
+        "B. Tabung",
+        "C. Kerucut",
+        "D. Bola",
+        "E. Balok"
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 37,
+      "teks_pertanyaan": "Berikut ini yang termasuk unsur kondisi fisik paling dibutuhkan dalam olahraga tolak peluru adalah ....",
+      "pilihan_jawaban": [
+        "A. Kekuatan otot lengan dan bahu",
+        "B. Kecepatan mengetik",
+        "C. Ketajaman pendengaran",
+        "D. Daya tahan mata",
+        "E. Kemampuan berbicara"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 38,
+      "teks_pertanyaan": "Jika seorang atlet melakukan tolakan dan peluru jatuh di luar garis sektor pendaratan, maka tolakan tersebut dinyatakan ....",
+      "pilihan_jawaban": [
+        "A. Berhasil",
+        "B. Sah",
+        "C. Mendapat tambahan nilai",
+        "D. Diulang otomatis",
+        "E. Tidak sah"
+      ],
+      "kunci_jawaban": "E"
+    },
+    {
+      "id_soal": 39,
+      "teks_pertanyaan": "Sikap yang tepat ketika teman sedang melakukan latihan tolak peluru adalah ....",
+      "pilihan_jawaban": [
+        "A. Berdiri di depan arah tolakan",
+        "B. Mengambil peluru ketika teman bersiap",
+        "C. Menunggu di tempat aman dan memperhatikan instruksi guru",
+        "D. Berlari melintasi sektor pendaratan",
+        "E. Mengganggu konsentrasi teman"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 40,
+      "teks_pertanyaan": "Berikut ini yang merupakan contoh pola hidup sehat untuk menjaga kebugaran jasmani adalah ....",
+      "pilihan_jawaban": [
+        "A. Begadang setiap malam",
+        "B. Jarang melakukan aktivitas fisik",
+        "C. Mengonsumsi makanan secara berlebihan",
+        "D. Tidak memperhatikan waktu istirahat",
+        "E. Berolahraga secara teratur dan mengonsumsi makanan bergizi"
+      ],
+      "kunci_jawaban": "E"
+    },
+    {
+      "id_soal": 41,
+      "teks_pertanyaan": "Setelah selesai melakukan aktivitas olahraga, sebaiknya seseorang melakukan ....",
+      "pilihan_jawaban": [
+        "A. Pemanasan",
+        "B. Pendinginan",
+        "C. Lari cepat",
+        "D. Latihan beban berat",
+        "E. Aktivitas berat lainnya"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 42,
+      "teks_pertanyaan": "Sebelum melakukan aktivitas olahraga, seseorang sebaiknya melakukan pemanasan dengan tujuan ....",
+      "pilihan_jawaban": [
+        "A. Membuat tubuh cepat lelah",
+        "B. Mengurangi suhu tubuh",
+        "C. Mempersiapkan otot dan tubuh sebelum berolahraga",
+        "D. Menghentikan aliran darah",
+        "E. Mengurangi kemampuan bergerak"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 43,
+      "teks_pertanyaan": "Salah satu contoh perilaku hidup sehat adalah ....",
+      "pilihan_jawaban": [
+        "A. Begadang setiap malam",
+        "B. Mengonsumsi makanan cepat saji setiap hari",
+        "C. Berolahraga secara teratur",
+        "D. Jarang minum air putih",
+        "E. Mengabaikan kebersihan diri"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 44,
+      "teks_pertanyaan": "Salah satu dampak jika seseorang jarang melakukan aktivitas fisik adalah ....",
+      "pilihan_jawaban": [
+        "A. Tubuh semakin kuat",
+        "B. Daya tahan tubuh meningkat",
+        "C. Tubuh mudah lelah dan kurang bugar",
+        "D. Otot semakin kuat",
+        "E. Konsentrasi selalu meningkat"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 45,
+      "teks_pertanyaan": "Kurangnya aktivitas olahraga dalam jangka panjang dapat meningkatkan risiko ....",
+      "pilihan_jawaban": [
+        "A. Kesehatan jantung semakin baik",
+        "B. Penyakit jantung dan pembuluh darah",
+        "C. Kekuatan otot meningkat",
+        "D. Daya tahan tubuh bertambah",
+        "E. Kelincahan tubuh meningkat"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 46,
+      "teks_pertanyaan": "Seseorang yang tidak menjaga kebugaran jasmani biasanya akan mengalami ....",
+      "pilihan_jawaban": [
+        "A. Peningkatan stamina",
+        "B. Peningkatan kekuatan otot",
+        "C. Gerakan tubuh semakin lincah",
+        "D. Penurunan daya tahan fisik",
+        "E. Peningkatan kemampuan olahraga"
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 47,
+      "teks_pertanyaan": "Kurangnya aktivitas fisik dan kebiasaan makan berlebihan dapat meningkatkan risiko ....",
+      "pilihan_jawaban": [
+        "A. Obesitas",
+        "B. Kelentukan tubuh",
+        "C. Kekuatan otot",
+        "D. Kecepatan berlari",
+        "E. Keseimbangan tubuh"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 48,
+      "teks_pertanyaan": "Dampak kurang menjaga kebugaran jasmani terhadap kegiatan belajar di sekolah adalah ....",
+      "pilihan_jawaban": [
+        "A. Semakin mudah memahami pelajaran",
+        "B. Konsentrasi selalu meningkat",
+        "C. Tidak membutuhkan istirahat",
+        "D. Semangat belajar selalu bertambah",
+        "E. Mudah lelah dan sulit berkonsentrasi"
+      ],
+      "kunci_jawaban": "E"
+    },
+    {
+      "id_soal": 49,
+      "teks_pertanyaan": "Kurangnya aktivitas fisik dapat menyebabkan tubuh menjadi ....",
+      "pilihan_jawaban": [
+        "A. Lebih aktif",
+        "B. Lebih produktif",
+        "C. Kurang bertenaga",
+        "D. Lebih kuat",
+        "E. Lebih tahan terhadap penyakit"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 50,
+      "teks_pertanyaan": "Salah satu dampak tidak menjaga kebugaran jasmani terhadap kesehatan mental adalah ....",
+      "pilihan_jawaban": [
+        "A. Selalu merasa bahagia",
+        "B. Konsentrasi meningkat secara otomatis",
+        "C. Tidak pernah mengalami stres",
+        "D. Lebih mudah mengalami stres dan gangguan suasana hati",
+        "E. Kemampuan berpikir selalu meningkat"
+      ],
+      "kunci_jawaban": "D"
+    }
+  ]
+}
