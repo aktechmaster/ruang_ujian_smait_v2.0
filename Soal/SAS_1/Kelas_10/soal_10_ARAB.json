@@ -8,7 +8,7 @@
   "bank_soal": [
     {
       "id_soal": 1,
-      "teks_pertanyaan": "Kata \"<bdi>كِتَابٌ</bdi>\" dalam bahasa Arab berarti ....",
+      "teks_pertanyaan": "<span dir=\"ltr\">Kata \"<bdi>كِتَابٌ</bdi>\" dalam bahasa Arab berarti ....</span>",
       "pilihan_jawaban": [
         "a. Buku",
         "b. Pensil",
@@ -19,7 +19,7 @@
     },
     {
       "id_soal": 2,
-      "teks_pertanyaan": "\"<bdi>أَنَا</bdi>\" dalam bahasa Arab digunakan untuk menyatakan ....",
+      "teks_pertanyaan": "<span dir=\"ltr\">\"<bdi>أَنَا</bdi>\" dalam bahasa Arab digunakan untuk menyatakan ....</span>",
       "pilihan_jawaban": [
         "a. Kamu",
         "b. Mereka",
@@ -30,7 +30,7 @@
     },
     {
       "id_soal": 3,
-      "teks_pertanyaan": "Kalimat \"<bdi>أَيْنَ تَسْكُنُ؟</bdi>\" artinya adalah ....",
+      "teks_pertanyaan": "<span dir=\"ltr\">Kalimat \"<bdi>أَيْنَ تَسْكُنُ؟</bdi>\" artinya adalah ....</span>",
       "pilihan_jawaban": [
         "a. Siapa namamu?",
         "b. Di mana kamu tinggal?",
@@ -41,7 +41,7 @@
     },
     {
       "id_soal": 4,
-      "teks_pertanyaan": "Kata tanya \"<bdi>مَاذَا</bdi>\" digunakan untuk menanyakan ....",
+      "teks_pertanyaan": "<span dir=\"ltr\">Kata tanya \"<bdi>مَاذَا</bdi>\" digunakan untuk menanyakan ....</span>",
       "pilihan_jawaban": [
         "a. Siapa",
         "b. Apa",
@@ -52,7 +52,7 @@
     },
     {
       "id_soal": 5,
-      "teks_pertanyaan": "\"<bdi>هُوَ طَالِبٌ</bdi>\" berarti ....",
+      "teks_pertanyaan": "<span dir=\"ltr\">\"<bdi>هُوَ طَالِبٌ</bdi>\" berarti ....</span>",
       "pilihan_jawaban": [
         "a. Dia seorang guru",
         "b. Dia seorang murid",
@@ -63,7 +63,7 @@
     },
     {
       "id_soal": 6,
-      "teks_pertanyaan": "Lawan kata dari \"<bdi>كَبِيرٌ</bdi>\" adalah ....",
+      "teks_pertanyaan": "<span dir=\"ltr\">Lawan kata dari \"<bdi>كَبِيرٌ</bdi>\" adalah ....</span>",
       "pilihan_jawaban": [
         "a. Panjang",
         "b. Besar",
@@ -74,7 +74,7 @@
     },
     {
       "id_soal": 7,
-      "teks_pertanyaan": "\"<bdi>هَذَا قَلَمٌ</bdi>\" artinya ....",
+      "teks_pertanyaan": "<span dir=\"ltr\">\"<bdi>هَذَا قَلَمٌ</bdi>\" artinya ....</span>",
       "pilihan_jawaban": [
         "a. Itu sebuah buku",
         "b. Ini sebuah pena",
@@ -85,7 +85,7 @@
     },
     {
       "id_soal": 8,
-      "teks_pertanyaan": "Dalam bahasa Arab, kata \"<bdi>مُعَلِّمٌ</bdi>\" berarti ....",
+      "teks_pertanyaan": "<span dir=\"ltr\">Dalam bahasa Arab, kata \"<bdi>مُعَلِّمٌ</bdi>\" berarti ....</span>",
       "pilihan_jawaban": [
         "a. Murid",
         "b. Guru",
@@ -96,7 +96,7 @@
     },
     {
       "id_soal": 9,
-      "teks_pertanyaan": "Kalimat \"<bdi>كَيْفَ حَالُكَ؟</bdi>\" maknanya adalah ....",
+      "teks_pertanyaan": "<span dir=\"ltr\">Kalimat \"<bdi>كَيْفَ حَالُكَ؟</bdi>\" maknanya adalah ....</span>",
       "pilihan_jawaban": [
         "a. Siapa namamu?",
         "b. Apa kabarmu?",
@@ -107,7 +107,7 @@
     },
     {
       "id_soal": 10,
-      "teks_pertanyaan": "Kata \"<bdi>مَكْتَبٌ</bdi>\" dalam bahasa Arab berarti ....",
+      "teks_pertanyaan": "<span dir=\"ltr\">Kata \"<bdi>مَكْتَبٌ</bdi>\" dalam bahasa Arab berarti ....</span>",
       "pilihan_jawaban": [
         "a. Sekolah",
         "b. Kantor / Meja belajar",
@@ -118,7 +118,7 @@
     },
     {
       "id_soal": 11,
-      "teks_pertanyaan": "\"<bdi>أَنَا أُصَلِّي</bdi>\" artinya ....",
+      "teks_pertanyaan": "<span dir=\"ltr\">\"<bdi>أَنَا أُصَلِّي</bdi>\" artinya ....</span>",
       "pilihan_jawaban": [
         "a. Saya belajar",
         "b. Saya makan",
@@ -129,7 +129,7 @@
     },
     {
       "id_soal": 12,
-      "teks_pertanyaan": "Kata \"<bdi>بَيْتٌ</bdi>\" dalam bahasa Arab berarti ....",
+      "teks_pertanyaan": "<span dir=\"ltr\">Kata \"<bdi>بَيْتٌ</bdi>\" dalam bahasa Arab berarti ....</span>",
       "pilihan_jawaban": [
         "a. Rumah",
         "b. Pasar",
@@ -140,7 +140,7 @@
     },
     {
       "id_soal": 13,
-      "teks_pertanyaan": "Kata \"<bdi>جَمِيلٌ</bdi>\" dalam bahasa Arab artinya ....",
+      "teks_pertanyaan": "<span dir=\"ltr\">Kata \"<bdi>جَمِيلٌ</bdi>\" dalam bahasa Arab artinya ....</span>",
       "pilihan_jawaban": [
         "a. Indah / Bagus",
         "b. Panjang",
@@ -151,7 +151,7 @@
     },
     {
       "id_soal": 14,
-      "teks_pertanyaan": "\"<bdi>مَتَى تَذْهَبُ إِلَى الْمَدْرَسَةِ؟</bdi>\" berarti ....",
+      "teks_pertanyaan": "<span dir=\"ltr\">\"<bdi>مَتَى تَذْهَبُ إِلَى الْمَدْرَسَةِ؟</bdi>\" berarti ....</span>",
       "pilihan_jawaban": [
         "a. Di mana kamu belajar?",
         "b. Kapan kamu pergi ke sekolah?",
@@ -162,7 +162,7 @@
     },
     {
       "id_soal": 15,
-      "teks_pertanyaan": "Kata \"<bdi>طَعَامٌ</bdi>\" dalam bahasa Arab berarti ....",
+      "teks_pertanyaan": "<span dir=\"ltr\">Kata \"<bdi>طَعَامٌ</bdi>\" dalam bahasa Arab berarti ....</span>",
       "pilihan_jawaban": [
         "a. Air",
         "b. Makanan",
@@ -173,7 +173,7 @@
     },
     {
       "id_soal": 16,
-      "teks_pertanyaan": "\"<bdi>أَنَا أَكْتُبُ فِي الدَّفْتَرِ</bdi>\" artinya ....",
+      "teks_pertanyaan": "<span dir=\"ltr\">\"<bdi>أَنَا أَكْتُبُ فِي الدَّفْتَرِ</bdi>\" artinya ....</span>",
       "pilihan_jawaban": [
         "a. Saya membaca di buku",
         "b. Saya menulis di buku tulis",
@@ -184,7 +184,7 @@
     },
     {
       "id_soal": 17,
-      "teks_pertanyaan": "Kata \"<bdi>مَاءٌ</bdi>\" dalam bahasa Arab berarti ....",
+      "teks_pertanyaan": "<span dir=\"ltr\">Kata \"<bdi>مَاءٌ</bdi>\" dalam bahasa Arab berarti ....</span>",
       "pilihan_jawaban": [
         "a. Air",
         "b. Makanan",
@@ -195,7 +195,7 @@
     },
     {
       "id_soal": 18,
-      "teks_pertanyaan": "\"<bdi>هِيَ طَبِيبَةٌ</bdi>\" berarti ....",
+      "teks_pertanyaan": "<span dir=\"ltr\">\"<bdi>هِيَ طَبِيبَةٌ</bdi>\" berarti ....</span>",
       "pilihan_jawaban": [
         "a. Dia (laki-laki) seorang dokter",
         "b. Dia (perempuan) seorang dokter",
@@ -206,7 +206,7 @@
     },
     {
       "id_soal": 19,
-      "teks_pertanyaan": "Lawan kata \"<bdi>قَصِيرٌ</bdi>\" adalah ....",
+      "teks_pertanyaan": "<span dir=\"ltr\">Lawan kata \"<bdi>قَصِيرٌ</bdi>\" adalah ....</span>",
       "pilihan_jawaban": [
         "a. Panjang",
         "b. Tinggi",
@@ -217,7 +217,7 @@
     },
     {
       "id_soal": 20,
-      "teks_pertanyaan": "\"<bdi>أَيْنَ الْمَسْجِدُ؟</bdi>\" artinya ....",
+      "teks_pertanyaan": "<span dir=\"ltr\">\"<bdi>أَيْنَ الْمَسْجِدُ؟</bdi>\" artinya ....</span>",
       "pilihan_jawaban": [
         "a. Di mana masjid itu?",
         "b. Apa yang ada di masjid?",
@@ -228,7 +228,7 @@
     },
     {
       "id_soal": 21,
-      "teks_pertanyaan": "Kata \"<bdi>سُوقٌ</bdi>\" dalam bahasa Arab berarti ....",
+      "teks_pertanyaan": "<span dir=\"ltr\">Kata \"<bdi>سُوقٌ</bdi>\" dalam bahasa Arab berarti ....</span>",
       "pilihan_jawaban": [
         "a. Kantor",
         "b. Pasar",
@@ -239,7 +239,7 @@
     },
     {
       "id_soal": 22,
-      "teks_pertanyaan": "\"<bdi>أَنَا أَدْرُسُ اللُّغَةَ الْعَرَبِيَّةَ</bdi>\" berarti ....",
+      "teks_pertanyaan": "<span dir=\"ltr\">\"<bdi>أَنَا أَدْرُسُ اللُّغَةَ الْعَرَبِيَّةَ</bdi>\" berarti ....</span>",
       "pilihan_jawaban": [
         "a. Saya mengajar bahasa Arab",
         "b. Saya belajar bahasa Arab",
@@ -250,7 +250,7 @@
     },
     {
       "id_soal": 23,
-      "teks_pertanyaan": "Kata \"<bdi>حَقِيبَةٌ</bdi>\" artinya ....",
+      "teks_pertanyaan": "<span dir=\"ltr\">Kata \"<bdi>حَقِيبَةٌ</bdi>\" artinya ....</span>",
       "pilihan_jawaban": [
         "a. Tas",
         "b. Sepatu",
@@ -261,7 +261,7 @@
     },
     {
       "id_soal": 24,
-      "teks_pertanyaan": "\"<bdi>مَنْ هَذَا؟</bdi>\" berarti ....",
+      "teks_pertanyaan": "<span dir=\"ltr\">\"<bdi>مَنْ هَذَا؟</bdi>\" berarti ....</span>",
       "pilihan_jawaban": [
         "a. Apa ini?",
         "b. Siapa ini?",
@@ -272,7 +272,7 @@
     },
     {
       "id_soal": 25,
-      "teks_pertanyaan": "Kata \"<bdi>فَجْرٌ</bdi>\" dalam bahasa Arab berarti ....",
+      "teks_pertanyaan": "<span dir=\"ltr\">Kata \"<bdi>فَجْرٌ</bdi>\" dalam bahasa Arab berarti ....</span>",
       "pilihan_jawaban": [
         "a. Malam",
         "b. Siang",
@@ -283,7 +283,7 @@
     },
     {
       "id_soal": 26,
-      "teks_pertanyaan": "Kata \"<bdi>طَعَامٌ</bdi>\" berarti ....",
+      "teks_pertanyaan": "<span dir=\"ltr\">Kata \"<bdi>طَعَامٌ</bdi>\" berarti ....</span>",
       "pilihan_jawaban": [
         "a. Minuman",
         "b. Air",
@@ -294,7 +294,7 @@
     },
     {
       "id_soal": 27,
-      "teks_pertanyaan": "\"<bdi>أَنَا أُصَلِّي فِي الْمَسْجِدِ</bdi>\" artinya ....",
+      "teks_pertanyaan": "<span dir=\"ltr\">\"<bdi>أَنَا أُصَلِّي فِي الْمَسْجِدِ</bdi>\" artinya ....</span>",
       "pilihan_jawaban": [
         "a. Saya makan di masjid",
         "b. Saya shalat di masjid",
@@ -305,7 +305,7 @@
     },
     {
       "id_soal": 28,
-      "teks_pertanyaan": "Kata \"<bdi>سَاعَةٌ</bdi>\" berarti ....",
+      "teks_pertanyaan": "<span dir=\"ltr\">Kata \"<bdi>سَاعَةٌ</bdi>\" berarti ....</span>",
       "pilihan_jawaban": [
         "a. Jam / waktu",
         "b. Hari",
@@ -316,7 +316,7 @@
     },
     {
       "id_soal": 29,
-      "teks_pertanyaan": "\"<bdi>الطَّالِبَاتُ فِي الْفَصْلِ</bdi>\" artinya ....",
+      "teks_pertanyaan": "<span dir=\"ltr\">\"<bdi>الطَّالِبَاتُ فِي الْفَصْلِ</bdi>\" artinya ....</span>",
       "pilihan_jawaban": [
         "a. Para murid laki-laki ada di kelas",
         "b. Para murid perempuan ada di kelas",
@@ -327,7 +327,7 @@
     },
     {
       "id_soal": 30,
-      "teks_pertanyaan": "Kata \"<bdi>مُسْتَشْفَى</bdi>\" berarti ....",
+      "teks_pertanyaan": "<span dir=\"ltr\">Kata \"<bdi>مُسْتَشْفَى</bdi>\" berarti ....</span>",
       "pilihan_jawaban": [
         "a. Masjid",
         "b. Rumah sakit",
@@ -361,7 +361,7 @@
     },
     {
       "id_soal": 33,
-      "teks_pertanyaan": "Kata \"<bdi>كَتَبَ</bdi>\" termasuk jenis fi'il ....",
+      "teks_pertanyaan": "<span dir=\"ltr\">Kata \"<bdi>كَتَبَ</bdi>\" termasuk jenis fi'il ....</span>",
       "pilihan_jawaban": [
         "a. Fi'il mudhari'",
         "b. Fi'il madhi",
@@ -372,7 +372,7 @@
     },
     {
       "id_soal": 34,
-      "teks_pertanyaan": "Arti dari kata \"<bdi>يَكْتُبُ</bdi>\" adalah ....",
+      "teks_pertanyaan": "<span dir=\"ltr\">Arti dari kata \"<bdi>يَكْتُبُ</bdi>\" adalah ....</span>",
       "pilihan_jawaban": [
         "a. Telah menulis",
         "b. Sedang/akan menulis",
@@ -384,7 +384,7 @@
     },
     {
       "id_soal": 35,
-      "teks_pertanyaan": "Kata \"<bdi>اِقْرَأْ</bdi>\" merupakan contoh ....",
+      "teks_pertanyaan": "<span dir=\"ltr\">Kata \"<bdi>اِقْرَأْ</bdi>\" merupakan contoh ....</span>",
       "pilihan_jawaban": [
         "a. Fi'il madhi",
         "b. Fi'il mudhari'",
@@ -396,7 +396,7 @@
     },
     {
       "id_soal": 36,
-      "teks_pertanyaan": "Bentuk fi'il madhi dari kata \"<bdi>يَذْهَبُ</bdi>\" adalah ....",
+      "teks_pertanyaan": "<span dir=\"ltr\">Bentuk fi'il madhi dari kata \"<bdi>يَذْهَبُ</bdi>\" adalah ....</span>",
       "pilihan_jawaban": [
         "a. اِذْهَبْ",
         "b. ذَهَبَ",
@@ -407,7 +407,7 @@
     },
     {
       "id_soal": 37,
-      "teks_pertanyaan": "Arti kalimat \"<bdi>ذَهَبَ أَحْمَدُ إِلَى الْمَدْرَسَةِ</bdi>\" adalah ....",
+      "teks_pertanyaan": "<span dir=\"ltr\">Arti kalimat \"<bdi>ذَهَبَ أَحْمَدُ إِلَى الْمَدْرَسَةِ</bdi>\" adalah ....</span>",
       "pilihan_jawaban": [
         "a. Ahmad sedang pergi ke sekolah",
         "b. Ahmad telah pergi ke sekolah",
@@ -440,7 +440,7 @@
     },
     {
       "id_soal": 40,
-      "teks_pertanyaan": "Perhatikan kalimat berikut!\n\"<bdi>أَنَا أَكْتُبُ الدَّرْسَ</bdi>\"\nJenis fi'il dan arti kata \"<bdi>أَكْتُبُ</bdi>\" yang tepat adalah ....",
+      "teks_pertanyaan": "<span dir=\"ltr\">Perhatikan kalimat berikut!</span>\n\"<bdi>أَنَا أَكْتُبُ الدَّرْسَ</bdi>\"\n<span dir=\"ltr\">Jenis fi'il dan arti kata \"<bdi>أَكْتُبُ</bdi>\" yang tepat adalah ....</span>",
       "pilihan_jawaban": [
         "a. Fi'il madhi, telah menulis",
         "b. Fi'il mudhari', saya sedang/akan menulis",
