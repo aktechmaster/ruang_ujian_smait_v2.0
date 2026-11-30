@@ -1,0 +1,453 @@
+{
+  "metadata": {
+    "mata_pelajaran": "Bahasa Arab",
+    "jenis_ujian": "ASAS_GANJIL",
+    "jumlah_soal": 40,
+    "durasi_menit": 60
+  },
+  "bank_soal": [
+    {
+      "id_soal": 1,
+      "teks_pertanyaan": "Kata \"<bdi>كِتَابٌ</bdi>\" dalam bahasa Arab berarti ....",
+      "pilihan_jawaban": [
+        "a. Buku",
+        "b. Pensil",
+        "c. Meja",
+        "d. Papan tulis"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 2,
+      "teks_pertanyaan": "\"<bdi>أَنَا</bdi>\" dalam bahasa Arab digunakan untuk menyatakan ....",
+      "pilihan_jawaban": [
+        "a. Kamu",
+        "b. Mereka",
+        "c. Saya",
+        "d. Dia"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 3,
+      "teks_pertanyaan": "Kalimat \"<bdi>أَيْنَ تَسْكُنُ؟</bdi>\" artinya adalah ....",
+      "pilihan_jawaban": [
+        "a. Siapa namamu?",
+        "b. Di mana kamu tinggal?",
+        "c. Kapan kamu berangkat?",
+        "d. Apa yang kamu makan?"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 4,
+      "teks_pertanyaan": "Kata tanya \"<bdi>مَاذَا</bdi>\" digunakan untuk menanyakan ....",
+      "pilihan_jawaban": [
+        "a. Siapa",
+        "b. Apa",
+        "c. Di mana",
+        "d. Kapan"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 5,
+      "teks_pertanyaan": "\"<bdi>هُوَ طَالِبٌ</bdi>\" berarti ....",
+      "pilihan_jawaban": [
+        "a. Dia seorang guru",
+        "b. Dia seorang murid",
+        "c. Dia seorang dokter",
+        "d. Dia seorang teman"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 6,
+      "teks_pertanyaan": "Lawan kata dari \"<bdi>كَبِيرٌ</bdi>\" adalah ....",
+      "pilihan_jawaban": [
+        "a. Panjang",
+        "b. Besar",
+        "c. Kecil",
+        "d. Tinggi"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 7,
+      "teks_pertanyaan": "\"<bdi>هَذَا قَلَمٌ</bdi>\" artinya ....",
+      "pilihan_jawaban": [
+        "a. Itu sebuah buku",
+        "b. Ini sebuah pena",
+        "c. Itu sebuah meja",
+        "d. Ini sebuah kursi"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 8,
+      "teks_pertanyaan": "Dalam bahasa Arab, kata \"<bdi>مُعَلِّمٌ</bdi>\" berarti ....",
+      "pilihan_jawaban": [
+        "a. Murid",
+        "b. Guru",
+        "c. Teman",
+        "d. Dokter"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 9,
+      "teks_pertanyaan": "Kalimat \"<bdi>كَيْفَ حَالُكَ؟</bdi>\" maknanya adalah ....",
+      "pilihan_jawaban": [
+        "a. Siapa namamu?",
+        "b. Apa kabarmu?",
+        "c. Ke mana kamu pergi?",
+        "d. Dari mana asalmu?"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 10,
+      "teks_pertanyaan": "Kata \"<bdi>مَكْتَبٌ</bdi>\" dalam bahasa Arab berarti ....",
+      "pilihan_jawaban": [
+        "a. Sekolah",
+        "b. Kantor / Meja belajar",
+        "c. Rumah",
+        "d. Pasar"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 11,
+      "teks_pertanyaan": "\"<bdi>أَنَا أُصَلِّي</bdi>\" artinya ....",
+      "pilihan_jawaban": [
+        "a. Saya belajar",
+        "b. Saya makan",
+        "c. Saya shalat",
+        "d. Saya tidur"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 12,
+      "teks_pertanyaan": "Kata \"<bdi>بَيْتٌ</bdi>\" dalam bahasa Arab berarti ....",
+      "pilihan_jawaban": [
+        "a. Rumah",
+        "b. Pasar",
+        "c. Sekolah",
+        "d. Kantor"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 13,
+      "teks_pertanyaan": "Kata \"<bdi>جَمِيلٌ</bdi>\" dalam bahasa Arab artinya ....",
+      "pilihan_jawaban": [
+        "a. Indah / Bagus",
+        "b. Panjang",
+        "c. Gelap",
+        "d. Cepat"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 14,
+      "teks_pertanyaan": "\"<bdi>مَتَى تَذْهَبُ إِلَى الْمَدْرَسَةِ؟</bdi>\" berarti ....",
+      "pilihan_jawaban": [
+        "a. Di mana kamu belajar?",
+        "b. Kapan kamu pergi ke sekolah?",
+        "c. Apa yang kamu pelajari di sekolah?",
+        "d. Siapa gurumu di sekolah?"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 15,
+      "teks_pertanyaan": "Kata \"<bdi>طَعَامٌ</bdi>\" dalam bahasa Arab berarti ....",
+      "pilihan_jawaban": [
+        "a. Air",
+        "b. Makanan",
+        "c. Minuman",
+        "d. Buah"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 16,
+      "teks_pertanyaan": "\"<bdi>أَنَا أَكْتُبُ فِي الدَّفْتَرِ</bdi>\" artinya ....",
+      "pilihan_jawaban": [
+        "a. Saya membaca di buku",
+        "b. Saya menulis di buku tulis",
+        "c. Saya tidur di kamar",
+        "d. Saya belajar di sekolah"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 17,
+      "teks_pertanyaan": "Kata \"<bdi>مَاءٌ</bdi>\" dalam bahasa Arab berarti ....",
+      "pilihan_jawaban": [
+        "a. Air",
+        "b. Makanan",
+        "c. Susu",
+        "d. Minuman manis"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 18,
+      "teks_pertanyaan": "\"<bdi>هِيَ طَبِيبَةٌ</bdi>\" berarti ....",
+      "pilihan_jawaban": [
+        "a. Dia (laki-laki) seorang dokter",
+        "b. Dia (perempuan) seorang dokter",
+        "c. Dia (laki-laki) seorang guru",
+        "d. Dia (perempuan) seorang murid"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 19,
+      "teks_pertanyaan": "Lawan kata \"<bdi>قَصِيرٌ</bdi>\" adalah ....",
+      "pilihan_jawaban": [
+        "a. Panjang",
+        "b. Tinggi",
+        "c. Kecil",
+        "d. Besar"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 20,
+      "teks_pertanyaan": "\"<bdi>أَيْنَ الْمَسْجِدُ؟</bdi>\" artinya ....",
+      "pilihan_jawaban": [
+        "a. Di mana masjid itu?",
+        "b. Apa yang ada di masjid?",
+        "c. Kapan kamu ke masjid?",
+        "d. Siapa imam masjid?"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 21,
+      "teks_pertanyaan": "Kata \"<bdi>سُوقٌ</bdi>\" dalam bahasa Arab berarti ....",
+      "pilihan_jawaban": [
+        "a. Kantor",
+        "b. Pasar",
+        "c. Sekolah",
+        "d. Rumah"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 22,
+      "teks_pertanyaan": "\"<bdi>أَنَا أَدْرُسُ اللُّغَةَ الْعَرَبِيَّةَ</bdi>\" berarti ....",
+      "pilihan_jawaban": [
+        "a. Saya mengajar bahasa Arab",
+        "b. Saya belajar bahasa Arab",
+        "c. Saya menulis bahasa Arab",
+        "d. Saya mendengar bahasa Arab"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 23,
+      "teks_pertanyaan": "Kata \"<bdi>حَقِيبَةٌ</bdi>\" artinya ....",
+      "pilihan_jawaban": [
+        "a. Tas",
+        "b. Sepatu",
+        "c. Buku",
+        "d. Kursi"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 24,
+      "teks_pertanyaan": "\"<bdi>مَنْ هَذَا؟</bdi>\" berarti ....",
+      "pilihan_jawaban": [
+        "a. Apa ini?",
+        "b. Siapa ini?",
+        "c. Di mana ini?",
+        "d. Kapan ini?"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 25,
+      "teks_pertanyaan": "Kata \"<bdi>فَجْرٌ</bdi>\" dalam bahasa Arab berarti ....",
+      "pilihan_jawaban": [
+        "a. Malam",
+        "b. Siang",
+        "c. Subuh",
+        "d. Sore"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 26,
+      "teks_pertanyaan": "Kata \"<bdi>طَعَامٌ</bdi>\" berarti ....",
+      "pilihan_jawaban": [
+        "a. Minuman",
+        "b. Air",
+        "c. Buah",
+        "d. Makanan"
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 27,
+      "teks_pertanyaan": "\"<bdi>أَنَا أُصَلِّي فِي الْمَسْجِدِ</bdi>\" artinya ....",
+      "pilihan_jawaban": [
+        "a. Saya makan di masjid",
+        "b. Saya shalat di masjid",
+        "c. Saya tidur di masjid",
+        "d. Saya belajar di masjid"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 28,
+      "teks_pertanyaan": "Kata \"<bdi>سَاعَةٌ</bdi>\" berarti ....",
+      "pilihan_jawaban": [
+        "a. Jam / waktu",
+        "b. Hari",
+        "c. Bulan",
+        "d. Tahun"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 29,
+      "teks_pertanyaan": "\"<bdi>الطَّالِبَاتُ فِي الْفَصْلِ</bdi>\" artinya ....",
+      "pilihan_jawaban": [
+        "a. Para murid laki-laki ada di kelas",
+        "b. Para murid perempuan ada di kelas",
+        "c. Guru ada di kelas",
+        "d. Teman ada di kelas"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 30,
+      "teks_pertanyaan": "Kata \"<bdi>مُسْتَشْفَى</bdi>\" berarti ....",
+      "pilihan_jawaban": [
+        "a. Masjid",
+        "b. Rumah sakit",
+        "c. Sekolah",
+        "d. Kantor"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 31,
+      "teks_pertanyaan": "Dalam bahasa Arab, pengertian fi'il adalah ....",
+      "pilihan_jawaban": [
+        "a. Kata benda",
+        "b. Kata sifat",
+        "c. Kata kerja",
+        "d. Kata sambung"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 32,
+      "teks_pertanyaan": "Fi'il yang menunjukkan suatu pekerjaan yang telah dilakukan disebut ....",
+      "pilihan_jawaban": [
+        "a. فِعْلٌ مَاضٍ",
+        "b. فِعْلٌ مُضَارِعٌ",
+        "c. فِعْلُ أَمْرٍ",
+        "d. اِسْمٌ",
+        "e. حَرْفٌ"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 33,
+      "teks_pertanyaan": "Kata \"<bdi>كَتَبَ</bdi>\" termasuk jenis fi'il ....",
+      "pilihan_jawaban": [
+        "a. Fi'il mudhari'",
+        "b. Fi'il madhi",
+        "c. Fi'il amr",
+        "d. Isim"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 34,
+      "teks_pertanyaan": "Arti dari kata \"<bdi>يَكْتُبُ</bdi>\" adalah ....",
+      "pilihan_jawaban": [
+        "a. Telah menulis",
+        "b. Sedang/akan menulis",
+        "c. Tulislah!",
+        "d. Membaca",
+        "e. Telah membaca"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 35,
+      "teks_pertanyaan": "Kata \"<bdi>اِقْرَأْ</bdi>\" merupakan contoh ....",
+      "pilihan_jawaban": [
+        "a. Fi'il madhi",
+        "b. Fi'il mudhari'",
+        "c. Fi'il amr",
+        "d. Isim fa'il",
+        "e. Isim maf'ul"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 36,
+      "teks_pertanyaan": "Bentuk fi'il madhi dari kata \"<bdi>يَذْهَبُ</bdi>\" adalah ....",
+      "pilihan_jawaban": [
+        "a. اِذْهَبْ",
+        "b. ذَهَبَ",
+        "c. يَجْلِسُ",
+        "d. ذَاهِبٌ"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 37,
+      "teks_pertanyaan": "Arti kalimat \"<bdi>ذَهَبَ أَحْمَدُ إِلَى الْمَدْرَسَةِ</bdi>\" adalah ....",
+      "pilihan_jawaban": [
+        "a. Ahmad sedang pergi ke sekolah",
+        "b. Ahmad telah pergi ke sekolah",
+        "c. Ahmad akan pergi ke sekolah",
+        "d. Ahmad pulang dari sekolah"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 38,
+      "teks_pertanyaan": "Kata yang menunjukkan perintah \"Duduklah!\" dalam bahasa Arab adalah ....",
+      "pilihan_jawaban": [
+        "a. جَلَسَ",
+        "b. يَجْلِسُ",
+        "c. اِجْلِسْ",
+        "d. جَالِسٌ"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 39,
+      "teks_pertanyaan": "Salah satu ciri fi'il mudhari' adalah biasanya diawali dengan salah satu huruf mudhara'ah, yaitu ....",
+      "pilihan_jawaban": [
+        "a. ا، ب، ت، ث",
+        "b. أ، ن، ي، ت",
+        "c. ج، ح، خ، د",
+        "d. س، ش، ص، ض"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 40,
+      "teks_pertanyaan": "Perhatikan kalimat berikut!\n\"<bdi>أَنَا أَكْتُبُ الدَّرْسَ</bdi>\"\nJenis fi'il dan arti kata \"<bdi>أَكْتُبُ</bdi>\" yang tepat adalah ....",
+      "pilihan_jawaban": [
+        "a. Fi'il madhi, telah menulis",
+        "b. Fi'il mudhari', saya sedang/akan menulis",
+        "c. Fi'il amr, tulislah!",
+        "d. Fi'il madhi, telah membaca"
+      ],
+      "kunci_jawaban": "B"
+    }
+  ]
+}
