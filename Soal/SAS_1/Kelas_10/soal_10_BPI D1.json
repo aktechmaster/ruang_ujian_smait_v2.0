@@ -1,0 +1,370 @@
+{
+  "metadata": {
+    "mata_pelajaran": "BPI",
+    "jenis_ujian": "ASAS_GANJIL",
+    "jumlah_soal": 30,
+    "durasi_menit": 60
+  },
+  "bank_soal": [
+    {
+      "id_soal": 1,
+      "teks_pertanyaan": "Dalam pemahaman makna kata Ilah, seseorang yang menjadikan sesuatu sebagai Ilah akan merasakan beberapa hal berikut, kecuali ....",
+      "pilihan_jawaban": [
+        "A. Merasa tenteram kepadanya",
+        "B. Merasa dilindungi olehnya",
+        "C. Merasa selalu rindu kepadanya",
+        "D. Merasa cinta dan cenderung kepadanya",
+        "E. Merasa tidak membutuhkan siapa pun selain dirinya"
+      ],
+      "kunci_jawaban": "E"
+    },
+    {
+      "id_soal": 2,
+      "teks_pertanyaan": "Dalam QS. Al-Isra ayat 42 dijelaskan bahwa \"jikalau ada tuhan-tuhan di samping-Nya, sebagaimana yang mereka katakan, niscaya tuhan-tuhan itu mencari jalan kepada (Tuhan) Yang mempunyai 'Arsy\". Pesan utama ayat tersebut adalah ....",
+      "pilihan_jawaban": [
+        "A. Setiap makhluk memiliki kebebasan untuk menentukan tuhannya sendiri",
+        "B. Tuhan-tuhan selain Allah memiliki kekuasaan yang sama",
+        "C. Allah merupakan Tuhan Yang Maha Esa dan tidak memiliki sekutu dalam kekuasaan-Nya",
+        "D. Semua tuhan memiliki kedudukan yang berbeda-beda",
+        "E. Makhluk dapat mencapai kekuasaan Allah melalui usaha mereka sendiri"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 3,
+      "teks_pertanyaan": "Ketika Malaikat Jibril bertanya tentang Islam, Rasulullah <bdi>ﷺ</bdi> menjawab bahwa Islam adalah sebagai berikut, KECUALI ....",
+      "pilihan_jawaban": [
+        "A. Bersaksi bahwa tidak ada Tuhan selain Allah dan Muhammad adalah utusan Allah",
+        "B. Mendirikan shalat",
+        "C. Menunaikan zakat dan berpuasa di bulan Ramadhan",
+        "D. Menunaikan haji ke Baitullah jika mampu",
+        "E. Beriman kepada qadha dan qadar"
+      ],
+      "kunci_jawaban": "E"
+    },
+    {
+      "id_soal": 4,
+      "teks_pertanyaan": "Rasulullah <bdi>ﷺ</bdi> menjelaskan bahwa ihsan adalah ....",
+      "pilihan_jawaban": [
+        "A. Berbuat baik kepada sesama manusia tanpa pamrih",
+        "B. Menyembah Allah seakan-akan engkau melihat-Nya, dan jika engkau tidak melihat-Nya maka sesungguhnya Dia melihatmu",
+        "C. Memperbanyak sedekah dan membantu fakir miskin",
+        "D. Menjalankan shalat sunnah setiap malam",
+        "E. Menjaga lisan dan perbuatan dari hal yang haram"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 5,
+      "teks_pertanyaan": "Ketika Jibril bertanya tentang kapan terjadinya hari kiamat, Rasulullah <bdi>ﷺ</bdi> menjawab ....",
+      "pilihan_jawaban": [
+        "A. Hari kiamat akan terjadi pada bulan Ramadhan",
+        "B. Hari kiamat terjadi setelah turunnya Nabi Isa",
+        "C. Yang ditanya tidak lebih mengetahui daripada yang bertanya",
+        "D. Hari kiamat terjadi 1000 tahun setelah wafatnya Rasulullah",
+        "E. Hanya para malaikat yang mengetahuinya"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 6,
+      "teks_pertanyaan": "Rizky rajin shalat lima waktu, puasa Ramadhan, dan membayar zakat. Namun, ia menganggap hari akhir hanyalah dongeng dan tidak percaya adanya kehidupan setelah kematian. Berdasarkan Hadits Jibril, kondisi Rizky paling tepat dinilai sebagai ....",
+      "pilihan_jawaban": [
+        "A. Sempurna keislamannya karena rukun Islam sudah terpenuhi",
+        "B. Islamnya terlihat secara lahir, tetapi imannya cacat karena mengingkari salah satu rukun iman",
+        "C. Sudah mencapai derajat ihsan karena amalnya rajin",
+        "D. Tidak ada masalah karena iman dan Islam tidak berhubungan",
+        "E. Imannya kuat karena amal lahirnya banyak"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 7,
+      "teks_pertanyaan": "Ramalan yang berasal dari perkiraan berbasis penelitian ilmu pengetahuan, data, dan fakta ilmiah serta tidak bertentangan dengan syariat Islam hukumnya ....",
+      "pilihan_jawaban": [
+        "A. Haram, karena berkaitan dengan masa depan",
+        "B. Kufur, karena mendahului takdir Allah",
+        "C. Diperbolehkan, karena memiliki manfaat dan kemaslahatan bagi umat",
+        "D. Syirik, karena bersumber dari manusia",
+        "E. Makruh, karena hasilnya belum pasti"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 8,
+      "teks_pertanyaan": "Berikut ini yang termasuk contoh ramalan ilmiah adalah ....",
+      "pilihan_jawaban": [
+        "A. Membaca garis telapak tangan",
+        "B. Memprediksi cuaca dan datangnya bencana",
+        "C. Melihat zodiak untuk mengetahui keberuntungan",
+        "D. Membaca kartu untuk mengetahui nasib",
+        "E. Meminta nomor undian kepada dukun"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 9,
+      "teks_pertanyaan": "Para peramal dapat memperoleh informasi tentang masa depan karena adanya bisikan jin yang mencuri berita dari langit. Hal ini dijelaskan dalam ....",
+      "pilihan_jawaban": [
+        "A. QS. Al-Ikhlas: 1-4",
+        "B. QS. Al-Fatihah: 1-7",
+        "C. QS. Al-Baqarah: 255",
+        "D. QS. Al-Jin: 8-10",
+        "E. QS. An-Nas: 1-6"
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 10,
+      "teks_pertanyaan": "Perhatikan dua pernyataan berikut.<br>1. Aplikasi prakiraan cuaca memprediksi hujan lebat besok berdasarkan data satelit.<br>2. Aplikasi \"cek nasib\" memprediksi keberuntunganmu minggu depan berdasarkan tanggal lahir.<br>Perbedaan utama kedua prediksi tersebut menurut materi adalah ....",
+      "pilihan_jawaban": [
+        "A. Keduanya sama-sama haram karena membahas masa depan",
+        "B. Keduanya sama-sama boleh karena menggunakan teknologi",
+        "C. (1) berbasis data dan analisis ilmiah sehingga boleh, (2) tanpa dasar ilmiah dan mengarah pada ramalan non-ilmiah sehingga haram",
+        "D. (1) haram karena bisa salah, (2) boleh karena menghibur",
+        "E. (1) dan (2) boleh selama tidak dipercaya sepenuhnya"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 11,
+      "teks_pertanyaan": "Apa arti syirik secara terminologi?",
+      "pilihan_jawaban": [
+        "A. Menyekutukan Allah dengan makhluk dalam rububiyyah dan uluhiyyah",
+        "B. Menyekutukan manusia dengan sesama makhluk",
+        "C. Menyembah Allah saja tanpa sekutu",
+        "D. Mempercayai adanya malaikat selain Allah",
+        "E. Berdoa kepada Nabi Muhammad saw."
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 12,
+      "teks_pertanyaan": "Mengapa syirik dikatakan sebagai dosa besar?",
+      "pilihan_jawaban": [
+        "A. Karena syirik menyamakan makhluk dengan Khaliq",
+        "B. Karena syirik melibatkan amal baik",
+        "C. Karena syirik adalah amalan orang biasa",
+        "D. Karena syirik merupakan kewajiban agama",
+        "E. Karena syirik hanya dilakukan oleh orang kaya"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 13,
+      "teks_pertanyaan": "Seorang anak laki-laki berusia satu tahun yang belum mengonsumsi makanan selain ASI mengeluarkan air kencing pada pakaian ibunya. Berdasarkan klasifikasi najis dalam fikih, air kencing tersebut termasuk najis mukhaffafah. Cara menyucikan pakaian tersebut adalah ....",
+      "pilihan_jawaban": [
+        "A. Membasuh seluruh pakaian sebanyak tujuh kali dan salah satunya menggunakan tanah.",
+        "B. Mengusap bagian yang terkena najis menggunakan kain kering hingga tidak terlihat bekasnya.",
+        "C. Memercikkan air pada bagian pakaian yang terkena najis hingga merata.",
+        "D. Merendam pakaian dalam air selama satu malam sebelum digunakan kembali.",
+        "E. Membasuh pakaian dengan sabun hingga hilang warna, bau, dan rasa najisnya."
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 14,
+      "teks_pertanyaan": "Seorang muslim terkena jilatan anjing pada salah satu bagian tubuhnya. Berdasarkan pembagian najis dalam materi fikih taharah, najis tersebut termasuk najis mugallazah. Hal ini menunjukkan bahwa ....",
+      "pilihan_jawaban": [
+        "A. Semua najis dapat disucikan dengan cara yang sama tanpa memperhatikan jenisnya.",
+        "B. Najis mugallazah merupakan najis ringan yang cukup diperciki air.",
+        "C. Najis mugallazah memiliki ketentuan penyucian khusus, yaitu dibasuh tujuh kali dan salah satunya menggunakan tanah.",
+        "D. Najis mugallazah tidak wajib dibersihkan apabila tidak terlihat secara langsung.",
+        "E. Najis mugallazah cukup dibersihkan dengan mengelap bagian yang terkena menggunakan kain."
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 15,
+      "teks_pertanyaan": "Secara bahasa, taharah memiliki arti ....",
+      "pilihan_jawaban": [
+        "A. Beribadah dan berdoa",
+        "B. Bersuci dan membersihkan diri dari kotoran",
+        "C. Menjaga hubungan antarsesama",
+        "D. Melaksanakan kewajiban agama",
+        "E. Menjauhi segala bentuk perbuatan dosa"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 16,
+      "teks_pertanyaan": "Cara bersuci dari hadas besar adalah ....",
+      "pilihan_jawaban": [
+        "A. Berwudu",
+        "B. Membasuh kedua tangan",
+        "C. Mandi wajib",
+        "D. Mengusap wajah",
+        "E. Membersihkan pakaian"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 17,
+      "teks_pertanyaan": "Salat lima waktu merupakan kewajiban bagi setiap muslim yang telah memenuhi syarat. Perintah melaksanakan salat lima waktu menunjukkan bahwa salat merupakan ....",
+      "pilihan_jawaban": [
+        "A. Ibadah sunah yang boleh ditinggalkan",
+        "B. Kewajiban yang hanya berlaku bagi orang dewasa",
+        "C. Ibadah wajib yang harus dilaksanakan lima kali sehari",
+        "D. Ibadah yang hanya dilakukan ketika memiliki waktu luang",
+        "E. Ibadah khusus pada bulan Ramadan"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 18,
+      "teks_pertanyaan": "Salat disebut sebagai tiang agama karena ....",
+      "pilihan_jawaban": [
+        "A. Salat merupakan ibadah yang hanya dilakukan lima kali sehari",
+        "B. Salat menjadi salah satu fondasi utama dalam kehidupan beragama seorang muslim",
+        "C. Salat dapat menggantikan seluruh ibadah lainnya",
+        "D. Salat hanya diwajibkan bagi orang yang sudah dewasa",
+        "E. Salat merupakan ibadah yang boleh ditinggalkan dalam keadaan sibuk"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 19,
+      "teks_pertanyaan": "Rasulullah saw. bersabda bahwa sesungguhnya setiap amal bergantung pada niatnya. Maksud dari hadis tersebut adalah ....",
+      "pilihan_jawaban": [
+        "A. Setiap amal dinilai berdasarkan banyaknya hasil yang diperoleh.",
+        "B. Setiap amal hanya dinilai dari penampilan dan bentuk luarnya.",
+        "C. Nilai suatu amal sangat ditentukan oleh niat yang mendasarinya.",
+        "D. Amal yang dilakukan secara berkelompok lebih utama daripada sendiri.",
+        "E. Setiap amal akan diterima selama diketahui oleh orang lain."
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 20,
+      "teks_pertanyaan": "Hadis tentang niat mengajarkan bahwa setiap amal perbuatan manusia bergantung pada ....",
+      "pilihan_jawaban": [
+        "A. Hasilnya",
+        "B. Jumlahnya",
+        "C. Niatnya",
+        "D. Waktunya",
+        "E. Tempatnya"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 21,
+      "teks_pertanyaan": "Siapakah sahabat yang meriwayatkan hadis tentang niat?",
+      "pilihan_jawaban": [
+        "A. Abu Hurairah",
+        "B. Umar bin Khattab",
+        "C. Ali bin Abi Thalib",
+        "D. Abu Bakar Ash-Shiddiq",
+        "E. Utsman bin Affan"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 22,
+      "teks_pertanyaan": "Dalam hadis tentang niat, seseorang yang berhijrah karena Allah dan Rasul-Nya akan mendapatkan ....",
+      "pilihan_jawaban": [
+        "A. Pujian dari manusia",
+        "B. Keuntungan dunia saja",
+        "C. Balasan sesuai dengan niatnya",
+        "D. Kekayaan yang melimpah",
+        "E. Kedudukan di Masyarakat"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 23,
+      "teks_pertanyaan": "Mengapa seorang muslim harus meluruskan niat sebelum melakukan suatu amal?",
+      "pilihan_jawaban": [
+        "A. Agar mendapatkan pujian dari orang lain",
+        "B. Agar amal yang dilakukan bernilai ibadah dan mengharap rida Allah",
+        "C. Agar terlihat lebih baik daripada orang lain",
+        "D. Agar mendapatkan hadiah dari teman",
+        "E. Agar selalu mendapatkan keuntungan dunia"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 24,
+      "teks_pertanyaan": "Berikut ini yang merupakan salah satu syarat wajib puasa adalah ....",
+      "pilihan_jawaban": [
+        "A. Memakai pakaian muslim",
+        "B. Makan sahur",
+        "C. Beragama Islam",
+        "D. Membaca Al-Qur'an",
+        "E. Melaksanakan salat Tarawih"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 25,
+      "teks_pertanyaan": "Seorang muslim yang sedang sakit dan tidak mampu menjalankan puasa Ramadan mendapatkan keringanan dalam Islam. Hal ini menunjukkan bahwa ....",
+      "pilihan_jawaban": [
+        "A. Puasa Ramadan boleh ditinggalkan tanpa alasan",
+        "B. Islam memberikan kemudahan bagi umatnya dalam menjalankan ibadah",
+        "C. Semua orang sakit tidak wajib mengganti puasa",
+        "D. Puasa hanya diwajibkan bagi orang yang sehat dan kaya",
+        "E. Orang sakit tidak perlu melaksanakan ibadah lainnya"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 26,
+      "teks_pertanyaan": "Berikut ini yang termasuk puasa sunah adalah ....",
+      "pilihan_jawaban": [
+        "A. Puasa Ramadan",
+        "B. Puasa nazar",
+        "C. Puasa kafarat",
+        "D. Puasa Senin Kamis",
+        "E. Puasa qada Ramadan"
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 27,
+      "teks_pertanyaan": "Islam sangat memperhatikan kebersihan badan karena kebersihan merupakan bagian dari kehidupan seorang muslim. Salah satu bentuk menjaga kebersihan badan yang benar adalah ....",
+      "pilihan_jawaban": [
+        "A. Mandi hanya ketika badan terasa kotor",
+        "B. Menjaga kebersihan badan, memotong kuku, dan menyikat gigi secara rutin",
+        "C. Menggunakan parfum tanpa perlu mandi",
+        "D. Membersihkan badan hanya sebelum melaksanakan salat",
+        "E. Menjaga kebersihan badan hanya ketika akan bepergian"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 28,
+      "teks_pertanyaan": "Seorang muslim hendaknya menjaga kebersihan lingkungan sebagai bentuk tanggung jawab terhadap alam. Perilaku yang mencerminkan sikap tersebut adalah ....",
+      "pilihan_jawaban": [
+        "A. Membuang sampah ke sungai karena dapat terbawa arus",
+        "B. Membakar semua sampah tanpa memilahnya",
+        "C. Membiarkan sampah berserakan jika bukan miliknya",
+        "D. Membuang sampah pada tempatnya dan ikut menjaga kebersihan lingkungan",
+        "E. Membersihkan lingkungan hanya ketika ada kegiatan gotong royong"
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 29,
+      "teks_pertanyaan": "Menjaga kebersihan pakaian merupakan salah satu bentuk penerapan ajaran Islam. Ketika pakaian terkena najis, tindakan yang tepat adalah ....",
+      "pilihan_jawaban": [
+        "A. Menyemprotkan parfum agar bau najis hilang",
+        "B. Menutup bagian yang terkena najis dengan pakaian lain",
+        "C. Mencuci bagian yang terkena najis sesuai ketentuan syariat hingga suci",
+        "D. Tetap menggunakannya selama tidak terlihat kotor",
+        "E. Mengganti pakaian hanya ketika akan melaksanakan salat Jumat"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 30,
+      "teks_pertanyaan": "Dalam ajaran Islam, kebersihan tempat tinggal perlu diperhatikan karena rumah merupakan tempat beristirahat dan berkumpul bersama keluarga. Contoh perilaku yang mencerminkan kepedulian terhadap kebersihan rumah adalah ....",
+      "pilihan_jawaban": [
+        "A. Membiarkan kamar berantakan karena ada petugas kebersihan",
+        "B. Membersihkan kamar hanya ketika akan menerima tamu",
+        "C. Menumpuk barang yang tidak digunakan di sudut rumah",
+        "D. Menyerahkan seluruh pekerjaan rumah kepada orang tua",
+        "E. Merapikan tempat tidur, menyapu lantai, dan membuang sampah secara rutin"
+      ],
+      "kunci_jawaban": "E"
+    }
+  ]
+}
