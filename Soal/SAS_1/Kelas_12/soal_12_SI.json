@@ -1,0 +1,613 @@
+{
+  "metadata": {
+    "mata_pelajaran": "Sejarah Indonesia",
+    "jenis_ujian": "SAS_1",
+    "jumlah_soal": 50,
+    "durasi_menit": 80
+  },
+  "bank_soal": [
+    {
+      "id_soal": 1,
+      "teks_pertanyaan": "Demokrasi berasal dari bahasa Yunani, yaitu demos dan kratos. Kata tersebut memiliki arti ....",
+      "pilihan_jawaban": [
+        "A. Kekuasaan raja",
+        "B. Kekuasaan rakyat",
+        "C. Kekuasaan pemerintah",
+        "D. Kekuasaan militer",
+        "E. Kekuasaan golongan tertentu"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 2,
+      "teks_pertanyaan": "Dalam sistem pemerintahan presidensial, presiden memiliki kedudukan sebagai ....",
+      "pilihan_jawaban": [
+        "A. Kepala negara saja",
+        "B. Kepala pemerintahan saja",
+        "C. Kepala negara sekaligus kepala pemerintahan",
+        "D. Ketua lembaga legislatif",
+        "E. Pemimpin partai politik terbesar"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 3,
+      "teks_pertanyaan": "Salah satu prinsip utama demokrasi dalam kehidupan bernegara adalah ....",
+      "pilihan_jawaban": [
+        "A. Kekuasaan berada di tangan satu orang",
+        "B. Rakyat tidak memiliki hak politik",
+        "C. Pemerintahan dijalankan berdasarkan kehendak rakyat",
+        "D. Pemerintah tidak perlu bertanggung jawab",
+        "E. Kekuasaan tidak dibatasi oleh hukum"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 4,
+      "teks_pertanyaan": "Indonesia menerapkan demokrasi berdasarkan nilai-nilai Pancasila yang mengutamakan ....",
+      "pilihan_jawaban": [
+        "A. Kekuasaan individu",
+        "B. Persatuan, musyawarah, dan keadilan",
+        "C. Kepentingan golongan tertentu",
+        "D. Kekuasaan militer",
+        "E. Persaingan tanpa aturan"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 5,
+      "teks_pertanyaan": "Presiden dan Wakil Presiden pertama Republik Indonesia adalah ....",
+      "pilihan_jawaban": [
+        "A. Soekarno dan Mohammad Hatta",
+        "B. Soekarno dan Sutan Sjahrir",
+        "C. Mohammad Hatta dan Ahmad Soebardjo",
+        "D. Soekarno dan Amir Sjarifuddin",
+        "E. Mohammad Hatta dan Mohammad Natsir"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 6,
+      "teks_pertanyaan": "Perubahan praktik sistem pemerintahan Indonesia dari presidensial menuju parlementer mulai terjadi pada tanggal 14 November 1945. Tokoh yang menjadi perdana menteri pertama adalah ....",
+      "pilihan_jawaban": [
+        "A. Mohammad Hatta",
+        "B. Amir Sjarifuddin",
+        "C. Sutan Sjahrir",
+        "D. Mohammad Natsir",
+        "E. Soekarno"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 7,
+      "teks_pertanyaan": "Salah satu alasan perubahan praktik pemerintahan menjadi sistem parlementer pada awal kemerdekaan adalah ....",
+      "pilihan_jawaban": [
+        "A. Menghilangkan kedudukan presiden",
+        "B. Memperkuat demokrasi dan menunjukkan kepada dunia bahwa Indonesia merupakan negara demokratis",
+        "C. Mengembalikan kekuasaan kepada Belanda",
+        "D. Menghapus seluruh partai politik",
+        "E. Mengganti Pancasila sebagai dasar negara"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 8,
+      "teks_pertanyaan": "Pada masa awal kemerdekaan, Komite Nasional Indonesia Pusat (KNIP) memiliki peran penting sebagai ....",
+      "pilihan_jawaban": [
+        "A. Lembaga peradilan",
+        "B. Badan pembantu presiden yang kemudian menjalankan fungsi legislatif sementara",
+        "C. Lembaga pertahanan negara",
+        "D. Organisasi perdagangan nasional",
+        "E. Lembaga pendidikan nasional"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 9,
+      "teks_pertanyaan": "Sistem pemerintahan yang diterapkan Indonesia pada masa Demokrasi Liberal adalah ....",
+      "pilihan_jawaban": [
+        "A. Presidensial",
+        "B. Parlementer",
+        "C. Monarki absolut",
+        "D. Diktator",
+        "E. Federal mutlak"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 10,
+      "teks_pertanyaan": "Dasar konstitusi yang digunakan Indonesia pada masa Demokrasi Liberal adalah ....",
+      "pilihan_jawaban": [
+        "A. UUD 1945",
+        "B. Konstitusi RIS",
+        "C. UUDS 1950",
+        "D. Piagam Jakarta",
+        "E. Dekrit Presiden"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 11,
+      "teks_pertanyaan": "Salah satu ciri pemerintahan pada masa Demokrasi Liberal adalah ....",
+      "pilihan_jawaban": [
+        "A. Presiden memiliki kekuasaan pemerintahan yang mutlak",
+        "B. Kabinet bertanggung jawab kepada parlemen",
+        "C. Tidak terdapat partai politik",
+        "D. Presiden memimpin seluruh kementerian secara langsung",
+        "E. Kekuasaan legislatif dihapuskan"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 12,
+      "teks_pertanyaan": "Pemilihan umum pertama di Indonesia dilaksanakan pada tahun ....",
+      "pilihan_jawaban": [
+        "A. 1945",
+        "B. 1949",
+        "C. 1950",
+        "D. 1955",
+        "E. 1959"
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 13,
+      "teks_pertanyaan": "Pemilu 1955 dilaksanakan untuk memilih anggota ....",
+      "pilihan_jawaban": [
+        "A. DPR dan Konstituante",
+        "B. Presiden dan Wakil Presiden",
+        "C. MPR dan Mahkamah Agung",
+        "D. DPRD dan gubernur",
+        "E. Kabinet dan menteri"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 14,
+      "teks_pertanyaan": "Partai politik yang memperoleh suara terbanyak dalam Pemilu 1955 adalah ....",
+      "pilihan_jawaban": [
+        "A. PNI",
+        "B. Partai Golkar",
+        "C. Partai Demokrat",
+        "D. Partai Gerindra",
+        "E. Partai NasDem"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 15,
+      "teks_pertanyaan": "Salah satu tugas utama Konstituante hasil Pemilu 1955 adalah ....",
+      "pilihan_jawaban": [
+        "A. Membentuk tentara nasional",
+        "B. Menyusun undang-undang dasar yang baru",
+        "C. Mengangkat presiden seumur hidup",
+        "D. Membubarkan seluruh partai politik",
+        "E. Menjalankan pemerintahan daerah"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 16,
+      "teks_pertanyaan": "Salah satu faktor yang menyebabkan kabinet pada masa Demokrasi Liberal sering mengalami pergantian adalah ....",
+      "pilihan_jawaban": [
+        "A. Presiden tidak pernah bekerja",
+        "B. Banyaknya konflik kepentingan dan persaingan antarpartai politik",
+        "C. Tidak adanya lembaga parlemen",
+        "D. Tidak adanya pemilihan umum",
+        "E. Indonesia tidak memiliki konstitusi"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 17,
+      "teks_pertanyaan": "Salah satu ciri utama pelaksanaan Demokrasi Terpimpin adalah ....",
+      "pilihan_jawaban": [
+        "A. Kekuasaan presiden semakin dominan",
+        "B. Kekuasaan parlemen sepenuhnya bebas",
+        "C. Tidak ada campur tangan presiden dalam politik",
+        "D. Seluruh partai politik dibubarkan",
+        "E. Pemerintahan dipimpin oleh perdana menteri"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 18,
+      "teks_pertanyaan": "Konsep politik yang diperkenalkan Presiden Soekarno untuk menyatukan tiga kekuatan politik di Indonesia adalah ....",
+      "pilihan_jawaban": [
+        "A. Trilogi Pembangunan",
+        "B. Nasakom",
+        "C. Politik Etis",
+        "D. Dwifungsi ABRI",
+        "E. Reformasi"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 19,
+      "teks_pertanyaan": "Nasakom merupakan singkatan dari ....",
+      "pilihan_jawaban": [
+        "A. Nasionalisme, Agama, dan Komunisme",
+        "B. Nasionalisme, Sosialisme, dan Kapitalisme",
+        "C. Negara, Agama, dan Komunisme",
+        "D. Nasionalisme, Agama, dan Demokrasi",
+        "E. Nasionalisme, Keadilan, dan Persatuan"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 20,
+      "teks_pertanyaan": "Salah satu faktor yang menyebabkan berakhirnya masa Demokrasi Terpimpin adalah ....",
+      "pilihan_jawaban": [
+        "A. Keberhasilan pembangunan ekonomi",
+        "B. Terjadinya krisis politik dan peristiwa G30S tahun 1965",
+        "C. Keberhasilan Pemilu 1955",
+        "D. Pembentukan Konferensi Asia-Afrika",
+        "E. Berakhirnya Perang Dunia II"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 21,
+      "teks_pertanyaan": "Tokoh yang memimpin pemberontakan PKI Madiun tahun 1948 adalah ....",
+      "pilihan_jawaban": [
+        "A. Musso",
+        "B. Kartosuwiryo",
+        "C. Amir Sjarifuddin",
+        "D. D.N. Aidit",
+        "E. Tan Malaka"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 22,
+      "teks_pertanyaan": "Salah satu latar belakang terjadinya pemberontakan PKI Madiun adalah ....",
+      "pilihan_jawaban": [
+        "A. Keinginan Belanda membentuk negara federal",
+        "B. Persaingan politik dan ketidakpuasan kelompok komunis terhadap pemerintah Republik Indonesia",
+        "C. Keinginan rakyat mendirikan kerajaan baru",
+        "D. Penolakan terhadap hasil Konferensi Meja Bundar",
+        "E. Keinginan mempertahankan sistem pemerintahan kolonial"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 23,
+      "teks_pertanyaan": "Upaya pemerintah Indonesia dalam mengatasi pemberontakan PKI Madiun dilakukan dengan cara ....",
+      "pilihan_jawaban": [
+        "A. Membiarkan pemberontakan berkembang",
+        "B. Mengirimkan pasukan TNI untuk menumpas pemberontakan",
+        "C. Meminta bantuan pemerintah Belanda",
+        "D. Membubarkan Republik Indonesia",
+        "E. Menyerahkan wilayah Madiun kepada pemberontak"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 24,
+      "teks_pertanyaan": "DI/TII merupakan singkatan dari ....",
+      "pilihan_jawaban": [
+        "A. Darul Islam/Tentara Islam Indonesia",
+        "B. Daerah Istimewa/Tentara Indonesia",
+        "C. Dewan Islam/Tentara Indonesia",
+        "D. Daerah Indonesia/Tentara Islam",
+        "E. Darul Indonesia/Tentara Istimewa Indonesia"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 25,
+      "teks_pertanyaan": "Tokoh yang memproklamasikan berdirinya Negara Islam Indonesia (NII) pada tanggal 7 Agustus 1949 di Jawa Barat adalah ....",
+      "pilihan_jawaban": [
+        "A. Musso",
+        "B. Sekarmadji",
+        "C. Daud Beureueh",
+        "D. Kahar Muzakkar",
+        "E. Amir Sjarifuddin"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 26,
+      "teks_pertanyaan": "Salah satu penyebab munculnya pemberontakan DI/TII di Jawa Barat adalah ....",
+      "pilihan_jawaban": [
+        "A. Ketidakpuasan terhadap Perjanjian Renville dan keinginan mendirikan Negara Islam Indonesia",
+        "B. Keinginan membantu Belanda menguasai Indonesia",
+        "C. Penolakan terhadap kemerdekaan Indonesia",
+        "D. Keinginan membentuk negara komunis",
+        "E. Persaingan perdagangan antardaerah"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 27,
+      "teks_pertanyaan": "Tokoh yang memimpin pemberontakan DI/TII di Aceh adalah ....",
+      "pilihan_jawaban": [
+        "A. Kartosuwiryo",
+        "B. Kahar Muzakkar",
+        "C. Daud Beureueh",
+        "D. Amir Fatah",
+        "E. Ibnu Hadjar"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 28,
+      "teks_pertanyaan": "Salah satu daerah yang menjadi tempat berkembangnya gerakan DI/TII selain Jawa Barat adalah ....",
+      "pilihan_jawaban": [
+        "A. Aceh",
+        "B. Bali",
+        "C. Papua",
+        "D. Nusa Tenggara Timur",
+        "E. Kalimantan Barat"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 29,
+      "teks_pertanyaan": "APRA merupakan singkatan dari ....",
+      "pilihan_jawaban": [
+        "A. Angkatan Perang Republik Angkatan",
+        "B. Angkatan Perang Ratu Adil",
+        "C. Angkatan Pertahanan Rakyat Aceh",
+        "D. Angkatan Perang Republik Asia",
+        "E. Angkatan Pemuda Republik Indonesia"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 30,
+      "teks_pertanyaan": "Pemberontakan APRA terjadi pada tanggal 23 Januari 1950 di ....",
+      "pilihan_jawaban": [
+        "A. Jakarta",
+        "B. Bandung",
+        "C. Surabaya",
+        "D. Yogyakarta",
+        "E. Makassar"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 31,
+      "teks_pertanyaan": "Tokoh utama yang memimpin gerakan APRA adalah ....",
+      "pilihan_jawaban": [
+        "A. Musso",
+        "B. Kartosuwiryo",
+        "C. Raymond Westerling",
+        "D. Kahar Muzakkar",
+        "E. Daud Beureueh"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 32,
+      "teks_pertanyaan": "Tujuan utama gerakan APRA adalah ....",
+      "pilihan_jawaban": [
+        "A. Mempertahankan bentuk negara kesatuan Republik Indonesia",
+        "B. Mempertahankan ekonomi belanda di Indonesia",
+        "C. Membentuk negara komunis",
+        "D. Menggabungkan Indonesia dengan Malaysia",
+        "E. Membentuk negara Islam Indonesia"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 33,
+      "teks_pertanyaan": "Salah satu alasan APRA melakukan pemberontakan terhadap pemerintah Indonesia adalah ....",
+      "pilihan_jawaban": [
+        "A. Menolak pembentukan negara federal",
+        "B. Menolak pembubaran negara-negara bagian dan pembentukan negara kesatuan",
+        "C. Ingin menghapus seluruh kekuatan militer",
+        "D. Mendukung pembentukan NKRI",
+        "E. Menolak kemerdekaan Indonesia"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 34,
+      "teks_pertanyaan": "Upaya pemerintah Indonesia dalam mengatasi pemberontakan APRA dilakukan melalui ....",
+      "pilihan_jawaban": [
+        "A. Perundingan dan tindakan militer untuk menggagalkan gerakan tersebut",
+        "B. Menyerahkan kekuasaan kepada Westerling",
+        "C. Membubarkan TNI",
+        "D. Meminta bantuan Portugis",
+        "E. Membentuk negara baru di Bandung"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 35,
+      "teks_pertanyaan": "Gerakan Andi Aziz terjadi di wilayah ....",
+      "pilihan_jawaban": [
+        "A. Bandung",
+        "B. Makassar",
+        "C. Madiun",
+        "D. Aceh",
+        "E. Ambon"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 36,
+      "teks_pertanyaan": "Latar belakang utama pemberontakan Andi Aziz adalah ....",
+      "pilihan_jawaban": [
+        "A. Menolak bergabung dengan NKRI",
+        "B. Ingin mendirikan negara komunis",
+        "C. Menolak kemerdekaan Indonesia",
+        "D. Ingin menguasai Pulau Jawa",
+        "E. Menolak pembentukan Negara Islam Indonesia"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 37,
+      "teks_pertanyaan": "Salah satu tuntutan Andi Aziz kepada pemerintah Indonesia adalah ....",
+      "pilihan_jawaban": [
+        "A. Membubarkan Negara Indonesia Timur",
+        "B. Mempertahankan keberadaan Negara Indonesia Timur dan menolak kedatangan pasukan TNI",
+        "C. Membentuk negara Islam",
+        "D. Mengembalikan kekuasaan Belanda",
+        "E. Membentuk negara komunis"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 38,
+      "teks_pertanyaan": "Pemerintah Indonesia memberikan ultimatum kepada Andi Aziz agar ....",
+      "pilihan_jawaban": [
+        "A. Segera menyerahkan diri dan mempertanggungjawabkan tindakannya",
+        "B. Membentuk pemerintahan baru",
+        "C. Menguasai wilayah Sulawesi Selatan",
+        "D. Membubarkan seluruh pasukan APRIS",
+        "E. Menyerang wilayah Jawa Barat"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 39,
+      "teks_pertanyaan": "Salah satu tujuan gerakan RMS adalah ....",
+      "pilihan_jawaban": [
+        "A. Mempertahankan Negara Kesatuan Republik Indonesia",
+        "B. Memisahkan Maluku Selatan dari Republik Indonesia",
+        "C. Membentuk negara komunis",
+        "D. Menggabungkan Maluku dengan Jawa",
+        "E. Mendukung pembentukan Negara Islam Indonesia"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 40,
+      "teks_pertanyaan": "Pemerintah Indonesia berupaya mengatasi pemberontakan RMS melalui ....",
+      "pilihan_jawaban": [
+        "A. Operasi militer untuk mengembalikan Maluku Selatan ke dalam NKRI",
+        "B. Membiarkan RMS berdiri sebagai negara merdeka",
+        "C. Menyerahkan Maluku kepada Belanda",
+        "D. Menghapus seluruh pemerintahan daerah",
+        "E. Meminta bantuan Portugis"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 41,
+      "gambar": "Images/SAS_1/images_SEJARAH_12/41.png",
+      "teks_pertanyaan": "Foto berikut ini adalah...",
+      "pilihan_jawaban": [
+        "A. Sekarmadji",
+        "B. Musso",
+        "C. Amir Syarifuddin",
+        "D. Soekarno",
+        "E. Daud Bereuh"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 42,
+      "gambar": "Images/SAS_1/images_SEJARAH_12/42.png",
+      "teks_pertanyaan": "Tokoh berikut adalah...",
+      "pilihan_jawaban": [
+        "A. Sekarmadji",
+        "B. Musso",
+        "C. Amir Syarifuddin",
+        "D. Soekarno",
+        "E. Daud Bereuh"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 43,
+      "gambar": "Images/SAS_1/images_SEJARAH_12/43.png",
+      "teks_pertanyaan": "Siapakah Nama tokoh Berikut...",
+      "pilihan_jawaban": [
+        "A. Sekarmadji",
+        "B. Musso",
+        "C. Amir Syarifuddin",
+        "D. Soekarno",
+        "E. Daud Bereuh"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 44,
+      "teks_pertanyaan": "Pelajaran penting yang dapat diambil dari berbagai pemberontakan pada masa revolusi fisik adalah ....",
+      "pilihan_jawaban": [
+        "A. Perbedaan pendapat harus diselesaikan dengan kekerasan",
+        "B. Kepentingan kelompok harus diutamakan daripada negara",
+        "C. Persatuan dan kesatuan bangsa harus dijaga demi mempertahankan NKRI",
+        "D. Setiap daerah harus memisahkan diri dari pemerintah pusat",
+        "E. Perjuangan kemerdekaan tidak membutuhkan persatuan"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 45,
+      "teks_pertanyaan": "Peristiwa G30S berlangsung pada malam tanggal ....",
+      "pilihan_jawaban": [
+        "A. 17–18 Agustus 1945",
+        "B. 18–19 September 1948",
+        "C. 30 September–1 Oktober 1965",
+        "D. 5–6 Juli 1959",
+        "E. 10–11 Maret 1966"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 46,
+      "teks_pertanyaan": "Salah satu latar belakang munculnya konflik politik menjelang peristiwa G30S adalah ....",
+      "pilihan_jawaban": [
+        "A. Persaingan dan ketegangan antara kekuatan politik, termasuk PKI dan Angkatan Darat",
+        "B. Keinginan Indonesia kembali menjadi negara jajahan",
+        "C. Perselisihan antara Indonesia dan Malaysia dalam bidang perdagangan",
+        "D. Penolakan rakyat terhadap Proklamasi Kemerdekaan",
+        "E. Keinginan Belanda menguasai seluruh wilayah Indonesia"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 47,
+      "teks_pertanyaan": "Tokoh PKI yang saat itu menjabat sebagai ketua umum partai adalah ....",
+      "pilihan_jawaban": [
+        "A. Musso",
+        "B. D.N. Aidit",
+        "C. Amir Sjarifuddin",
+        "D. Tan Malaka",
+        "E. Semaun"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 48,
+      "teks_pertanyaan": "Para perwira Angkatan Darat yang menjadi korban penculikan dan pembunuhan dalam peristiwa G30S kemudian dikenal sebagai ....",
+      "pilihan_jawaban": [
+        "A. Pahlawan Reformasi",
+        "B. Pahlawan Revolusi",
+        "C. Pahlawan Proklamasi",
+        "D. Pahlawan Pendidikan",
+        "E. Pahlawan Nasional Perintis"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 49,
+      "teks_pertanyaan": "Berikut ini yang termasuk salah satu perwira tinggi TNI AD korban peristiwa G30S adalah ....",
+      "pilihan_jawaban": [
+        "A. Jenderal Ahmad Yani",
+        "B. Jenderal Sudirman",
+        "C. Jenderal Gatot Subroto",
+        "D. Jenderal Soedirman",
+        "E. Jenderal Nasution"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 50,
+      "teks_pertanyaan": "Salah satu pelajaran penting yang dapat diambil dari peristiwa G30S dalam kehidupan berbangsa dan bernegara adalah ....",
+      "pilihan_jawaban": [
+        "A. Mengutamakan kepentingan kelompok daripada kepentingan bangsa",
+        "B. Menyelesaikan perbedaan politik dengan kekerasan",
+        "C. Menjaga persatuan, stabilitas nasional, dan menyelesaikan konflik melalui cara konstitusional",
+        "D. Menghindari keterlibatan masyarakat dalam kehidupan bernegara",
+        "E. Menghapus seluruh perbedaan pendapat dalam masyarakat"
+      ],
+      "kunci_jawaban": "C"
+    }
+  ]
+}
