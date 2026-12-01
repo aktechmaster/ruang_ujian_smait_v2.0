@@ -1,0 +1,614 @@
+{
+  "metadata": {
+    "mata_pelajaran": "Biologi",
+    "jenis_ujian": "SAS_1",
+    "jumlah_soal": 50,
+    "durasi_menit": 90
+  },
+  "bank_soal": [
+    {
+      "id_soal": 1,
+      "teks_pertanyaan": "Ilmuwan yang pertama kali mengamati sel gabus dengan mikroskop sederhana adalah...",
+      "pilihan_jawaban": [
+        "A. Antonie van Leeuwenhoek",
+        "B. Robert Hooke",
+        "C. Matthias Schleiden",
+        "D. Theodor Schwann",
+        "E. Rudolf Virchow"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 2,
+      "teks_pertanyaan": "Organel yang berperan sebagai tempat sintesis protein adalah...",
+      "pilihan_jawaban": [
+        "A. Lisosom",
+        "B. Ribosom",
+        "C. Badan Golgi",
+        "D. Mitokondria",
+        "E. Vakuola"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 3,
+      "teks_pertanyaan": "Organel yang berfungsi sebagai tempat respirasi sel dan penghasil energi berupa ATP adalah...",
+      "pilihan_jawaban": [
+        "A. Kloroplas",
+        "B. Mitokondria",
+        "C. Ribosom",
+        "D. Retikulum endoplasma kasar",
+        "E. Nukleolus"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 4,
+      "teks_pertanyaan": "Membran sel bersifat selektif permeabel. Artinya...",
+      "pilihan_jawaban": [
+        "A. Semua zat dapat masuk dan keluar sel",
+        "B. Hanya air yang dapat melewati membran",
+        "C. Hanya zat tertentu yang dapat melewati membran",
+        "D. Tidak ada zat yang dapat melewati membran",
+        "E. Hanya protein yang dapat melewati membran"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 5,
+      "teks_pertanyaan": "Perpindahan molekul dari konsentrasi tinggi ke konsentrasi rendah tanpa memerlukan energi disebut...",
+      "pilihan_jawaban": [
+        "A. Osmosis",
+        "B. Difusi",
+        "C. Transpor aktif",
+        "D. Endositosis",
+        "E. Eksositosis"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 6,
+      "teks_pertanyaan": "Masuknya air dari larutan hipotonis ke dalam sel melalui membran semipermeabel disebut...",
+      "pilihan_jawaban": [
+        "A. Difusi",
+        "B. Osmosis",
+        "C. Transpor aktif",
+        "D. Fagositosis",
+        "E. Plasmolisis"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 7,
+      "teks_pertanyaan": "Sel tumbuhan yang direndam dalam larutan garam pekat akan mengalami...",
+      "pilihan_jawaban": [
+        "A. Turgid",
+        "B. Plasmolisis",
+        "C. Hemolisis",
+        "D. Krenasi",
+        "E. Lisis"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 8,
+      "teks_pertanyaan": "Organel yang hanya dimiliki sel tumbuhan dan berfungsi untuk fotosintesis adalah...",
+      "pilihan_jawaban": [
+        "A. Mitokondria",
+        "B. Kloroplas",
+        "C. Lisosom",
+        "D. Sentriol",
+        "E. Badan Golgi"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 9,
+      "teks_pertanyaan": "Struktur yang membedakan sel tumbuhan dari sel hewan adalah...",
+      "pilihan_jawaban": [
+        "A. Membran plasma",
+        "B. Nukleus",
+        "C. Dinding sel",
+        "D. Ribosom",
+        "E. Mitokondria"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 10,
+      "teks_pertanyaan": "Perbedaan utama sel prokariotik dan eukariotik adalah...",
+      "pilihan_jawaban": [
+        "A. Prokariotik memiliki membran inti",
+        "B. Eukariotik tidak memiliki organel bermembran",
+        "C. Prokariotik tidak memiliki membran inti",
+        "D. Eukariotik tidak memiliki DNA",
+        "E. Prokariotik lebih besar daripada eukariotik"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 11,
+      "teks_pertanyaan": "Pada siklus sel, tahap interfase terdiri atas fase G1, S, dan G2. Peristiwa sintesis dan replikasi DNA terjadi pada fase...",
+      "pilihan_jawaban": [
+        "A. G1",
+        "B. S",
+        "C. G2",
+        "D. M",
+        "E. Sitokinesis"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 12,
+      "teks_pertanyaan": "Pada Profase I meiosis, kromosom homolog saling berdekatan dan sentromer mulai membelah. Peristiwa ini terjadi pada subfase...",
+      "pilihan_jawaban": [
+        "A. Leptoten",
+        "B. Pakiten",
+        "C. Diploten",
+        "D. Zigoten",
+        "E. Diakinesis"
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 13,
+      "teks_pertanyaan": "Perhatikan pernyataan berikut!<br>1. Terjadi dua kali pembelahan<br>2. Menghasilkan 4 sel anak haploid<br>3. Terjadi pindah silang pada Profase I<br>4. Sel anak identik dengan sel induk<br>Ciri-ciri meiosis ditunjukkan oleh nomor...",
+      "pilihan_jawaban": [
+        "A. 1, 2, dan 3",
+        "B. 1, 2, dan 4",
+        "C. 2, 3, dan 4",
+        "D. 1, 3, dan 4",
+        "E. 1, 2, 3, dan 4"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 14,
+      "teks_pertanyaan": "Perbedaan spermatogenesis dan oogenesis yang benar adalah...",
+      "pilihan_jawaban": [
+        "A. Spermatogenesis terjadi di ovarium, oogenesis terjadi di testis",
+        "B. Spermatogenesis menghasilkan 4 sel sperma fungsional, oogenesis menghasilkan 1 ovum fungsional dan 3 badan polar",
+        "C. Spermatogenesis menghasilkan 1 sel sperma dan 3 badan polar, oogenesis menghasilkan 4 ovum",
+        "D. Keduanya menghasilkan 4 sel gamet fungsional",
+        "E. Spermatogenesis menghasilkan sel dengan kromosom 22A + X saja, oogenesis menghasilkan sel dengan kromosom 22A + X atau 22A + Y"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 15,
+      "teks_pertanyaan": "Kelompok tulang yang seluruhnya termasuk rangka apendikular adalah...",
+      "pilihan_jawaban": [
+        "A. Tengkorak, vertebra, dan femur",
+        "B. Skapula, humerus, dan fibula",
+        "C. Klavikula, vertebra, dan tibia",
+        "D. Sternum, costae, dan humerus",
+        "E. Costae, sternum, dan skapula"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 16,
+      "teks_pertanyaan": "Rangka manusia dewasa tersusun atas 206 tulang. Jika rangka aksial terdiri atas 80 tulang, jumlah tulang penyusun rangka apendikular adalah...",
+      "pilihan_jawaban": [
+        "A. 106 tulang",
+        "B. 116 tulang",
+        "C. 126 tulang",
+        "D. 136 tulang",
+        "E. 146 tulang"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 17,
+      "teks_pertanyaan": "Tulang pipih bentuknya tipis dan lebar. Contoh dan fungsi tulang pipih yang tepat adalah...",
+      "pilihan_jawaban": [
+        "A. Femur dan humerus; sebagai pengungkit gerak",
+        "B. Karpal dan tarsal; menyerap guncangan",
+        "C. Tengkorak dan skapula; melindungi organ dan tempat perlekatan otot",
+        "D. Vertebra; membentuk struktur yang kompleks",
+        "E. Patela; melindungi sendi"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 18,
+      "teks_pertanyaan": "Gelang bahu berfungsi menghubungkan lengan dengan rangka aksial. Tulang penyusun gelang bahu adalah...",
+      "pilihan_jawaban": [
+        "A. Skapula dan klavikula",
+        "B. Humerus dan radius",
+        "C. Femur dan fibula",
+        "D. Sternum dan costae",
+        "E. Manubrium dan prosesus xifoid"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 19,
+      "teks_pertanyaan": "Organ vital seperti otak, jantung, dan paru-paru dilindungi dengan baik oleh bagian rangka...",
+      "pilihan_jawaban": [
+        "A. Rangka apendikular (anggota gerak)",
+        "B. Rangka aksial (poros tubuh)",
+        "C. Tulang rawan hialin",
+        "D. Sendi peluru",
+        "E. Seluruh sendi mati"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 20,
+      "gambar": "Images/SAS_1/images_BIO_11/20.png",
+      "teks_pertanyaan": "Perhatikan gambar berikut!<br>Bagian yang ditunjukkan oleh huruf A adalah tulang...",
+      "pilihan_jawaban": [
+        "A. Humerus",
+        "B. Radius",
+        "C. Ulna",
+        "D. Klavikula",
+        "E. Skapula"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 21,
+      "gambar": "Images/SAS_1/images_BIO_11/21.png",
+      "teks_pertanyaan": "Perhatikan gambar berikut!<br>Bagian yang ditunjukkan oleh huruf I adalah tulang...",
+      "pilihan_jawaban": [
+        "A. Humerus",
+        "B. Zigomatik",
+        "C. Maksila",
+        "D. Mandibula",
+        "E. Nasal"
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 22,
+      "teks_pertanyaan": "Sel darah merah hewan dimasukkan ke dalam larutan yang jauh lebih encer daripada sitoplasmanya. Peristiwa yang terjadi pada sel tersebut adalah...",
+      "pilihan_jawaban": [
+        "A. Krenasi karena air keluar dari sel",
+        "B. Plasmolisis karena membran lepas dari dinding sel",
+        "C. Sel tetap normal karena air keluar-masuk seimbang",
+        "D. Lisis karena air terus masuk tanpa penahan",
+        "E. Turgid karena sel menekan dinding sel"
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 23,
+      "teks_pertanyaan": "Perhatikan pernyataan berikut!<br>1. Membutuhkan energi dari hidrolisis ATP<br>2. Zat bergerak dari konsentrasi tinggi ke rendah<br>3. Zat bergerak melawan gradien konsentrasi<br>4. Melibatkan protein pembawa<br>Ciri-ciri pompa natrium-kalium ditunjukkan oleh nomor...",
+      "pilihan_jawaban": [
+        "A. 1, 2, dan 3",
+        "B. 1, 2, dan 4",
+        "C. 1, 3, dan 4",
+        "D. 2, 3, dan 4",
+        "E. 1, 2, 3, dan 4"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 24,
+      "teks_pertanyaan": "Otot disebut alat gerak aktif, sedangkan tulang disebut alat gerak pasif. Otot dapat menggerakkan tulang karena kemampuannya untuk...",
+      "pilihan_jawaban": [
+        "A. Berkontraksi dan berelaksasi",
+        "B. Menyimpan kalsium",
+        "C. Membentuk sel darah",
+        "D. Menopang berat tubuh",
+        "E. Melindungi organ dalam"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 25,
+      "teks_pertanyaan": "Otot yang bekerja sesuai kemauan (volunter), berlurik, dan melekat pada rangka disebut otot...",
+      "pilihan_jawaban": [
+        "A. Polos",
+        "B. Jantung",
+        "C. Licin",
+        "D. Lurik",
+        "E. Sfingter"
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 26,
+      "teks_pertanyaan": "Otot polos terdapat pada organ dalam tubuh. Contoh organ yang dindingnya tersusun atas otot polos adalah...",
+      "pilihan_jawaban": [
+        "A. Lengan",
+        "B. Paha",
+        "C. Jantung",
+        "D. Usus",
+        "E. Betis"
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 27,
+      "teks_pertanyaan": "Pasangan otot yang bekerja berlawanan arah, yaitu satu berkontraksi sementara yang lain berelaksasi, disebut otot...",
+      "pilihan_jawaban": [
+        "A. Sinergis",
+        "B. Antagonis",
+        "C. Volunter",
+        "D. Involunter",
+        "E. Polos"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 28,
+      "gambar": "Images/SAS_1/images_BIO_11/28.png",
+      "teks_pertanyaan": "Perhatikan gambar berikut!<br>Gerakan antagonis otot pada gambar adalah gerakan...",
+      "pilihan_jawaban": [
+        "A. Fleksi dan ekstensi",
+        "B. Abduksi dan adduksi",
+        "C. Depresi dan elevasi",
+        "D. Supinasi dan pronasi",
+        "E. Rotasi"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 29,
+      "gambar": "Images/SAS_1/images_BIO_11/29.png",
+      "teks_pertanyaan": "Perhatikan gambar berikut!<br>Gerakan antagonis otot pada gambar adalah gerakan...",
+      "pilihan_jawaban": [
+        "A. Fleksi dan ekstensi",
+        "B. Abduksi dan adduksi",
+        "C. Depresi dan elevasi",
+        "D. Supinasi dan pronasi",
+        "E. Rotasi"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 30,
+      "teks_pertanyaan": "Gerakan mendekati bagian tengah tubuh (adduksi) berlawanan dengan gerakan menjauhi tubuh yang disebut...",
+      "pilihan_jawaban": [
+        "A. Abduksi",
+        "B. Fleksi",
+        "C. Elevasi",
+        "D. Depresi",
+        "E. Supinasi"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 31,
+      "teks_pertanyaan": "Hubungan antara dua tulang atau lebih, atau antara tulang dan tulang rawan, yang memungkinkan terjadinya gerakan disebut...",
+      "pilihan_jawaban": [
+        "A. Ligamen",
+        "B. Tendon",
+        "C. Sendi (artikulasi)",
+        "D. Kapsul sendi",
+        "E. Bursa"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 32,
+      "teks_pertanyaan": "Hubungan antarruas tulang belakang memungkinkan gerakan yang terbatas. Sendi ini termasuk...",
+      "pilihan_jawaban": [
+        "A. Sinartrosis",
+        "B. Amfiartrosis (simfisis)",
+        "C. Diartrosis",
+        "D. Sinkondrosis",
+        "E. Sendi putar"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 33,
+      "teks_pertanyaan": "Sendi pada bahu dan pinggul memungkinkan gerakan ke segala arah. Jenis sendi tersebut adalah...",
+      "pilihan_jawaban": [
+        "A. Sendi engsel",
+        "B. Sendi pelana",
+        "C. Sendi geser",
+        "D. Sendi peluru",
+        "E. Sendi putar"
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 34,
+      "teks_pertanyaan": "Sendi pada siku dan lutut hanya dapat digerakkan ke satu arah. Jenis sendi tersebut adalah...",
+      "pilihan_jawaban": [
+        "A. Sendi peluru",
+        "B. Sendi engsel",
+        "C. Sendi pelana",
+        "D. Sendi putar",
+        "E. Sendi geser"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 35,
+      "teks_pertanyaan": "Gerakan menoleh ke kanan dan ke kiri dimungkinkan oleh hubungan antara tulang atlas dan axis. Sendi ini termasuk sendi...",
+      "pilihan_jawaban": [
+        "A. Engsel",
+        "B. Pelana",
+        "C. Putar",
+        "D. Geser",
+        "E. Peluru"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 36,
+      "teks_pertanyaan": "Sendi pada pangkal ibu jari memungkinkan gerakan dua arah. Jenis sendi tersebut adalah...",
+      "pilihan_jawaban": [
+        "A. Sendi geser",
+        "B. Sendi engsel",
+        "C. Sendi peluru",
+        "D. Sendi putar",
+        "E. Sendi pelana"
+      ],
+      "kunci_jawaban": "E"
+    },
+    {
+      "id_soal": 37,
+      "teks_pertanyaan": "Seorang pemain sepak bola terjatuh dan ujung tulang lengan atasnya bergeser dari posisi normal pada sendi bahu. Gangguan yang dialaminya disebut...",
+      "pilihan_jawaban": [
+        "A. Artritis reumatoid",
+        "B. Terkilir (sprain)",
+        "C. Gout",
+        "D. Dislokasi",
+        "E. Osteoartritis"
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 38,
+      "teks_pertanyaan": "Serum adalah plasma darah yang sudah kehilangan...",
+      "pilihan_jawaban": [
+        "A. Albumin",
+        "B. Globulin",
+        "C. Fibrinogen",
+        "D. Glukosa",
+        "E. Garam mineral"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 39,
+      "teks_pertanyaan": "Pada proses pembekuan darah, trombin berperan mengubah...",
+      "pilihan_jawaban": [
+        "A. Protrombin menjadi tromboplastin",
+        "B. Fibrinogen menjadi benang fibrin",
+        "C. Fibrin menjadi fibrinogen",
+        "D. Tromboplastin menjadi protrombin",
+        "E. Trombosit menjadi megakariosit"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 40,
+      "teks_pertanyaan": "Seorang remaja putri tampak lemas, pucat, dan sering pusing. Hasil pemeriksaan menunjukkan kadar hemoglobinnya di bawah normal. Penyebab yang paling mungkin adalah...",
+      "pilihan_jawaban": [
+        "A. Kadar trombosit terlalu tinggi",
+        "B. Kekurangan vitamin K",
+        "C. Jumlah leukosit meningkat tajam",
+        "D. Kekurangan faktor pembeku darah",
+        "E. Kekurangan zat besi"
+      ],
+      "kunci_jawaban": "E"
+    },
+    {
+      "id_soal": 41,
+      "teks_pertanyaan": "Karl Landsteiner membagi darah manusia menjadi golongan A, B, AB, dan O (sistem ABO) berdasarkan perbedaan aglutinogen dan aglutinin. Orang bergolongan darah B memiliki...",
+      "pilihan_jawaban": [
+        "A. Aglutinogen A pada sel darah merah dan aglutinin β pada plasma",
+        "B. Aglutinogen B pada sel darah merah dan aglutinin α (anti-A) pada plasma",
+        "C. Aglutinogen A dan B pada sel darah merah, tanpa aglutinin pada plasma",
+        "D. Tidak ada aglutinogen pada sel darah merah, dan aglutinin α pada plasma saja",
+        "E. Aglutinogen B pada plasma dan aglutinin α pada sel darah merah"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 42,
+      "teks_pertanyaan": "Darah golongan A ditransfusikan kepada orang bergolongan darah B sehingga terjadi penggumpalan darah (aglutinasi). Penyebabnya adalah...",
+      "pilihan_jawaban": [
+        "A. Aglutinin β pada plasma donor menggumpalkan aglutinogen B resipien",
+        "B. Aglutinogen B pada donor menggumpalkan aglutinin α resipien",
+        "C. Aglutinin α pada plasma donor menggumpalkan aglutinogen A resipien",
+        "D. Aglutinin α pada plasma resipien menggumpalkan aglutinogen A pada sel darah donor",
+        "E. Aglutinogen A pada resipien bereaksi dengan aglutinin β donor"
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 43,
+      "teks_pertanyaan": "Orang bergolongan darah AB disebut resipien universal karena...",
+      "pilihan_jawaban": [
+        "A. Sel darah merahnya tidak mengandung aglutinogen",
+        "B. Darahnya dapat didonorkan kepada semua golongan darah",
+        "C. Plasmanya tidak mengandung aglutinin sehingga dapat menerima darah dari semua golongan",
+        "D. Plasmanya mengandung aglutinin α dan β",
+        "E. Hanya dapat menerima darah dari sesama golongan AB"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 44,
+      "teks_pertanyaan": "Orang bergolongan darah O disebut donor universal karena...",
+      "pilihan_jawaban": [
+        "A. Sel darah merahnya tidak mengandung aglutinogen sehingga tidak digumpalkan aglutinin resipien",
+        "B. Plasmanya tidak mengandung aglutinin",
+        "C. Sel darah merahnya mengandung aglutinogen A dan B",
+        "D. Dapat menerima darah dari semua golongan darah",
+        "E. Plasmanya hanya mengandung aglutinin α"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 45,
+      "teks_pertanyaan": "Pasangan penyakit dan ciri yang tepat adalah...",
+      "pilihan_jawaban": [
+        "A. Anemia : pelebaran pembuluh vena, biasanya pada betis",
+        "B. Varises : bertambahnya sel darah putih yang tidak terkendali",
+        "C. Leukemia : darah sukar membeku jika terjadi luka",
+        "D. Thalasemia : kekurangan zat besi dalam makanan",
+        "E. Hemofilia : penyakit keturunan yang menyebabkan darah sukar membeku bila terjadi luka"
+      ],
+      "kunci_jawaban": "E"
+    },
+    {
+      "id_soal": 46,
+      "teks_pertanyaan": "Peredaran darah kecil adalah aliran darah dari jantung menuju paru-paru, kemudian kembali ke jantung. Urutan jalur yang benar adalah...",
+      "pilihan_jawaban": [
+        "A. Serambi kiri → paru-paru → vena paru-paru → bilik kanan",
+        "B. Bilik kiri → aorta → paru-paru → vena kava → serambi kanan",
+        "C. Bilik kanan → arteri paru-paru → paru-paru → vena paru-paru → serambi kiri",
+        "D. Serambi kanan → arteri paru-paru → paru-paru → vena kava → bilik kiri",
+        "E. Bilik kanan → aorta → paru-paru → vena paru-paru → serambi kanan"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 47,
+      "teks_pertanyaan": "Pada umumnya, arteri mengangkut darah kaya oksigen dan vena mengangkut darah miskin oksigen. Pada peredaran darah kecil, keadaannya justru berlawanan. Pernyataan yang benar mengenai hal tersebut adalah...",
+      "pilihan_jawaban": [
+        "A. Arteri paru-paru membawa darah miskin oksigen, vena paru-paru membawa darah kaya oksigen",
+        "B. Arteri paru-paru membawa darah kaya oksigen, vena paru-paru membawa darah miskin oksigen",
+        "C. Arteri dan vena paru-paru sama-sama membawa darah kaya oksigen",
+        "D. Arteri dan vena paru-paru sama-sama membawa darah miskin oksigen",
+        "E. Arteri paru-paru membawa darah dari paru-paru ke jantung"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 48,
+      "teks_pertanyaan": "Peredaran darah besar adalah aliran darah dari jantung menuju seluruh tubuh, kemudian kembali ke jantung. Urutan jalur yang benar adalah...",
+      "pilihan_jawaban": [
+        "A. Bilik kanan → aorta → seluruh tubuh → vena kava → serambi kiri",
+        "B. Serambi kiri → aorta → seluruh tubuh → vena paru-paru → bilik kanan",
+        "C. Bilik kiri → arteri paru-paru → seluruh tubuh → vena kava → serambi kanan",
+        "D. Serambi kanan → aorta → seluruh tubuh → vena kava → bilik kiri",
+        "E. Bilik kiri → aorta → seluruh tubuh → vena kava → serambi kanan"
+      ],
+      "kunci_jawaban": "E"
+    },
+    {
+      "id_soal": 49,
+      "teks_pertanyaan": "Denyut nadi dapat dirasakan pada pergelangan tangan atau leher. Denyut nadi terjadi karena...",
+      "pilihan_jawaban": [
+        "A. Katup jantung membuka dan menutup bergantian",
+        "B. Bilik kiri memompa darah ke aorta sehingga dinding arteri ikut menggembung dan mengempis, seperti gelombang",
+        "C. Darah dari vena masuk ke serambi kanan",
+        "D. Oksigen dan karbon dioksida bertukar di paru-paru",
+        "E. Otot dinding vena berkontraksi"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 50,
+      "teks_pertanyaan": "Seorang siswa menghitung denyut nadinya selama 20 detik dan mendapatkan 24 denyutan. Frekuensi denyut nadi siswa tersebut dalam satu menit adalah...",
+      "pilihan_jawaban": [
+        "A. 48 kali",
+        "B. 60 kali",
+        "C. 64 kali",
+        "D. 72 kali",
+        "E. 80 kali"
+      ],
+      "kunci_jawaban": "D"
+    }
+  ]
+}
