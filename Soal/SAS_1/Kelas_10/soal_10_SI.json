@@ -1,0 +1,613 @@
+{
+  "metadata": {
+    "mata_pelajaran": "Sejarah",
+    "jenis_ujian": "SAS_1",
+    "jumlah_soal": 50,
+    "durasi_menit": 80
+  },
+  "bank_soal": [
+    {
+      "id_soal": 1,
+      "teks_pertanyaan": "Apa karakteristik utama dari Masa Mesolitik?",
+      "pilihan_jawaban": [
+        "A. Penggunaan logam dalam perkakan",
+        "B. Revolusi Pertanian",
+        "C. Penemuan pertama dari alat-alat batu kasar",
+        "D. Perubahan iklim yang dramatis",
+        "E. Penemuan teknologi canggih"
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 2,
+      "teks_pertanyaan": "Salah satu contoh peninggalan zaman mesolitik adalah, kecuali...",
+      "pilihan_jawaban": [
+        "A. Panah",
+        "B. Perhiasan",
+        "C. Pertanian",
+        "D. Api",
+        "E. Sudah memasak makanan"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 3,
+      "teks_pertanyaan": "Penemuan Api pada zaman mesolitik berguna untuk ...",
+      "pilihan_jawaban": [
+        "A. membakar mayat",
+        "B. simbol pemujaan kepada dewa",
+        "C. Memasak makanan",
+        "D. Untuk perayaan",
+        "E. Untuk pamer"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 4,
+      "teks_pertanyaan": "Apa yang menjadi sumber utama makanan masyarakat Mesolitikum?",
+      "pilihan_jawaban": [
+        "A. Pertanian",
+        "B. Berburu, memancing, dan mengumpulkan",
+        "C. Peternakan",
+        "D. Perdagangan",
+        "E. Jual beli makanan"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 5,
+      "teks_pertanyaan": "Bagaimana manusia Mesolitikum membuat perkakas mereka?",
+      "pilihan_jawaban": [
+        "A. Dengan memanfaatkan logam",
+        "B. Dengan membuat perkakas dari kayu",
+        "C. Dengan mengukir dari batu",
+        "D. Dengan merajut dari serat tumbuhan",
+        "E. Dengan mesin-mesin canggih"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 6,
+      "teks_pertanyaan": "Apa yang ditemukan di situs-situs Mesolitikum yang memberikan informasi tentang aspek sosial masyarakat?",
+      "pilihan_jawaban": [
+        "A. Lukisan gua",
+        "B. Peninggalan logam",
+        "C. Fosil manusia",
+        "D. Batu hias",
+        "E. Teknologi canggih"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 7,
+      "teks_pertanyaan": "Bagaimana manusia Mesolitikum menyimpan dan mengonsumsi makanan mereka?",
+      "pilihan_jawaban": [
+        "A. Dengan memasak menggunakan api",
+        "B. Dengan menyimpan makanan dalam lemari es",
+        "C. Dengan mengeringkan dan mengasapkan makanan",
+        "D. Dengan mengonsumsi makanan mentah",
+        "E. Dengan memasukan makanan ke dalam kulkas"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 8,
+      "teks_pertanyaan": "Apa yang dianggap sebagai perkembangan signifikan dalam seni pada Masa Mesolitikum?",
+      "pilihan_jawaban": [
+        "A. Seni abstrak",
+        "B. Seni tari",
+        "C. Seni pertunjukan",
+        "D. Seni pahat patung",
+        "E. Seni lukis gua"
+      ],
+      "kunci_jawaban": "E"
+    },
+    {
+      "id_soal": 9,
+      "teks_pertanyaan": "Apa yang dapat diambil sebagai bukti perkembangan sosial manusia selama Masa Mesolitikum?",
+      "pilihan_jawaban": [
+        "A. Penemuan alat dari logam",
+        "B. Peningkatan pertanian",
+        "C. Adanya pemukiman permanen",
+        "D. Perubahan iklim yang dramatis",
+        "E. Penemuan teknologi canggih"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 10,
+      "teks_pertanyaan": "Apa yang menyebabkan manusia Mesolitikum mulai membentuk kelompok-kelompok kecil dan berpindah-pindah?",
+      "pilihan_jawaban": [
+        "A. Adanya ancaman dari hewan buas",
+        "B. Keterbatasan sumber daya alam",
+        "C. Keinginan untuk hidup sebagai nomaden",
+        "D. Penemuan logam yang langka",
+        "E. Serangan dari hewan buas"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 11,
+      "teks_pertanyaan": "Apa yang menjadi karakteristik utama Zaman Logam?",
+      "pilihan_jawaban": [
+        "A. Penggunaan batu sebagai bahan utama",
+        "B. Penggunaan logam sebagai bahan utama",
+        "C. Dominasi teknologi pertanian",
+        "D. Berkembangnya seni lukis gua",
+        "E. Ditemukannya api"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 12,
+      "teks_pertanyaan": "Apa yang menjadi perbedaan utama antara Zaman Tembaga, Zaman Perunggu, dan Zaman Besi?",
+      "pilihan_jawaban": [
+        "A. Penggunaan bahan berbeda untuk senjata dan perkakas",
+        "B. Perbedaan iklim pada setiap zaman",
+        "C. Kehidupan nomaden vs kehidupan pemukiman",
+        "D. Perbedaan sistem pemerintahan",
+        "E. Perbedaan sistem pertanian"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 13,
+      "teks_pertanyaan": "Apa yang menjadi logam pertama yang digunakan oleh manusia pada Zaman Logam?",
+      "pilihan_jawaban": [
+        "A. Tembaga",
+        "B. Besi",
+        "C. Perak",
+        "D. Timah",
+        "E. Emas"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 14,
+      "teks_pertanyaan": "Apa yang menyebabkan perubahan dari Zaman Batu ke Zaman Logam?",
+      "pilihan_jawaban": [
+        "A. Penemuan roda",
+        "B. Penemuan api",
+        "C. Revolusi Pertanian",
+        "D. Penemuan tulisan",
+        "E. Penemuan logam dan teknologi pengecoran"
+      ],
+      "kunci_jawaban": "E"
+    },
+    {
+      "id_soal": 15,
+      "teks_pertanyaan": "Apa yang membuat logam-logam pada Zaman Logam lebih diinginkan daripada batu untuk pembuatan perkakas dan senjata?",
+      "pilihan_jawaban": [
+        "A. Logam lebih mudah ditemukan di alam",
+        "B. Logam lebih tahan lama dan dapat diubah bentuk dengan lebih mudah",
+        "C. Batu lebih mahal daripada logam",
+        "D. Batu lebih tajam daripada logam",
+        "E. Logam lebih murah harganya daripada batu"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 16,
+      "teks_pertanyaan": "Apa yang menjadi ciri khas seni dan kerajinan pada Zaman Logam?",
+      "pilihan_jawaban": [
+        "A. Seni lukis gua yang rumit",
+        "B. Pahatan patung yang realistis",
+        "C. Pembuatan perhiasan dari batu",
+        "D. Patung batu",
+        "E. Seni kerajinan logam yang berkembang pesat"
+      ],
+      "kunci_jawaban": "E"
+    },
+    {
+      "id_soal": 17,
+      "teks_pertanyaan": "Apa yang menjadi dampak positif perkembangan pada perdagangan internasional pada Zaman Logam?",
+      "pilihan_jawaban": [
+        "A. Isolasi masyarakat",
+        "B. Peningkatan keanekaragaman budaya",
+        "C. Berkurangnya teknologi pertanian",
+        "D. Peningkatan konflik antar suku",
+        "E. Melemahkan ekonomi masyarakat"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 18,
+      "teks_pertanyaan": "Apa yang menjadi dampak teknologi pengecoran pada pembuatan senjata pada Zaman Logam?",
+      "pilihan_jawaban": [
+        "A. Senjata menjadi lebih ringan",
+        "B. Senjata menjadi lebih tajam",
+        "C. Senjata menjadi lebih mudah rusak",
+        "D. Tidak ada perubahan pada senjata",
+        "E. Senjata menjadi lebih kuat dan tahan lama"
+      ],
+      "kunci_jawaban": "E"
+    },
+    {
+      "id_soal": 19,
+      "teks_pertanyaan": "Apa yang dihasilkan dari penemuan teknologi pertanian pada Zaman Logam?",
+      "pilihan_jawaban": [
+        "A. Penurunan produktivitas pertanian",
+        "B. Penurunan kesehatan masyarakat",
+        "C. Peningkatan dalam penyimpanan makanan",
+        "D. Pergeseran kembali ke gaya hidup nomaden",
+        "E. Menurunkan produktiftas masyarakat"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 20,
+      "teks_pertanyaan": "Apa yang dihasilkan dari penemuan teknologi pengecoran selama Zaman Logam?",
+      "pilihan_jawaban": [
+        "A. Perkembangan sistem tulisan",
+        "B. Peningkatan dalam seni pahat patung",
+        "C. Peningkatan produksi senjata dan perkakas",
+        "D. Berkurangnya minat pada seni kerajinan",
+        "E. Tidak ada hasil"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 21,
+      "gambar": "Images/SAS_1/images_SI_10/21.png",
+      "teks_pertanyaan": "Berikut adalah salah satu contoh peninggalan zaman megalitikum yang bernama...",
+      "pilihan_jawaban": [
+        "A. Punden berundak",
+        "B. Menhir",
+        "C. Sarkofagus",
+        "D. Kubur batu",
+        "E. Waruga"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 22,
+      "gambar": "Images/SAS_1/images_SI_10/22.png",
+      "teks_pertanyaan": "Berikut adalah salah satu contoh penilnggalan zaman megalitikum adalah ...",
+      "pilihan_jawaban": [
+        "A. Punden berundak",
+        "B. Dolmen",
+        "C. Sarkofagus",
+        "D. Waruga",
+        "E. Kubur batu"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 23,
+      "teks_pertanyaan": "Fungsi menhir adalah, kecuali...",
+      "pilihan_jawaban": [
+        "A. Sebagai sarana pemujaan terhadap arwah nenek moyang",
+        "B. Sebagai penolak bahaya yang mengancam",
+        "C. Sebagai tanda penguburan mayat",
+        "D. Sebagai tanda penguburan mayat",
+        "E. Sebagai pamer penguburan yang mewah"
+      ],
+      "kunci_jawaban": "E"
+    },
+    {
+      "id_soal": 24,
+      "teks_pertanyaan": "Sebuah batu bulat yang diukir gambar manusia atau binatang disebut ...",
+      "pilihan_jawaban": [
+        "A. Menhir",
+        "B. Arca batu",
+        "C. Dolmen",
+        "D. Sarkofagus",
+        "E. Waruga"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 25,
+      "teks_pertanyaan": "Peti mati yang berbentuk sederhana, dimana kiri dan kanan hanya di lapisi batu tanpa penutup disebut dengan...",
+      "pilihan_jawaban": [
+        "A. Arca batu",
+        "B. Kubur batu",
+        "C. Dolmen",
+        "D. Menhir",
+        "E. Waruga"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 26,
+      "teks_pertanyaan": "Contoh peninggalan dari punden berundak adalah...",
+      "pilihan_jawaban": [
+        "A. Candi borobudur",
+        "B. Benteng portugis",
+        "C. Benteng ana",
+        "D. Taj mahal",
+        "E. Menara eifel"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 27,
+      "gambar": "Images/SAS_1/images_SI_10/27.png",
+      "teks_pertanyaan": "Berikut adalah salah satu contoh penilnggalan zaman megalitikum yang adalah ...",
+      "pilihan_jawaban": [
+        "A. Menhir",
+        "B. Waruga",
+        "C. Dolmen",
+        "D. Arca batu",
+        "E. Kubur batu"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 28,
+      "teks_pertanyaan": "Apa yang menjadi ciri khas utama dari peninggalan megalitikum?",
+      "pilihan_jawaban": [
+        "A. Bangunan dengan atap tinggi",
+        "B. Penggunaan batu-batu besar sebagai bahan utama",
+        "C. Arsitektur dengan ornamen rumit",
+        "D. Peninggalan dari logam yang besar",
+        "E. Bangunan tinggi pecakar langit"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 29,
+      "teks_pertanyaan": "Apa yang menjadi keunikan teknologi yang digunakan dalam pembangunan megalitikum?",
+      "pilihan_jawaban": [
+        "A. Penggunaan beton",
+        "B. Teknik pengukiran batu yang rumit",
+        "C. Teknologi penghancuran batu",
+        "D. Teknologi penggilingan batu",
+        "E. Penggunaan batu besar tanpa bantuan mesin"
+      ],
+      "kunci_jawaban": "E"
+    },
+    {
+      "id_soal": 30,
+      "teks_pertanyaan": "Bagaimana fungsi umum struktur megalitikum dalam konteks keagamaan?",
+      "pilihan_jawaban": [
+        "A. Tempat penyimpanan makanan",
+        "B. Pusat pertemuan komunitas",
+        "C. Tempat pengorbanan dan ritus keagamaan",
+        "D. Pusat perdagangan internasional",
+        "E. Tempat tidur"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 31,
+      "teks_pertanyaan": "Apa yang dimaksud dengan peninggalan lisan?",
+      "pilihan_jawaban": [
+        "A. Artefak berbahan logam dari masa lalu",
+        "B. Warisan budaya yang ditransmisikan melalui bahasa lisan",
+        "C. Benda-benda sejarah yang terbuat dari batu",
+        "D. Peninggalan seni rupa kuno",
+        "E. Peninggalan berupa benda tertentu"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 32,
+      "teks_pertanyaan": "Apa fungsi utama dari peninggalan lisan dalam suatu budaya?",
+      "pilihan_jawaban": [
+        "A. Menyimpan makanan",
+        "B. Mentransmisikan pengetahuan dan nilai-nilai budaya",
+        "C. Menandai batas wilayah kekuasaan",
+        "D. Membuat tempat tinggal",
+        "E. Membuat peralatan dan senjata"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 33,
+      "teks_pertanyaan": "Manakah dari berikut yang termasuk dalam peninggalan lisan?",
+      "pilihan_jawaban": [
+        "A. Patung-patung kuno",
+        "B. Karya seni lukis prasejarah",
+        "C. Dongeng dan cerita rakyat",
+        "D. Tulisan di batu purbakala",
+        "E. Prasasti yang tertulis di batu"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 34,
+      "teks_pertanyaan": "Bagaimana peninggalan lisan dapat berperan dalam pelestarian bahasa dan dialek?",
+      "pilihan_jawaban": [
+        "A. Dengan menciptakan kamus online",
+        "B. Dengan menerbitkan buku pelajaran",
+        "C. Dengan merekam dan merawat cerita rakyat dan lagu tradisional",
+        "D. Dengan mengadakan kompetisi pidato",
+        "E. Dengan mengabaikan budaya lisan"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 35,
+      "teks_pertanyaan": "Apa yang dapat dianggap sebagai contoh konkret dari peninggalan lisan?",
+      "pilihan_jawaban": [
+        "A. Piramida Mesir",
+        "B. Patung Buddha",
+        "C. Lagu rakyat tradisional",
+        "D. Koin kuno",
+        "E. Taj Mahal"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 36,
+      "teks_pertanyaan": "Apa tantangan utama dalam pelestarian peninggalan lisan?",
+      "pilihan_jawaban": [
+        "A. ketergantungan pada media cetak",
+        "B. Kurangnya minat dari generasi muda",
+        "C. Tidak ada cara untuk merekam suara",
+        "D. Tidak ada tantangan",
+        "E. Kemampuan teknologi yang terbatas"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 37,
+      "teks_pertanyaan": "Bagaimana teknologi modern membantu dalam pelestarian peninggalan lisan?",
+      "pilihan_jawaban": [
+        "A. Dengan mencetak kembali cerita rakyat dalam buku",
+        "B. Dengan cara merekam dan mendigitalkan cerita lisan",
+        "C. Dengan membuat patung berdasarkan cerita rakyat",
+        "D. Dengan menggantikan cerita lisan dengan siaran televisi",
+        "E. Dengan melupakan peninggalan lisan"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 38,
+      "teks_pertanyaan": "Apakah peninggalan lisan hanya mencakup cerita dan dongeng?",
+      "pilihan_jawaban": [
+        "A. Ya, hanya cerita dan dongeng",
+        "B. Tidak, juga mencakup nyanyian, ritual, dan legenda",
+        "C. Tidak, hanya mencakup pidato dan ceramah",
+        "D. Ya, hanya nyanyian dan tarian tradisional",
+        "E. Tidak ada cerita apapun"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 39,
+      "teks_pertanyaan": "Bapak sejarah dunia bernama...",
+      "pilihan_jawaban": [
+        "A. Ibnu Khaldun",
+        "B. Herodotus",
+        "C. R.G. Collingwood",
+        "D. Aristoteles",
+        "E. M. Hatta"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 40,
+      "teks_pertanyaan": "Di bawah ini yang termasuk contoh dari sejarah adalah . . .",
+      "pilihan_jawaban": [
+        "A. Jalan-jalan ke pantai",
+        "B. Proklamasi",
+        "C. Mantan",
+        "D. Piknik",
+        "E. Mendaki gunung"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 41,
+      "teks_pertanyaan": "Teori yang menyatakan nenek moyang bangsa Indonesia berasal dari Yunan disebut?",
+      "pilihan_jawaban": [
+        "A. Teori Yunan",
+        "B. Teori Nusantara",
+        "C. Teori Out of Taiwan",
+        "D. Teori Evolusi",
+        "E. Teori Afrika"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 42,
+      "teks_pertanyaan": "Kebudayaan Megalitikum dicirikan oleh pembuatan...",
+      "pilihan_jawaban": [
+        "A. Perhiasan logam",
+        "B. Bangunan batu besar",
+        "C. Kapak genggam",
+        "D. Gerabah tanah liat",
+        "E. Alat pertanian"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 43,
+      "teks_pertanyaan": "Nenek moyang bangsa Indonesia memasuki wilayah Nusantara melalui jalur...",
+      "pilihan_jawaban": [
+        "A. Laut",
+        "B. Udara",
+        "C. Darat",
+        "D. Sungai",
+        "E. Hutan"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 44,
+      "teks_pertanyaan": "Teori Nusantara menyatakan bahwa nenek moyang bangsa Indonesia...",
+      "pilihan_jawaban": [
+        "A. Berasal dari Yunan",
+        "B. Berasal dari Taiwan",
+        "C. Berkembang langsung di wilayah Nusantara",
+        "D. Bermigrasi dari Afrika",
+        "E. Berasal dari China"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 45,
+      "teks_pertanyaan": "Teori Out of Taiwan menyatakan bahwa nenek moyang bangsa Indonesia...",
+      "pilihan_jawaban": [
+        "A. Datang dari China Selatan",
+        "B. Berasal dari Taiwan dan menyebar ke Nusantara",
+        "C. Berkembang di Asia Tengah",
+        "D. Tidak bermigrasi ke mana pun",
+        "E. Berasal dari afrika selatan"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 46,
+      "teks_pertanyaan": "Teori yang menyatakan bahwa manusia modern berasal dari Afrika adalah...",
+      "pilihan_jawaban": [
+        "A. Teori Out of Taiwan",
+        "B. Teori Out of Africa",
+        "C. Teori Yunan",
+        "D. Teori Evolusi Nusantara",
+        "E. Teori China"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 47,
+      "teks_pertanyaan": "Zaman Paleolitik dikenal juga sebagai zaman...",
+      "pilihan_jawaban": [
+        "A. Batu Baru",
+        "B. Batu Tua",
+        "C. Perunggu",
+        "D. Logam",
+        "E. Batu besar"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 48,
+      "teks_pertanyaan": "Ciri utama dari kehidupan manusia pada zaman Paleolitik adalah...",
+      "pilihan_jawaban": [
+        "A. Hidup menetap dan bertani",
+        "B. Berburu dan meramu secara nomaden",
+        "C. Menggunakan alat logam",
+        "D. Berdagang antarwilayah",
+        "E. Membakar makanan dengan api"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 49,
+      "teks_pertanyaan": "Alat yang digunakan pada zaman Paleolitik sebagian besar terbuat dari...",
+      "pilihan_jawaban": [
+        "A. Kayu",
+        "B. Batu kasar",
+        "C. Perunggu",
+        "D. Besi",
+        "E. Perunggu"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 50,
+      "teks_pertanyaan": "Teknik pembuatan alat-alat pada zaman Paleolitik adalah...",
+      "pilihan_jawaban": [
+        "A. Diasah hingga halus",
+        "B. Dibentuk kasar dengan memukul batu",
+        "C. Dicetak menggunakan tanah liat",
+        "D. Ditempa dengan besi",
+        "E. dilapisi perunggu"
+      ],
+      "kunci_jawaban": "B"
+    }
+  ]
+}
