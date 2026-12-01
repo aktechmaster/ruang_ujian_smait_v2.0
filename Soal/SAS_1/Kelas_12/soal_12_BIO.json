@@ -1,0 +1,610 @@
+{
+  "metadata": {
+    "mata_pelajaran": "Biologi",
+    "jenis_ujian": "SAS_1",
+    "jumlah_soal": 50,
+    "durasi_menit": 90
+  },
+  "bank_soal": [
+    {
+      "id_soal": 1,
+      "teks_pertanyaan": "Apakah yang dimaksud dengan enzim...",
+      "pilihan_jawaban": [
+        "A. Karbohidrat yang berfungsi sebagai sumber energi",
+        "B. Protein yang berfungsi sebagai biokatalisator",
+        "C. Lemak yang menyusun membran sel",
+        "D. Asam nukleat pembawa informasi genetik",
+        "E. Vitamin yang larut dalam air"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 2,
+      "teks_pertanyaan": "Molekul yang bereaksi dengan enzim dalam suatu reaksi biokimia disebut...",
+      "pilihan_jawaban": [
+        "A. Produk",
+        "B. Substrat",
+        "C. Kofaktor",
+        "D. Aktivator",
+        "E. Koenzim"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 3,
+      "teks_pertanyaan": "Model yang menjelaskan bahwa sisi aktif enzim dapat berubah bentuk menyesuaikan substrat disebut model...",
+      "pilihan_jawaban": [
+        "A. Gembok dan kunci (lock and key)",
+        "B. Kecocokan terinduksi (induced fit)",
+        "C. Kompetitif",
+        "D. Alosterik",
+        "E. Reversibel"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 4,
+      "teks_pertanyaan": "Berikut ini yang BUKAN merupakan faktor yang memengaruhi kerja enzim adalah...",
+      "pilihan_jawaban": [
+        "A. Suhu",
+        "B. pH",
+        "C. Warna cahaya ruangan",
+        "D. Konsentrasi substrat",
+        "E. Konsentrasi enzim"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 5,
+      "teks_pertanyaan": "Zat yang menghambat kerja enzim dengan cara menempati sisi aktif enzim sehingga bersaing dengan substrat disebut inhibitor...",
+      "pilihan_jawaban": [
+        "A. Nonkompetitif",
+        "B. Kompetitif",
+        "C. Alosterik",
+        "D. Ireversibel total",
+        "E. Umpan balik"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 6,
+      "teks_pertanyaan": "Pada suhu yang terlalu tinggi, aktivitas enzim akan menurun drastis bahkan berhenti karena enzim mengalami...",
+      "pilihan_jawaban": [
+        "A. Hidrolisis",
+        "B. Denaturasi",
+        "C. Oksidasi",
+        "D. Fermentasi",
+        "E. Presipitasi"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 7,
+      "teks_pertanyaan": "Sifat enzim yang menyebabkan satu jenis enzim hanya dapat bekerja pada satu jenis substrat tertentu disebut...",
+      "pilihan_jawaban": [
+        "A. Termolabil",
+        "B. Spesifik",
+        "C. Reversibel",
+        "D. Katalitik",
+        "E. Kompetitif"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 8,
+      "teks_pertanyaan": "Respirasi sel merupakan proses penguraian bahan makanan yang menghasilkan energi. Proses ini terutama berlangsung di dalam organel...",
+      "pilihan_jawaban": [
+        "A. Ribosom",
+        "B. Badan Golgi",
+        "C. Mitokondria",
+        "D. Retikulum endoplasma",
+        "E. Lisosom"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 9,
+      "teks_pertanyaan": "Berikut ini yang termasuk tahapan dalam respirasi aerob adalah...",
+      "pilihan_jawaban": [
+        "A. Glikolisis, dekarboksilasi oksidatif, siklus Krebs, transpor elektron",
+        "B. Fermentasi asam laktat dan fermentasi alkohol",
+        "C. Glikolisis dan fermentasi alkohol saja",
+        "D. Siklus Krebs dan fermentasi asam laktat",
+        "E. Transpor elektron dan fermentasi alkohol"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 10,
+      "teks_pertanyaan": "Proses glikolisis merupakan proses pengubahan satu molekul glukosa menjadi dua molekul asam piruvat. Proses ini berlangsung di dalam...",
+      "pilihan_jawaban": [
+        "A. Matriks mitokondria",
+        "B. Membran dalam mitokondria",
+        "C. Sitosol",
+        "D. Nukleus",
+        "E. Kloroplas"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 11,
+      "teks_pertanyaan": "Pada akhir proses glikolisis, satu molekul glukosa (C₆H₁₂O₆) akan menghasilkan...",
+      "pilihan_jawaban": [
+        "A. 1 asam piruvat, 1 ATP, 1 NADH",
+        "B. 2 asam piruvat, 2 ATP, 2 NADH",
+        "C. 2 asam piruvat, 4 ATP, 1 NADH",
+        "D. 1 asam piruvat, 2 ATP, 2 NADH",
+        "E. 2 asam piruvat, 1 ATP, 2 NADH"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 12,
+      "teks_pertanyaan": "Proses dekarboksilasi oksidatif merupakan tahap yang mengubah piruvat menjadi...",
+      "pilihan_jawaban": [
+        "A. Asetil CoA",
+        "B. Sitrat",
+        "C. Oksaloasetat",
+        "D. Glukosa",
+        "E. Laktat"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 13,
+      "teks_pertanyaan": "Dalam proses perubahan piruvat menjadi asetil, dilepaskan satu molekul CO₂ dan dihasilkan...",
+      "pilihan_jawaban": [
+        "A. ATP",
+        "B. FADH₂",
+        "C. NADH",
+        "D. GTP",
+        "E. Oksigen"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 14,
+      "teks_pertanyaan": "Karena satu molekul glukosa menghasilkan dua molekul piruvat pada tahap glikolisis, maka hasil akhir dari proses dekarboksilasi oksidatif secara keseluruhan (untuk 2 piruvat) adalah...",
+      "pilihan_jawaban": [
+        "A. 1 NADH, 1 CO₂, 1 Asetil CoA",
+        "B. 2 NADH, 2 CO₂, 2 Asetil CoA",
+        "C. 2 ATP, 2 CO₂, 2 Asetil CoA",
+        "D. 2 NADH, 1 CO₂, 2 Asetil CoA",
+        "E. 4 NADH, 2 CO₂, 2 Asetil CoA"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 15,
+      "teks_pertanyaan": "Dekarboksilasi oksidatif disebut sebagai tahap penghubung (link reaction) antara glikolisis dan siklus Krebs karena...",
+      "pilihan_jawaban": [
+        "A. Menghasilkan glukosa untuk glikolisis",
+        "B. Mengubah piruvat menjadi asetil CoA yang akan masuk ke siklus Krebs",
+        "C. Menghasilkan oksaloasetat sebagai produk akhir",
+        "D. Terjadi di sitosol seperti glikolisis",
+        "E. Tidak menghasilkan produk sama sekali"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 16,
+      "teks_pertanyaan": "Anabolisme adalah reaksi penyusunan senyawa kompleks dari senyawa-senyawa sederhana. Reaksi ini disebut juga reaksi...",
+      "pilihan_jawaban": [
+        "A. Eksergonik",
+        "B. Endergonik",
+        "C. Hidrolitik",
+        "D. Katalitik",
+        "E. Anaerobik"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 17,
+      "teks_pertanyaan": "Berikut ini yang merupakan perbedaan utama antara anabolisme dan katabolisme adalah...",
+      "pilihan_jawaban": [
+        "A. Anabolisme menyusun molekul sederhana menjadi kompleks dan membutuhkan energi, katabolisme menguraikan molekul kompleks menjadi sederhana dan melepaskan energi",
+        "B. Anabolisme melepaskan energi, katabolisme membutuhkan energi",
+        "C. Anabolisme dan katabolisme sama-sama melepaskan energi",
+        "D. Anabolisme hanya terjadi pada hewan, katabolisme hanya pada tumbuhan",
+        "E. Anabolisme tidak melibatkan enzim, katabolisme melibatkan enzim"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 18,
+      "teks_pertanyaan": "Berikut ini yang BUKAN merupakan ciri-ciri reaksi anabolisme adalah...",
+      "pilihan_jawaban": [
+        "A. Membutuhkan energi",
+        "B. Menyusun molekul kompleks",
+        "C. Melibatkan enzim",
+        "D. Menghasilkan senyawa baru",
+        "E. Melepaskan energi ke lingkungan"
+      ],
+      "kunci_jawaban": "E"
+    },
+    {
+      "id_soal": 19,
+      "teks_pertanyaan": "Perhatikan persamaan reaksi fotosintesis berikut: 6CO₂ + 6H₂O → C₆H₁₂O₆ + 6O₂. Reaksi ini berlangsung dengan bantuan...",
+      "pilihan_jawaban": [
+        "A. Enzim katalase",
+        "B. Cahaya matahari dan klorofil",
+        "C. Koenzim A",
+        "D. NADH dan FADH₂",
+        "E. Oksigen dan mitokondria"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 20,
+      "teks_pertanyaan": "Berikut ini adalah faktor-faktor yang memengaruhi laju fotosintesis, KECUALI...",
+      "pilihan_jawaban": [
+        "A. Intensitas cahaya",
+        "B. Kadar CO₂",
+        "C. Suhu",
+        "D. Ketersediaan air",
+        "E. Jenis tanah"
+      ],
+      "kunci_jawaban": "E"
+    },
+    {
+      "id_soal": 21,
+      "teks_pertanyaan": "Berikut ini merupakan peran penting anabolisme dalam kehidupan, KECUALI...",
+      "pilihan_jawaban": [
+        "A. Sebagai sumber oksigen melalui fotosintesis",
+        "B. Menjadi dasar rantai makanan sebagai produsen",
+        "C. Berperan dalam siklus nitrogen melalui kemosintesis bakteri nitrifikasi",
+        "D. Diterapkan dalam bioteknologi seperti produksi pangan dan pupuk hayati",
+        "E. Menghasilkan karbondioksida sebagai produk utama bagi atmosfer"
+      ],
+      "kunci_jawaban": "E"
+    },
+    {
+      "id_soal": 22,
+      "teks_pertanyaan": "Manakah pernyataan berikut yang benar mengenai katabolisme...",
+      "pilihan_jawaban": [
+        "A. Proses penyusunan senyawa sederhana menjadi kompleks yang membutuhkan energi",
+        "B. Proses penguraian senyawa kompleks menjadi senyawa sederhana yang menghasilkan energi",
+        "C. Proses yang hanya terjadi pada tumbuhan",
+        "D. Proses yang selalu membutuhkan cahaya matahari",
+        "E. Proses yang tidak melibatkan enzim"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 23,
+      "teks_pertanyaan": "Tahap pertama dalam proses respirasi aerob yang mengubah satu molekul glukosa menjadi dua molekul asam piruvat disebut...",
+      "pilihan_jawaban": [
+        "A. Siklus Krebs",
+        "B. Transpor elektron",
+        "C. Dekarboksilasi oksidatif",
+        "D. Glikolisis",
+        "E. Fermentasi"
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 24,
+      "teks_pertanyaan": "Basa nitrogen dari kelompok purin pada molekul DNA adalah...",
+      "pilihan_jawaban": [
+        "A. Adenin dan timin",
+        "B. Adenin dan guanin",
+        "C. Guanin dan sitosin",
+        "D. Timin dan sitosin",
+        "E. Sitosin dan urasil"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 25,
+      "teks_pertanyaan": "Satu molekul nukleotida pada DNA tersusun atas...",
+      "pilihan_jawaban": [
+        "A. Gula pentosa dan basa nitrogen",
+        "B. Basa nitrogen dan asam fosfat",
+        "C. Gula pentosa, basa nitrogen, dan gugus fosfat",
+        "D. Gula heksosa, purin, dan pirimidin",
+        "E. Asam fosfat dan gula deoksiribosa saja"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 26,
+      "teks_pertanyaan": "Pasangan basa nitrogen yang benar pada struktur DNA adalah...",
+      "pilihan_jawaban": [
+        "A. Adenin berpasangan dengan Guanin",
+        "B. Adenin berpasangan dengan Timin",
+        "C. Timin berpasangan dengan Sitosin",
+        "D. Guanin berpasangan dengan Timin",
+        "E. Sitosin berpasangan dengan Adenin"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 27,
+      "teks_pertanyaan": "Jika suatu individu memiliki dua alel yang sama untuk satu sifat tertentu (misalnya AA atau aa), maka individu tersebut berada dalam kondisi...",
+      "pilihan_jawaban": [
+        "A. Heterozigot",
+        "B. Homozigot",
+        "C. Hemizigot",
+        "D. Dominan",
+        "E. Resesif"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 28,
+      "teks_pertanyaan": "Sifat atau alel yang ekspresinya tersembunyi atau ditutupi oleh alel lain, dan hanya akan muncul pada fenotipe jika berada dalam keadaan homozigot disebut...",
+      "pilihan_jawaban": [
+        "A. Dominan",
+        "B. Resesif",
+        "C. Epistasis",
+        "D. Semidominan",
+        "E. Hipostasis"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 29,
+      "teks_pertanyaan": "Persilangan antara kacang kapri tinggi dengan kacang kapri pendek. Tentukan rasio fenotip keturunan ke-2 dari persilangan tersebut...",
+      "pilihan_jawaban": [
+        "A. 1 : 2 : 1",
+        "B. 1 : 2 : 2",
+        "C. 2 : 1 : 1",
+        "D. 2 : 2 : 2",
+        "E. 1 : 1 : 1"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 30,
+      "teks_pertanyaan": "Disilangkan antara kucing berwarna hitam berambut panjang dengan kucing berwarna putih berambut pendek. Tentukan rasio fenotip (F2) dari persilangan tersebut...",
+      "pilihan_jawaban": [
+        "A. 1 : 2 : 2 : 4 : 1 : 2 : 1 : 2 : 1",
+        "B. 9 : 3 : 3 : 1",
+        "C. 2 : 1 : 2 : 4 : 1 : 2 : 1 : 2 : 1",
+        "D. 2 : 2 : 1 : 4 : 1 : 2 : 1 : 3 : 2",
+        "E. 3 : 3 : 9 : 1"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 31,
+      "teks_pertanyaan": "Apabila disilangkan semangka bulat heterozigot dan berwarna merah homozigot dengan sesamanya, sifat semangka bulat berwarna merah merupakan sifat dominan, tentukan rasio genotip F2...",
+      "pilihan_jawaban": [
+        "A. 3 : 1",
+        "B. 2 : 2",
+        "C. 2 : 1",
+        "D. 1 : 2 : 1",
+        "E. 1 : 2 : 2"
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 32,
+      "teks_pertanyaan": "Tanaman mangga berbuah besar dan manis disilangkan dengan mangga berbuah kecil dan asam. Jika hasil keturunan F1 menunjukkan perbandingan fenotip besar manis : besar asam : kecil manis : kecil asam = 1 : 1 : 1 : 1, tentukan genotipe tanaman mangga berbuah besar dan manis yang belum diketahui tersebut...",
+      "pilihan_jawaban": [
+        "A. BBMM",
+        "B. BbMm",
+        "C. bbmm",
+        "D. BBmm",
+        "E. bbMM"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 33,
+      "teks_pertanyaan": "Jika suatu individu memiliki genotipe AaBbCc, berapakah jumlah macam gamet yang terbentuk jika semua gen memisah secara bebas?",
+      "pilihan_jawaban": [
+        "A. 4 macam",
+        "B. 6 macam",
+        "C. 8 macam",
+        "D. 16 macam",
+        "E. 7 macam"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 34,
+      "teks_pertanyaan": "Jika bunga Linnaria maroccana berwarna ungu (AaBb) disilangkan dengan warna putih (aabb), tentukan rasio fenotip dari keturunan tersebut...",
+      "pilihan_jawaban": [
+        "A. 1 : 1 : 2",
+        "B. 2 : 2 : 1",
+        "C. 1 : 1 : 1",
+        "D. 2 : 2 : 2",
+        "E. 1 : 2 : 1"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 35,
+      "teks_pertanyaan": "Roni menikah dengan Rini. Mereka berencana memiliki 4 orang anak, 2 laki-laki dan 2 perempuan. Berapa persen kemungkinan harapan keluarga mereka...",
+      "pilihan_jawaban": [
+        "A. 37,5 %",
+        "B. 30,5 %",
+        "C. 35,5 %",
+        "D. 27,5 %",
+        "E. 25,5 %"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 36,
+      "teks_pertanyaan": "Genotipe yang mungkin dimiliki oleh seseorang bergolongan darah B adalah...",
+      "pilihan_jawaban": [
+        "A. IB IB saja",
+        "B. IB i saja",
+        "C. IB IB atau IB i",
+        "D. IA IB atau IB i",
+        "E. ii atau IB i"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 37,
+      "teks_pertanyaan": "Seorang ayah bergolongan darah A heterozigot menikah dengan ibu bergolongan darah B heterozigot. Peluang mereka memiliki anak bergolongan darah O adalah...",
+      "pilihan_jawaban": [
+        "A. 0%",
+        "B. 25%",
+        "C. 50%",
+        "D. 75%",
+        "E. 100%"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 38,
+      "teks_pertanyaan": "Seorang anak bergolongan darah O, ibunya bergolongan darah A. Golongan darah ayah yang tidak mungkin adalah...",
+      "pilihan_jawaban": [
+        "A. A",
+        "B. B",
+        "C. O",
+        "D. AB",
+        "E. A atau B"
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 39,
+      "teks_pertanyaan": "Seorang ibu bergolongan darah A heterozigot menikah dengan ayah bergolongan darah AB. Perbandingan fenotipe golongan darah A : B : AB pada anak-anak mereka adalah...",
+      "pilihan_jawaban": [
+        "A. 1 : 1 : 1",
+        "B. 1 : 2 : 1",
+        "C. 2 : 1 : 1",
+        "D. 3 : 1 : 0",
+        "E. 1 : 1 : 2"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 40,
+      "teks_pertanyaan": "Kelainan genetik yang gennya terletak pada kromosom tubuh disebut kelainan yang tertaut pada...",
+      "pilihan_jawaban": [
+        "A. Gonosom",
+        "B. Autosom",
+        "C. Hormon kelamin",
+        "D. Kromosom X",
+        "E. Kromosom Y"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 41,
+      "teks_pertanyaan": "Kelainan berupa jumlah jari lebih dari lima pada tangan atau kaki disebut...",
+      "pilihan_jawaban": [
+        "A. Brakidaktili",
+        "B. Sindaktili",
+        "C. Polidaktili",
+        "D. Talasemia",
+        "E. Hipertrikosis"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 42,
+      "teks_pertanyaan": "Polidaktili disebabkan oleh alel dominan (P). Genotipe yang menyebabkan seseorang menderita polidaktili adalah...",
+      "pilihan_jawaban": [
+        "A. PP dan Pp",
+        "B. Pp dan pp",
+        "C. PP dan pp",
+        "D. pp saja",
+        "E. PP saja"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 43,
+      "teks_pertanyaan": "Pada brakidaktili, individu dengan genotipe BB bersifat...",
+      "pilihan_jawaban": [
+        "A. Normal",
+        "B. Brakidaktili ringan",
+        "C. Carrier",
+        "D. Letal (mengalami kematian)",
+        "E. Sindaktili"
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 44,
+      "teks_pertanyaan": "Pasangan suami istri sama-sama penderita brakidaktili (Bb). Perbandingan fenotipe anak mereka yang dapat hidup adalah...",
+      "pilihan_jawaban": [
+        "A. Brakidaktili : normal = 1 : 1",
+        "B. Brakidaktili : normal = 3 : 1",
+        "C. Brakidaktili : normal = 2 : 1",
+        "D. Brakidaktili : normal = 1 : 2",
+        "E. Semuanya brakidaktili"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 45,
+      "teks_pertanyaan": "Seorang pria sindaktili heterozigot (Ss) menikah dengan wanita normal. Peluang anak mereka normal adalah...",
+      "pilihan_jawaban": [
+        "A. 0%",
+        "B. 25%",
+        "C. 50%",
+        "D. 75%",
+        "E. 100%"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 46,
+      "teks_pertanyaan": "Penderita talasemia mayor memiliki genotipe...",
+      "pilihan_jawaban": [
+        "A. thth",
+        "B. Thth",
+        "C. ThTh",
+        "D. Tt",
+        "E. TT"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 47,
+      "teks_pertanyaan": "Dua orang penderita talasemia minor menikah. Peluang mereka memiliki anak talasemia mayor adalah...",
+      "pilihan_jawaban": [
+        "A. 0%",
+        "B. 25%",
+        "C. 50%",
+        "D. 75%",
+        "E. 100%"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 48,
+      "teks_pertanyaan": "Penderita albino tidak memiliki pigmen pada kulit, rambut, dan mata karena tidak memiliki enzim...",
+      "pilihan_jawaban": [
+        "A. Antihemofilia",
+        "B. Amilase",
+        "C. Tirosinase",
+        "D. Lipase",
+        "E. Katalase"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 49,
+      "teks_pertanyaan": "Sepasang suami istri bertubuh normal memiliki seorang anak albino. Genotipe kedua orang tua tersebut adalah...",
+      "pilihan_jawaban": [
+        "A. AA × AA",
+        "B. AA × Aa",
+        "C. Aa × Aa",
+        "D. Aa × aa",
+        "E. aa × aa"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 50,
+      "teks_pertanyaan": "Seorang wanita buta warna menikah dengan laki-laki normal. Fenotipe anak laki-laki mereka adalah...",
+      "pilihan_jawaban": [
+        "A. Semua normal",
+        "B. 50% buta warna",
+        "C. 25% buta warna",
+        "D. Semua buta warna",
+        "E. 75% buta warna"
+      ],
+      "kunci_jawaban": "D"
+    }
+  ]
+}
