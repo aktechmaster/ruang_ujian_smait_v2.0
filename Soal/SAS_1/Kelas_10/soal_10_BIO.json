@@ -1,0 +1,610 @@
+{
+  "metadata": {
+    "mata_pelajaran": "Biologi",
+    "jenis_ujian": "SAS_1",
+    "jumlah_soal": 50,
+    "durasi_menit": 90
+  },
+  "bank_soal": [
+    {
+      "id_soal": 1,
+      "teks_pertanyaan": "Kata \"Biologi\" berasal dari bahasa Yunani, yaitu bios dan logos yang masing-masing berarti...",
+      "pilihan_jawaban": [
+        "A. Ilmu dan alam",
+        "B. Hidup dan ilmu",
+        "C. Sel dan jaringan",
+        "D. Alam dan makhluk",
+        "E. Energi dan gerak"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 2,
+      "teks_pertanyaan": "Berikut ini yang BUKAN merupakan ciri-ciri makhluk hidup adalah...",
+      "pilihan_jawaban": [
+        "A. Bernapas",
+        "B. Bereproduksi",
+        "C. Peka terhadap rangsang",
+        "D. Memiliki massa tetap sepanjang hidup",
+        "E. Ekskresi"
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 3,
+      "teks_pertanyaan": "Cabang ilmu Biologi yang mempelajari struktur dan fungsi sel disebut...",
+      "pilihan_jawaban": [
+        "A. Anatomi",
+        "B. Genetika",
+        "C. Sitologi",
+        "D. Ekologi",
+        "E. Zoologi"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 4,
+      "teks_pertanyaan": "Urutan tingkatan organisasi kehidupan yang benar, dari yang terkecil ke yang terbesar, adalah...",
+      "pilihan_jawaban": [
+        "A. Organ → Jaringan → Sel → Organisme",
+        "B. Sel → Jaringan → Organ → Sistem Organ → Organisme",
+        "C. Populasi → Komunitas → Ekosistem → Sel",
+        "D. Organisme → Sel → Jaringan → Organ",
+        "E. Biosfer → Ekosistem → Komunitas → Sel"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 5,
+      "teks_pertanyaan": "Keanekaragaman hayati yang menunjukkan variasi gen dalam satu spesies, misalnya berbagai varietas mangga, disebut keanekaragaman tingkat...",
+      "pilihan_jawaban": [
+        "A. Gen",
+        "B. Jenis",
+        "C. Ekosistem",
+        "D. Populasi",
+        "E. Komunitas"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 6,
+      "teks_pertanyaan": "Hilangnya habitat akibat pembukaan hutan untuk perkebunan merupakan salah satu penyebab utama...",
+      "pilihan_jawaban": [
+        "A. Peningkatan keanekaragaman hayati",
+        "B. Penurunan keanekaragaman hayati",
+        "C. Migrasi spesies secara alami",
+        "D. Terbentuknya spesies baru",
+        "E. Adaptasi spesies yang lebih cepat"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 7,
+      "teks_pertanyaan": "Upaya pelestarian keanekaragaman hayati dengan memindahkan organisme ke luar habitat aslinya, seperti di kebun binatang atau kebun raya, disebut pelestarian secara...",
+      "pilihan_jawaban": [
+        "A. In situ",
+        "B. Ex situ",
+        "C. Alami",
+        "D. Konservasi mutlak",
+        "E. Domestikasi liar"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 8,
+      "teks_pertanyaan": "Taman Nasional Komodo merupakan contoh upaya pelestarian keanekaragaman hayati secara...",
+      "pilihan_jawaban": [
+        "A. Ex situ",
+        "B. In situ",
+        "C. Buatan",
+        "D. Domestikasi",
+        "E. Introduksi spesies"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 9,
+      "teks_pertanyaan": "Manfaat keanekaragaman hayati sebagai sumber pangan, obat-obatan, dan bahan sandang termasuk dalam nilai...",
+      "pilihan_jawaban": [
+        "A. Ekologis",
+        "B. Ekonomis",
+        "C. Estetika",
+        "D. Religius",
+        "E. Sosial semata"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 10,
+      "teks_pertanyaan": "Masuknya spesies asing yang bersifat invasif ke suatu ekosistem dapat mengancam keanekaragaman hayati karena...",
+      "pilihan_jawaban": [
+        "A. Meningkatkan jumlah predator alami",
+        "B. Menyaingi dan mendesak spesies asli hingga populasinya menurun",
+        "C. Selalu memperbaiki kualitas tanah",
+        "D. Menambah keseimbangan ekosistem secara otomatis",
+        "E. Tidak berpengaruh terhadap spesies asli"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 11,
+      "teks_pertanyaan": "Ilmu yang mempelajari keanekaragaman hayati serta upaya pelestariannya disebut...",
+      "pilihan_jawaban": [
+        "A. Taksonomi",
+        "B. Biologi konservasi",
+        "C. Anatomi",
+        "D. Fisiologi",
+        "E. Embriologi"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 12,
+      "teks_pertanyaan": "Bioma hutan hujan tropis, sabana, dan hutan gugur merupakan contoh keanekaragaman hayati pada tingkat...",
+      "pilihan_jawaban": [
+        "A. Gen",
+        "B. Jenis",
+        "C. Ekosistem",
+        "D. Populasi",
+        "E. Individu"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 13,
+      "teks_pertanyaan": "Proses pengelompokan makhluk hidup ke dalam kategori tertentu berdasarkan persamaan dan perbedaan ciri disebut...",
+      "pilihan_jawaban": [
+        "A. Adaptasi",
+        "B. Klasifikasi",
+        "C. Evolusi",
+        "D. Metamorfosis",
+        "E. Domestikasi"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 14,
+      "teks_pertanyaan": "Ciri berupa bentuk dan struktur luar tubuh, seperti bentuk daun atau jumlah kaki, digunakan sebagai dasar klasifikasi yang disebut...",
+      "pilihan_jawaban": [
+        "A. Anatomi",
+        "B. Fisiologi",
+        "C. Morfologi",
+        "D. Biokimia",
+        "E. Genetik"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 15,
+      "teks_pertanyaan": "Urutan tingkatan takson dari yang paling umum ke yang paling spesifik adalah...",
+      "pilihan_jawaban": [
+        "A. Spesies → Genus → Famili → Ordo → Kelas → Filum → Kingdom",
+        "B. Kingdom → Filum → Kelas → Ordo → Famili → Genus → Spesies",
+        "C. Kingdom → Kelas → Filum → Famili → Ordo → Genus → Spesies",
+        "D. Filum → Kingdom → Ordo → Kelas → Genus → Famili → Spesies",
+        "E. Genus → Spesies → Famili → Ordo → Kelas → Filum → Kingdom"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 16,
+      "teks_pertanyaan": "Akhiran baku \"-aceae\" pada nama takson digunakan untuk tingkatan...",
+      "pilihan_jawaban": [
+        "A. Kelas tumbuhan",
+        "B. Ordo tumbuhan",
+        "C. Famili tumbuhan",
+        "D. Genus tumbuhan",
+        "E. Filum tumbuhan"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 17,
+      "teks_pertanyaan": "Ilmuwan yang mengusulkan sistem klasifikasi 3 Domain (Archaea, Bacteria, Eukarya) berdasarkan analisis molekuler rRNA adalah...",
+      "pilihan_jawaban": [
+        "A. Aristoteles",
+        "B. Herbert Copeland",
+        "C. R. H. Whittaker",
+        "D. Carl Woese",
+        "E. Carolus Linnaeus"
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 18,
+      "teks_pertanyaan": "Ilmu yang mempelajari tentang pengelompokan makhluk hidup berdasarkan persamaan dan perbedaan ciri disebut...",
+      "pilihan_jawaban": [
+        "A. Anatomi",
+        "B. Taksonomi",
+        "C. Morfologi",
+        "D. Fisiologi",
+        "E. Ekologi"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 19,
+      "teks_pertanyaan": "Penulisan nama ilmiah yang benar untuk padi menurut aturan binomial nomenklatur adalah...",
+      "pilihan_jawaban": [
+        "A. ORIZA SATIVA",
+        "B. Oriza Sativa",
+        "C. oriza sativa",
+        "D. Oriza sativa",
+        "E. Oriza Sativa"
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 20,
+      "teks_pertanyaan": "Dua individu dikatakan satu spesies apabila...",
+      "pilihan_jawaban": [
+        "A. Memiliki warna tubuh yang sama",
+        "B. Hidup di habitat yang sama",
+        "C. Dapat melakukan perkawinan dan menghasilkan keturunan yang fertil",
+        "D. Memiliki ukuran tubuh yang sama",
+        "E. Memakan jenis makanan yang sama"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 21,
+      "teks_pertanyaan": "Sistem klasifikasi lima kingdom (Monera, Protista, Fungi, Plantae, Animalia) dikemukakan oleh...",
+      "pilihan_jawaban": [
+        "A. Carolus Linnaeus",
+        "B. Robert H. Whittaker",
+        "C. Charles Darwin",
+        "D. Carl Woese",
+        "E. Aristoteles"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 22,
+      "teks_pertanyaan": "Berikut yang termasuk manfaat klasifikasi makhluk hidup, kecuali...",
+      "pilihan_jawaban": [
+        "A. Memudahkan mempelajari organisme yang beraneka ragam",
+        "B. Mengetahui hubungan kekerabatan antarmakhluk hidup",
+        "C. Mengetahui manfaat suatu organisme bagi kehidupan",
+        "D. Meningkatkan populasi suatu spesies",
+        "E. Memberi nama makhluk hidup yang belum diketahui namanya"
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 23,
+      "teks_pertanyaan": "Tingkatan takson yang memiliki anggota dengan persamaan ciri paling banyak dan jumlah anggota paling sedikit adalah...",
+      "pilihan_jawaban": [
+        "A. Kingdom",
+        "B. Filum",
+        "C. Kelas",
+        "D. Ordo",
+        "E. Spesies"
+      ],
+      "kunci_jawaban": "E"
+    },
+    {
+      "id_soal": 24,
+      "teks_pertanyaan": "Kelompok organisme yang termasuk dalam Kingdom Monera memiliki ciri utama, yaitu...",
+      "pilihan_jawaban": [
+        "A. Bersel banyak dan berklorofil",
+        "B. Bersel satu dan bersifat prokariotik",
+        "C. Bersel banyak dan eukariotik",
+        "D. Memiliki dinding sel dari kitin",
+        "E. Dapat berfotosintesis seperti tumbuhan"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 25,
+      "teks_pertanyaan": "Virus sering disebut berada di \"perbatasan\" antara benda hidup dan benda mati. Alasan yang paling tepat adalah...",
+      "pilihan_jawaban": [
+        "A. Virus memiliki sitoplasma tetapi tidak memiliki inti sel",
+        "B. Virus dapat bermetabolisme sendiri tetapi tidak dapat bereproduksi",
+        "C. Di luar sel inang virus berbentuk kristal (seperti benda mati), tetapi di dalam sel inang mampu bereplikasi",
+        "D. Virus tersusun atas sel sederhana yang berukuran sangat kecil",
+        "E. Virus memiliki DNA dan RNA sekaligus dalam satu partikel"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 26,
+      "teks_pertanyaan": "Pada tahun 1892, Dmitri Ivanovsky menyaring getah tanaman tembakau yang sakit menggunakan filter bakteri, tetapi getah tersebut tetap dapat menularkan penyakit. Kesimpulan yang tepat dari percobaan tersebut adalah...",
+      "pilihan_jawaban": [
+        "A. Penyakit mosaik disebabkan oleh bakteri berukuran besar",
+        "B. Agen penyebab penyakit mosaik berukuran lebih kecil daripada bakteri",
+        "C. Agen penyebab penyakit mosaik dapat dibiakkan pada media buatan",
+        "D. Penyakit mosaik tidak dapat menular melalui cairan tanaman",
+        "E. Agen penyebab penyakit mosaik memiliki sitoplasma dan organel"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 27,
+      "teks_pertanyaan": "Pernyataan yang benar mengenai materi genetik virus adalah...",
+      "pilihan_jawaban": [
+        "A. Virus memiliki DNA dan RNA sekaligus dalam satu partikel",
+        "B. Virus hanya memiliki satu jenis asam nukleat, yaitu DNA saja atau RNA saja",
+        "C. Virus tidak memiliki materi genetik sehingga bergantung pada sel inang",
+        "D. Materi genetik virus tersimpan di dalam inti sel virus",
+        "E. Materi genetik virus berupa kapsomer yang tersusun atas protein"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 28,
+      "teks_pertanyaan": "Pada siklus lisogenik, materi genetik virus akan...",
+      "pilihan_jawaban": [
+        "A. Langsung menghancurkan sel inang dan melepaskan virus baru",
+        "B. Tetap berada di luar sel inang dan hanya menempel pada membran",
+        "C. Menyisip ke dalam genom sel inang sebagai profag dan ikut terbawa saat sel inang membelah",
+        "D. Berubah menjadi sel bakteri yang dapat hidup mandiri",
+        "E. Berubah menjadi enzim yang mencerna dinding sel inang"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 29,
+      "teks_pertanyaan": "Vaksin dibuat dari virus yang telah dilemahkan atau dimatikan. Upaya pencegahan infeksi virus yang bekerja dengan cara membentuk kekebalan tubuh spesifik sebelum seseorang terpapar virus adalah...",
+      "pilihan_jawaban": [
+        "A. Mencuci tangan dengan sabun",
+        "B. Mengonsumsi makanan bergizi",
+        "C. Menghindari kontak dengan penderita",
+        "D. Mengonsumsi obat antivirus",
+        "E. Vaksinasi"
+      ],
+      "kunci_jawaban": "E"
+    },
+    {
+      "id_soal": 30,
+      "teks_pertanyaan": "Fungsi utama dari bagian serabut ekor pada bakteriofag saat menginfeksi adalah...",
+      "pilihan_jawaban": [
+        "A. Menyimpan materi genetik utama",
+        "B. Menghasilkan energi untuk pergerakan virus",
+        "C. Menancapkan atau menempelkan tubuh virus pada sel inang (bakteri)",
+        "D. Membentuk dinding sel bakteri baru",
+        "E. Menyelubungi DNA agar tidak rusak"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 31,
+      "teks_pertanyaan": "Perbedaan utama yang paling mendasar antara siklus litik dan siklus lisogenik pada replikasi virus adalah...",
+      "pilihan_jawaban": [
+        "A. Siklus litik mematikan sel inang, sedangkan siklus lisogenik tidak langsung menghancurkan atau mematikan sel inang.",
+        "B. Siklus litik menggabungkan DNA virus dengan DNA inang, sedangkan siklus lisogenik menghancurkan sel inang seketika.",
+        "C. Siklus litik tidak melalui tahap penetrasi, sedangkan siklus lisogenik melalui tahap penetrasi.",
+        "D. Siklus litik hanya terjadi pada hewan, sedangkan siklus lisogenik hanya terjadi pada bakteri.",
+        "E. Siklus litik membuat sel inang membelah diri, sedangkan siklus lisogenik membuat sel inang langsung lisis."
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 32,
+      "teks_pertanyaan": "Perhatikan tahapan replikasi virus berikut secara acak:<br>1. Replikasi / Sintesis<br>2. Adsorpsi (Penempelan)<br>3. Lisis<br>4. Penetrasi (Penyuntikan/Masuk)<br>5. Perakitan (Assembly)<br>Urutan tahapan replikasi virus yang benar pada siklus litik adalah...",
+      "pilihan_jawaban": [
+        "A. 1 - 2 - 3 - 4 - 5",
+        "B. 2 - 4 - 1 - 5 - 3",
+        "C. 3 - 2 - 1 - 4 - 5",
+        "D. 3 - 2 - 4 - 1 - 5",
+        "E. 2 - 3 - 1 - 4 - 5"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 33,
+      "teks_pertanyaan": "Tahapan siklus litik yang menyebabkan pelepasan partikel virus baru adalah...",
+      "pilihan_jawaban": [
+        "A. Penetrasi",
+        "B. Sintesis",
+        "C. Perakitan",
+        "D. Lisis",
+        "E. Pelekatan"
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 34,
+      "teks_pertanyaan": "Bakteri termasuk organisme prokariot, artinya sel bakteri tidak memiliki...",
+      "pilihan_jawaban": [
+        "A. Dinding sel",
+        "B. DNA",
+        "C. Sitoplasma",
+        "D. Membran inti",
+        "E. Membran sel"
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 35,
+      "teks_pertanyaan": "Bakteri yang berbentuk batang disebut...",
+      "pilihan_jawaban": [
+        "A. Kokus",
+        "B. Spiril",
+        "C. Basil",
+        "D. Plasmid",
+        "E. Flagela"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 36,
+      "teks_pertanyaan": "Bakteri dibagi menjadi dua kelompok besar, yaitu...",
+      "pilihan_jawaban": [
+        "A. Kokus dan basil",
+        "B. Prokariot dan eukariot",
+        "C. Aerob dan anaerob",
+        "D. Uniseluler dan multiseluler",
+        "E. Archaebacteria dan Eubacteria"
+      ],
+      "kunci_jawaban": "E"
+    },
+    {
+      "id_soal": 37,
+      "teks_pertanyaan": "Archaebacteria umumnya hidup di...",
+      "pilihan_jawaban": [
+        "A. Usus manusia saja",
+        "B. Lingkungan ekstrem, seperti sumber air panas dan perairan sangat asin",
+        "C. Makanan basi saja",
+        "D. Akar tanaman kacang-kacangan saja",
+        "E. Tubuh hewan saja"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 38,
+      "teks_pertanyaan": "Cara bakteri berkembang biak secara aseksual adalah dengan...",
+      "pilihan_jawaban": [
+        "A. Konjugasi",
+        "B. Transformasi",
+        "C. Transduksi",
+        "D. Pembelahan biner",
+        "E. Pembentukan spora"
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 39,
+      "teks_pertanyaan": "Bakteri Lactobacillus dimanfaatkan untuk membuat...",
+      "pilihan_jawaban": [
+        "A. Cuka",
+        "B. Insulin",
+        "C. Nata de coco",
+        "D. Gas metana",
+        "E. Yogurt"
+      ],
+      "kunci_jawaban": "E"
+    },
+    {
+      "id_soal": 40,
+      "teks_pertanyaan": "Penyakit tifus disebabkan oleh bakteri...",
+      "pilihan_jawaban": [
+        "A. Vibrio cholerae",
+        "B. Salmonella typhi",
+        "C. Lactobacillus",
+        "D. Rhizobium",
+        "E. Acetobacter"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 41,
+      "teks_pertanyaan": "Dalam kondisi ideal, bakteri dapat membelah diri sekitar tiap 20 menit. Akibatnya, makanan yang dibiarkan berjam-jam di tempat hangat akan...",
+      "pilihan_jawaban": [
+        "A. Tetap aman dimakan",
+        "B. Bebas dari bakteri karena suhunya hangat",
+        "C. Dipenuhi bakteri yang jumlahnya bertambah sangat cepat",
+        "D. Dihuni bakteri yang berhenti berkembang biak",
+        "E. Menjadi steril dengan sendirinya"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 42,
+      "teks_pertanyaan": "Cara yang tepat untuk mencegah diare akibat bakteri adalah...",
+      "pilihan_jawaban": [
+        "A. Memakan makanan yang dibiarkan semalaman",
+        "B. Minum air dari sumber yang tidak jelas",
+        "C. Tidak mencuci alat makan agar praktis",
+        "D. Menyimpan makanan terbuka di tempat hangat",
+        "E. Mencuci tangan pakai sabun dan makan makanan yang sudah matang"
+      ],
+      "kunci_jawaban": "E"
+    },
+    {
+      "id_soal": 43,
+      "teks_pertanyaan": "Protista termasuk organisme eukariotik, artinya sel-selnya memiliki...",
+      "pilihan_jawaban": [
+        "A. Dinding sel dari peptidoglikan",
+        "B. Hanya kromosom sirkuler",
+        "C. Inti sel",
+        "D. Klorofil di seluruh sel",
+        "E. Tubuh berupa hifa bersekat"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 44,
+      "teks_pertanyaan": "Protista yang tubuhnya hanya terdiri dari satu sel adalah...",
+      "pilihan_jawaban": [
+        "A. Alga hijau",
+        "B. Jamur tiram",
+        "C. Lumut",
+        "D. Amoeba",
+        "E. Pohon pisang"
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 45,
+      "teks_pertanyaan": "Beberapa protista bersifat autotrof, artinya...",
+      "pilihan_jawaban": [
+        "A. Mampu menghasilkan makanan sendiri melalui fotosintesis",
+        "B. Mengambil makanan dari organisme lain",
+        "C. Hanya hidup sebagai parasit",
+        "D. Tidak memerlukan makanan",
+        "E. Hanya makan sisa organisme di tanah"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 46,
+      "teks_pertanyaan": "Cara reproduksi aseksual pada protista adalah melalui...",
+      "pilihan_jawaban": [
+        "A. Penyerbukan",
+        "B. Pembelahan sel, pembentukan tunas, atau fragmentasi",
+        "C. Pembentukan biji",
+        "D. Pembuahan ganda",
+        "E. Pembentukan bunga"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 47,
+      "teks_pertanyaan": "Protista mirip jamur yang berwarna kuning, lengket, dan biasa muncul di batang kayu lapuk disebut...",
+      "pilihan_jawaban": [
+        "A. Alga hijau",
+        "B. Amoeba",
+        "C. Jamur lendir (slime mold)",
+        "D. Paramecium",
+        "E. Lumut"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 48,
+      "teks_pertanyaan": "Peran protista yang menguntungkan sebagai dekomposer adalah...",
+      "pilihan_jawaban": [
+        "A. Menyebabkan busuknya buah kelapa",
+        "B. Menempel dan menyerang tubuh ikan",
+        "C. Merusak buah anggur",
+        "D. Menguraikan bahan organik mati menjadi senyawa yang lebih sederhana",
+        "E. Menyebabkan busuk akar kedelai"
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 49,
+      "teks_pertanyaan": "Pseudopodia atau \"kaki palsu\" pada protista berfungsi untuk...",
+      "pilihan_jawaban": [
+        "A. Berfotosintesis",
+        "B. Menyerap air dari tanah",
+        "C. Pergerakan dan memperoleh makanan",
+        "D. Menghasilkan spora",
+        "E. Melindungi sel dengan dinding kitin"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 50,
+      "teks_pertanyaan": "Persamaan protista mirip jamur dengan jamur sejati adalah...",
+      "pilihan_jawaban": [
+        "A. Keduanya berfotosintesis",
+        "B. Keduanya merupakan organisme prokariotik",
+        "C. Keduanya tidak pernah hidup di tempat lembap",
+        "D. Keduanya berperan sebagai dekomposer dan memiliki siklus hidup tahap spora",
+        "E. Keduanya memiliki susunan sel dan cara reproduksi yang sama persis"
+      ],
+      "kunci_jawaban": "D"
+    }
+  ]
+}
