@@ -1,0 +1,610 @@
+{
+  "metadata": {
+    "mata_pelajaran": "Sejarah Indonesia",
+    "jenis_ujian": "SAS_1",
+    "jumlah_soal": 50,
+    "durasi_menit": 80
+  },
+  "bank_soal": [
+    {
+      "id_soal": 1,
+      "teks_pertanyaan": "Kedatangan bangsa Portugis ke Maluku pada awal abad ke-16 bertujuan utama untuk ....",
+      "pilihan_jawaban": [
+        "A. Menyebarkan sistem pendidikan Barat",
+        "B. Menguasai perdagangan rempah-rempah",
+        "C. Membangun pusat pemerintahan kolonial",
+        "D. Mengembangkan pertanian masyarakat",
+        "E. Menjalin kerja sama dalam bidang pendidikan"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 2,
+      "teks_pertanyaan": "Tokoh Kesultanan Ternate yang memimpin perlawanan pertama terhadap Portugis pada tahun 1570 adalah ....",
+      "pilihan_jawaban": [
+        "A. Sultan Baabullah",
+        "B. Sultan Hairun",
+        "C. Sultan Agung",
+        "D. Sultan Hasanuddin",
+        "E. Sultan Iskandar Muda"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 3,
+      "teks_pertanyaan": "Salah satu penyebab utama perlawanan Kesultanan Ternate terhadap Portugis adalah ...",
+      "pilihan_jawaban": [
+        "A. Portugis membantu pembangunan kerajaan",
+        "B. Portugis menghapus perdagangan rempah-rempah",
+        "C. Portugis melakukan monopoli perdagangan dan mencampuri urusan kerajaan",
+        "D. Portugis memberikan kebebasan kepada rakyat Ternate",
+        "E. Portugis mengangkat rakyat Ternate menjadi pejabat kerajaan"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 4,
+      "teks_pertanyaan": "Sultan Hairun dibunuh oleh Portugis pada tahun 1570 ketika ....",
+      "pilihan_jawaban": [
+        "A. Menghadiri perundingan di benteng Portugis",
+        "B. Melakukan perjalanan menuju Demak",
+        "C. Memimpin pasukan menyerang Malaka",
+        "D. Mengadakan pertemuan dengan Kesultanan Aceh",
+        "E. Melakukan perjalanan perdagangan ke Jawa"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 5,
+      "teks_pertanyaan": "Setelah Sultan Hairun wafat, perjuangan rakyat Ternate dilanjutkan oleh ....",
+      "pilihan_jawaban": [
+        "A. Sultan Trenggana",
+        "B. Sultan Ageng Tirtayasa",
+        "C. Sultan Baabullah",
+        "D. Sultan Fatahillah",
+        "E. Sultan Iskandar Thani"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 6,
+      "teks_pertanyaan": "Salah satu keberhasilan Sultan Baabullah dalam melawan Portugis adalah ....",
+      "pilihan_jawaban": [
+        "A. Menguasai seluruh wilayah Pulau Jawa",
+        "B. Mengusir Portugis dari Ternate pada tahun 1575",
+        "C. Menghancurkan seluruh kerajaan di Maluku",
+        "D. Menguasai perdagangan di Selat Malaka",
+        "E. Mengusir Belanda dari Batavia"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 7,
+      "teks_pertanyaan": "Perlawanan Kesultanan Demak terhadap Portugis dilatarbelakangi oleh ....",
+      "pilihan_jawaban": [
+        "A. Keinginan menguasai wilayah Kalimantan",
+        "B. Persaingan dalam penyebaran agama Hindu",
+        "C. Kekhawatiran terhadap penguasaan Portugis atas perdagangan dan wilayah strategis di Malaka",
+        "D. Penolakan terhadap perdagangan antarpulau",
+        "E. Keinginan membantu Portugis menguasai Nusantara"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 8,
+      "teks_pertanyaan": "Tokoh yang memimpin armada Demak dalam penyerangan terhadap Portugis di Malaka pada tahun 1513 adalah ....",
+      "pilihan_jawaban": [
+        "A. Pati Unus",
+        "B. Raden Patah",
+        "C. Sultan Trenggana",
+        "D. Fatahillah",
+        "E. Sunan Kalijaga"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 9,
+      "teks_pertanyaan": "Pati Unus mendapat julukan Pangeran Sabrang Lor karena ....",
+      "pilihan_jawaban": [
+        "A. Berhasil menguasai wilayah Maluku",
+        "B. Memimpin ekspedisi menyeberangi Laut Jawa menuju wilayah Malaka",
+        "C. Berhasil mengusir Belanda dari Batavia",
+        "D. Mendirikan Kesultanan Aceh",
+        "E. Menaklukkan Kesultanan Ternate"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 10,
+      "teks_pertanyaan": "Salah satu alasan strategis Kesultanan Demak ingin merebut Malaka dari Portugis adalah ....",
+      "pilihan_jawaban": [
+        "A. Malaka merupakan pusat perdagangan penting di Asia Tenggara",
+        "B. Malaka merupakan pusat pertanian terbesar di Jawa",
+        "C. Malaka merupakan pusat pemerintahan Kesultanan Demak",
+        "D. Malaka memiliki sumber daya batu bara terbesar",
+        "E. Malaka merupakan pusat kerajaan Hindu di Nusantara"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 11,
+      "teks_pertanyaan": "Perlawanan Kesultanan Aceh terhadap Portugis terutama bertujuan untuk ....",
+      "pilihan_jawaban": [
+        "A. Menguasai perdagangan di Selat Malaka dan mengusir Portugis",
+        "B. Membantu Portugis memperluas wilayah kekuasaan",
+        "C. Menguasai seluruh wilayah Pulau Jawa",
+        "D. Mengembangkan perkebunan teh",
+        "E. Menjalin hubungan militer dengan Portugis"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 12,
+      "teks_pertanyaan": "Sultan Aceh yang terkenal melakukan serangan besar terhadap Portugis di Malaka pada tahun 1629 adalah ....",
+      "pilihan_jawaban": [
+        "A. Sultan Hairun",
+        "B. Sultan Baabullah",
+        "C. Sultan Iskandar Muda",
+        "D. Sultan Trenggana",
+        "E. Sultan Agung"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 13,
+      "teks_pertanyaan": "Salah satu faktor yang mendukung kekuatan militer Kesultanan Aceh dalam menghadapi Portugis adalah ....",
+      "pilihan_jawaban": [
+        "A. Tidak memiliki armada laut",
+        "B. Mendapatkan dukungan persenjataan dan menjalin hubungan dengan pihak luar",
+        "C. Bergantung sepenuhnya pada bantuan Portugis",
+        "D. Tidak memiliki pasukan pertahanan",
+        "E. Menghentikan seluruh aktivitas perdagangan"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 14,
+      "teks_pertanyaan": "Meskipun melakukan serangan besar terhadap Portugis di Malaka, Kesultanan Aceh belum berhasil mengusir Portugis. Salah satu penyebabnya adalah ....",
+      "pilihan_jawaban": [
+        "A. Aceh tidak memiliki kepentingan di Malaka",
+        "B. Portugis mendapatkan dukungan dan memiliki pertahanan benteng yang kuat",
+        "C. Aceh tidak memiliki pemimpin kerajaan",
+        "D. Rakyat Aceh mendukung kekuasaan Portugis",
+        "E. Portugis meninggalkan Malaka sebelum serangan"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 15,
+      "teks_pertanyaan": "Nilai perjuangan yang dapat diteladani dari perlawanan Kesultanan Ternate, Demak, dan Aceh terhadap Portugis adalah ....",
+      "pilihan_jawaban": [
+        "A. Mengutamakan kepentingan pribadi",
+        "B. Menghindari kerja sama antarkerajaan",
+        "C. Semangat persatuan, keberanian, dan cinta tanah air",
+        "D. Mengutamakan kekuasaan dibandingkan rakyat",
+        "E. Menyerah ketika menghadapi kesulitan"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 16,
+      "teks_pertanyaan": "Tujuan utama VOC datang dan menguasai perdagangan di Nusantara adalah ....",
+      "pilihan_jawaban": [
+        "A. Mengembangkan pendidikan masyarakat",
+        "B. Membantu kerajaan-kerajaan Nusantara",
+        "C. Menguasai perdagangan rempah-rempah dan memperoleh keuntungan sebesar-besarnya",
+        "D. Meningkatkan kesejahteraan rakyat",
+        "E. Mengembangkan kebudayaan lokal"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 17,
+      "teks_pertanyaan": "Raja Mataram yang memimpin perlawanan terhadap VOC di Batavia pada tahun 1628 dan 1629 adalah ....",
+      "pilihan_jawaban": [
+        "A. Sultan Agung",
+        "B. Amangkurat I",
+        "C. Pangeran Diponegoro",
+        "D. Sultan Hasanuddin",
+        "E. Sultan Trenggana"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 18,
+      "teks_pertanyaan": "Alasan utama Sultan Agung menyerang VOC di Batavia adalah ....",
+      "pilihan_jawaban": [
+        "A. VOC membantu kerajaan Mataram memperluas wilayah",
+        "B. VOC menghalangi cita-cita Sultan Agung menyatukan Pulau Jawa",
+        "C. VOC ingin menjalin persahabatan dengan Mataram",
+        "D. Mataram ingin menguasai perdagangan di Maluku",
+        "E. VOC meminta bantuan pasukan Mataram"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 19,
+      "teks_pertanyaan": "Salah satu penyebab kegagalan serangan Mataram terhadap VOC di Batavia adalah ....",
+      "pilihan_jawaban": [
+        "A. Pasukan Mataram tidak memiliki pemimpin",
+        "B. VOC tidak memiliki benteng pertahanan",
+        "C. Jarak yang jauh, masalah logistik, dan persediaan makanan yang terbatas",
+        "D. Mataram tidak memiliki pasukan perang",
+        "E. Seluruh rakyat Mataram mendukung VOC"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 20,
+      "teks_pertanyaan": "Kerajaan Gowa atau Makassar merupakan kerajaan yang berkembang sebagai pusat perdagangan karena ....",
+      "pilihan_jawaban": [
+        "A. Letaknya strategis di jalur perdagangan Nusantara",
+        "B. Memiliki wilayah pertanian paling luas di Jawa",
+        "C. Berada di pusat pemerintahan VOC",
+        "D. Tidak memiliki hubungan perdagangan dengan kerajaan lain",
+        "E. Seluruh wilayahnya dikuasai Belanda"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 21,
+      "teks_pertanyaan": "Tokoh yang terkenal memimpin perlawanan Kesultanan Gowa terhadap VOC adalah ....",
+      "pilihan_jawaban": [
+        "A. Sultan Agung",
+        "B. Sultan Baabullah",
+        "C. Sultan Hasanuddin",
+        "D. Sultan Hairun",
+        "E. Sultan Iskandar Muda"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 22,
+      "teks_pertanyaan": "Sultan Hasanuddin mendapat julukan \"Ayam Jantan dari Timur\" karena ....",
+      "pilihan_jawaban": [
+        "A. Keberaniannya dalam melawan VOC",
+        "B. Keberhasilannya menguasai Pulau Jawa",
+        "C. Kemampuannya membangun kerajaan agraris",
+        "D. Keberhasilannya mengusir Portugis dari Malaka",
+        "E. Keberhasilannya menyatukan seluruh kerajaan di Sumatra"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 23,
+      "teks_pertanyaan": "Salah satu penyebab terjadinya konflik antara Kesultanan Gowa dan VOC adalah ....",
+      "pilihan_jawaban": [
+        "A. Gowa menolak kegiatan perdagangan",
+        "B. VOC ingin memaksakan monopoli perdagangan di Makassar",
+        "C. Gowa membantu VOC menguasai Maluku",
+        "D. VOC ingin memberikan kemerdekaan kepada Gowa",
+        "E. Gowa melarang seluruh pedagang asing masuk"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 24,
+      "teks_pertanyaan": "Perjanjian yang mengakhiri perlawanan besar Kesultanan Gowa terhadap VOC pada tahun 1667 adalah ....",
+      "pilihan_jawaban": [
+        "A. Perjanjian Bongaya",
+        "B. Perjanjian Giyanti",
+        "C. Perjanjian Salatiga",
+        "D. Perjanjian Tuntang",
+        "E. Perjanjian Renville"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 25,
+      "teks_pertanyaan": "Salah satu isi Perjanjian Bongaya yang merugikan Kesultanan Gowa adalah ....",
+      "pilihan_jawaban": [
+        "A. VOC harus meninggalkan Makassar",
+        "B. Gowa memperoleh kebebasan perdagangan sepenuhnya",
+        "C. VOC memperoleh hak monopoli perdagangan di Makassar",
+        "D. VOC menyerahkan seluruh benteng kepada Gowa",
+        "E. Gowa diperbolehkan menguasai seluruh Maluku"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 26,
+      "teks_pertanyaan": "Perlawanan rakyat Maluku terhadap pemerintah kolonial Belanda pada tahun 1817 dipimpin oleh ....",
+      "pilihan_jawaban": [
+        "A. Sultan Hasanuddin",
+        "B. Thomas Matulessy",
+        "C. Pangeran Diponegoro",
+        "D. Tuanku Imam Bonjol",
+        "E. Sultan Mahmud Badaruddin II"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 27,
+      "teks_pertanyaan": "Nama asli Kapitan Pattimura adalah ....",
+      "pilihan_jawaban": [
+        "A. Frans Kaisiepo",
+        "B. Thomas Matulessy",
+        "C. Martha Christina Tiahahu",
+        "D. Johannes Latuharhary",
+        "E. Ahmad Lussy"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 28,
+      "teks_pertanyaan": "Salah satu penyebab terjadinya perlawanan rakyat Maluku terhadap Belanda adalah ....",
+      "pilihan_jawaban": [
+        "A. Belanda memberikan kebebasan perdagangan",
+        "B. Belanda menghapus seluruh pajak rakyat",
+        "C. Penerapan monopoli perdagangan dan kebijakan yang menyengsarakan rakyat",
+        "D. Belanda membantu meningkatkan kesejahteraan rakyat",
+        "E. Belanda memberikan kekuasaan penuh kepada masyarakat Maluku"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 29,
+      "teks_pertanyaan": "Benteng Belanda yang berhasil direbut oleh pasukan Pattimura pada tanggal 16 Mei 1817 adalah ....",
+      "pilihan_jawaban": [
+        "A. Benteng Vredeburg",
+        "B. Benteng Rotterdam",
+        "C. Benteng Duurstede",
+        "D. Benteng Marlborough",
+        "E. Benteng Speelwijk"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 30,
+      "teks_pertanyaan": "Tokoh perempuan yang ikut berjuang membantu perlawanan Pattimura terhadap Belanda adalah ....",
+      "pilihan_jawaban": [
+        "A. Cut Nyak Dien",
+        "B. R.A. Kartini",
+        "C. Martha Christina Tiahahu",
+        "D. Dewi Sartika",
+        "E. Nyi Ageng Serang"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 31,
+      "teks_pertanyaan": "Akhir perjuangan Pattimura terjadi ketika ia ....",
+      "pilihan_jawaban": [
+        "A. Diangkat menjadi gubernur Maluku",
+        "B. Berhasil mengusir Belanda dari seluruh Maluku",
+        "C. Ditangkap dan dihukum gantung oleh Belanda pada 16 Desember 1817",
+        "D. Mengadakan perjanjian damai dengan Belanda",
+        "E. Melarikan diri ke Pulau Jawa"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 32,
+      "teks_pertanyaan": "Salah satu penyebab khusus meletusnya Perang Diponegoro adalah ....",
+      "pilihan_jawaban": [
+        "A. Belanda menguasai perdagangan rempah-rempah di Maluku",
+        "B. Pemasangan patok jalan oleh Belanda yang melewati tanah milik Diponegoro di Tegalrejo",
+        "C. Belanda menyerang Kesultanan Aceh",
+        "D. Belanda membangun benteng di Makassar",
+        "E. Belanda menghapus sistem tanam paksa"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 33,
+      "teks_pertanyaan": "Pangeran Diponegoro melakukan perlawanan terhadap Belanda karena ....",
+      "pilihan_jawaban": [
+        "A. Ingin mendapatkan jabatan dari Belanda",
+        "B. Tidak setuju dengan campur tangan Belanda dalam urusan keraton dan penderitaan rakyat",
+        "C. Ingin membantu Belanda menguasai Jawa",
+        "D. Ingin menguasai perdagangan internasional",
+        "E. Ingin mendirikan pemerintahan kolonial"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 34,
+      "teks_pertanyaan": "Salah satu strategi yang digunakan Pangeran Diponegoro dalam menghadapi pasukan Belanda adalah ....",
+      "pilihan_jawaban": [
+        "A. Perang terbuka di laut",
+        "B. Perang gerilya",
+        "C. Perang menggunakan armada kapal",
+        "D. Perang melalui jalur perdagangan",
+        "E. Perang dengan bantuan Portugis"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 35,
+      "teks_pertanyaan": "Belanda menggunakan strategi Benteng Stelsel untuk menghadapi perlawanan Pangeran Diponegoro. Tujuan strategi tersebut adalah ....",
+      "pilihan_jawaban": [
+        "A. Membantu pembangunan desa",
+        "B. Memperluas wilayah perdagangan",
+        "C. Mempersempit ruang gerak pasukan Diponegoro dengan membangun benteng pertahanan",
+        "D. Meningkatkan hubungan diplomatik",
+        "E. Memberikan bantuan kepada pasukan Diponegoro"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 36,
+      "teks_pertanyaan": "Tokoh utama yang memimpin perlawanan Kesultanan Palembang terhadap Belanda adalah ....",
+      "pilihan_jawaban": [
+        "A. Sultan Agung",
+        "B. Sultan Mahmud Badaruddin II",
+        "C. Sultan Hasanuddin",
+        "D. Sultan Iskandar Muda",
+        "E. Sultan Baabullah"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 37,
+      "teks_pertanyaan": "Salah satu alasan Belanda ingin menguasai Kesultanan Palembang adalah ....",
+      "pilihan_jawaban": [
+        "A. Palembang tidak memiliki sumber daya alam",
+        "B. Palembang memiliki sumber daya ekonomi dan letak strategis dalam perdagangan",
+        "C. Palembang merupakan pusat pemerintahan Portugis",
+        "D. Palembang tidak memiliki hubungan perdagangan",
+        "E. Palembang tidak memiliki kekuatan politik"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 38,
+      "teks_pertanyaan": "Salah satu sumber daya alam yang menjadi daya tarik Belanda untuk menguasai Palembang adalah ....",
+      "pilihan_jawaban": [
+        "A. Emas dan batu bara",
+        "B. Minyak bumi dan timah",
+        "C. Rempah-rempah dari Maluku",
+        "D. Teh dan kopi dari Jawa",
+        "E. Garam dan kapas"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 39,
+      "teks_pertanyaan": "Perang Padri pada awalnya merupakan konflik yang terjadi antara ....",
+      "pilihan_jawaban": [
+        "A. Kaum Padri dan Kaum Adat di Minangkabau",
+        "B. Belanda dan Portugis di Maluku",
+        "C. Kerajaan Mataram dan Kesultanan Demak",
+        "D. Kesultanan Aceh dan Kesultanan Ternate",
+        "E. VOC dan Kesultanan Gowa"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 40,
+      "teks_pertanyaan": "Perang Padri berlangsung di wilayah ....",
+      "pilihan_jawaban": [
+        "A. Jawa Barat",
+        "B. Sumatra Barat",
+        "C. Kalimantan Selatan",
+        "D. Sulawesi Selatan",
+        "E. Maluku Utara"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 41,
+      "teks_pertanyaan": "Tokoh utama yang dikenal memimpin perlawanan Kaum Padri terhadap Belanda adalah ....",
+      "pilihan_jawaban": [
+        "A. Pangeran Diponegoro",
+        "B. Sultan Hasanuddin",
+        "C. Tuanku Imam Bonjol",
+        "D. Pattimura",
+        "E. Sultan Mahmud Badaruddin II"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 42,
+      "teks_pertanyaan": "Salah satu penyebab Belanda ikut campur dalam konflik Kaum Padri dan Kaum Adat adalah ....",
+      "pilihan_jawaban": [
+        "A. Ingin membantu masyarakat Minangkabau mencapai kemerdekaan",
+        "B. Memanfaatkan konflik internal untuk memperluas kekuasaan kolonial",
+        "C. Ingin mengembangkan pendidikan di Sumatra Barat",
+        "D. Membantu Kaum Padri menguasai Pulau Jawa",
+        "E. Menghapus seluruh kegiatan perdagangan"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 43,
+      "teks_pertanyaan": "Nilai perjuangan yang dapat diteladani dari perlawanan Pattimura, Pangeran Diponegoro, Sultan Mahmud Badaruddin II, dan Tuanku Imam Bonjol adalah ....",
+      "pilihan_jawaban": [
+        "A. Mengutamakan kepentingan pribadi",
+        "B. Mudah menyerah menghadapi penjajahan",
+        "C. Semangat perjuangan, keberanian, persatuan, dan cinta tanah air",
+        "D. Mengutamakan kepentingan bangsa penjajah",
+        "E. Menghindari kerja sama dalam perjuangan"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 44,
+      "teks_pertanyaan": "Salah satu dampak negatif penjajahan bangsa Eropa dalam bidang ekonomi bagi masyarakat Indonesia adalah ....",
+      "pilihan_jawaban": [
+        "A. Meningkatnya kesejahteraan seluruh rakyat",
+        "B. Berkembangnya perdagangan bebas",
+        "C. Terjadinya eksploitasi sumber daya alam dan tenaga kerja",
+        "D. Meningkatnya pendapatan petani",
+        "E. Berkembangnya industri milik rakyat"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 45,
+      "teks_pertanyaan": "Sistem Tanam Paksa (Cultuurstelsel) yang diterapkan oleh Belanda pada tahun 1830 bertujuan untuk ....",
+      "pilihan_jawaban": [
+        "A. Meningkatkan kesejahteraan petani Indonesia",
+        "B. Mengisi kas pemerintah Belanda yang mengalami kesulitan keuangan",
+        "C. Memberikan kebebasan kepada petani",
+        "D. Mengembangkan pendidikan masyarakat",
+        "E. Meningkatkan perdagangan antarkerajaan"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 46,
+      "teks_pertanyaan": "Salah satu dampak negatif Sistem Tanam Paksa bagi rakyat Indonesia adalah ....",
+      "pilihan_jawaban": [
+        "A. Petani bebas menentukan jenis tanaman",
+        "B. Meningkatnya kesejahteraan masyarakat desa",
+        "C. Terjadinya kelaparan dan kemiskinan di beberapa wilayah",
+        "D. Semua rakyat memperoleh tanah pertanian",
+        "E. Hasil pertanian sepenuhnya dinikmati petani"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 47,
+      "teks_pertanyaan": "Kebijakan kolonial Belanda dalam bidang pendidikan pada awalnya lebih banyak ditujukan untuk ....",
+      "pilihan_jawaban": [
+        "A. Mencerdaskan seluruh rakyat Indonesia secara merata",
+        "B. Memenuhi kebutuhan tenaga administrasi pemerintahan kolonial",
+        "C. Menghapus perbedaan sosial masyarakat",
+        "D. Mempersiapkan kemerdekaan Indonesia",
+        "E. Mengembangkan pendidikan gratis bagi seluruh rakyat"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 48,
+      "teks_pertanyaan": "Salah satu dampak positif penjajahan bangsa Eropa dalam bidang pendidikan adalah ....",
+      "pilihan_jawaban": [
+        "A. Seluruh rakyat Indonesia memperoleh pendidikan tinggi",
+        "B. Munculnya kaum terpelajar Indonesia yang kemudian berperan dalam pergerakan nasional",
+        "C. Hilangnya seluruh kebudayaan daerah",
+        "D. Semua sekolah dikelola oleh masyarakat pribumi",
+        "E. Pendidikan tradisional dihapus sepenuhnya"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 49,
+      "teks_pertanyaan": "Munculnya organisasi pergerakan nasional pada awal abad ke-20 merupakan salah satu dampak tidak langsung dari ....",
+      "pilihan_jawaban": [
+        "A. Berkembangnya pendidikan dan munculnya kaum terpelajar",
+        "B. Meningkatnya monopoli perdagangan VOC",
+        "C. Penerapan sistem kerja paksa",
+        "D. Penghapusan seluruh sekolah",
+        "E. Berkurangnya komunikasi antardaerah"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 50,
+      "teks_pertanyaan": "Kesimpulan yang tepat mengenai dampak penjajahan bangsa Eropa di Indonesia adalah ....",
+      "pilihan_jawaban": [
+        "A. Penjajahan hanya memberikan dampak positif bagi masyarakat",
+        "B. Penjajahan tidak membawa perubahan dalam kehidupan masyarakat",
+        "C. Penjajahan membawa dampak dalam berbagai bidang, baik positif maupun negatif, tetapi lebih banyak merugikan rakyat Indonesia",
+        "D. Penjajahan hanya memengaruhi bidang perdagangan",
+        "E. Penjajahan membuat seluruh masyarakat Indonesia hidup sejahtera"
+      ],
+      "kunci_jawaban": "C"
+    }
+  ]
+}
