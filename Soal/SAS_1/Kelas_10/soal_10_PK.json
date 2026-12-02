@@ -1,0 +1,610 @@
+{
+  "metadata": {
+    "mata_pelajaran": "Prakarya",
+    "jenis_ujian": "SAS_1",
+    "jumlah_soal": 50,
+    "durasi_menit": 90
+  },
+  "bank_soal": [
+    {
+      "id_soal": 1,
+      "teks_pertanyaan": "Rancangan atau rencana bentuk suatu produk yang dibuat sebelum proses produksi dimulai, dan menentukan fungsi, bentuk, serta tampilan akhir produk disebut...",
+      "pilihan_jawaban": [
+        "A. Prakarya",
+        "B. Kerajinan",
+        "C. Desain",
+        "D. Kriya",
+        "E. Teknik Produksi"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 2,
+      "teks_pertanyaan": "Bahan hasil olahan atau ciptaan manusia melalui proses kimia atau industri tertentu, contohnya plastik, logam, dan kain sintetis, disebut...",
+      "pilihan_jawaban": [
+        "A. Bahan Alam",
+        "B. Bahan Baku",
+        "C. Bahan Limbah",
+        "D. Bahan Buatan",
+        "E. Limbah Anorganik"
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 3,
+      "teks_pertanyaan": "Kemampuan menciptakan gagasan baru dan berbeda, yang menjadi modal utama dalam merancang produk prakarya serta mendorong lahirnya inovasi dan solusi kreatif disebut...",
+      "pilihan_jawaban": [
+        "A. Inovasi",
+        "B. Kreativitas",
+        "C. Peluang Usaha",
+        "D. Modal Usaha",
+        "E. Nilai Estetika"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 4,
+      "teks_pertanyaan": "Proses penyaluran produk dari produsen ke konsumen, baik secara langsung maupun melalui perantara seperti distributor atau toko, disebut...",
+      "pilihan_jawaban": [
+        "A. Produksi",
+        "B. Promosi",
+        "C. Distribusi",
+        "D. Branding",
+        "E. Konsumen"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 5,
+      "teks_pertanyaan": "Proses membangun citra atau identitas suatu produk/usaha, mencakup nama, logo, dan kesan yang ingin ditampilkan, agar produk mudah dikenali dan diingat konsumen disebut...",
+      "pilihan_jawaban": [
+        "A. Promosi",
+        "B. Branding",
+        "C. Harga Jual",
+        "D. Nilai Ekonomi",
+        "E. Analisis SWOT"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 6,
+      "teks_pertanyaan": "Proses menciptakan nilai dengan mengenali peluang, mengorganisasi sumber daya, dan mengambil risiko yang diperhitungkan untuk menghasilkan produk, jasa, atau usaha baru disebut...",
+      "pilihan_jawaban": [
+        "A. Produksi",
+        "B. Kewirausahaan",
+        "C. Distribusi",
+        "D. Investasi",
+        "E. Manajemen"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 7,
+      "teks_pertanyaan": "Kewirausahaan bukan sekadar mendirikan usaha, melainkan...",
+      "pilihan_jawaban": [
+        "A. Memiliki modal besar",
+        "B. Cara berpikir yang berani berinovasi, adaptif, dan berorientasi solusi",
+        "C. Memiliki banyak karyawan",
+        "D. Bekerja sama dengan perusahaan besar",
+        "E. Menghindari segala bentuk risiko"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 8,
+      "teks_pertanyaan": "Karakteristik wirausahawan yang \"memiliki gambaran jelas tentang arah usaha ke depan\" disebut sifat...",
+      "pilihan_jawaban": [
+        "A. Pantang Menyerah",
+        "B. Jeli Melihat Peluang",
+        "C. Visioner",
+        "D. Berorientasi Hasil",
+        "E. Kreatif & Inovatif"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 9,
+      "teks_pertanyaan": "Karakteristik wirausahawan yang siap menghadapi ketidakpastian dengan perhitungan matang disebut...",
+      "pilihan_jawaban": [
+        "A. Berani Ambil Risiko",
+        "B. Visioner",
+        "C. Berorientasi Hasil",
+        "D. Pantang Menyerah",
+        "E. Jeli Melihat Peluang"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 10,
+      "teks_pertanyaan": "Manfaat kewirausahaan bagi ekonomi di mana usaha baru menyerap tenaga kerja dan mengurangi pengangguran termasuk manfaat...",
+      "pilihan_jawaban": [
+        "A. Mendorong Inovasi",
+        "B. Meningkatkan Pendapatan",
+        "C. Membuka Lapangan Kerja",
+        "D. Pemerataan Ekonomi",
+        "E. Persaingan Usaha"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 11,
+      "teks_pertanyaan": "Usaha berbasis teknologi dan platform online, seperti e-commerce, aplikasi, dan startup, termasuk jenis kewirausahaan...",
+      "pilihan_jawaban": [
+        "A. Kewirausahaan Sosial",
+        "B. Usaha Kecil & Menengah",
+        "C. Kewirausahaan Digital",
+        "D. Korporat / Skala Besar",
+        "E. Kewirausahaan Tradisional"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 12,
+      "teks_pertanyaan": "Usaha yang berfokus pada penyelesaian masalah sosial atau lingkungan, dengan dampak sebagai tujuan utama, termasuk jenis kewirausahaan...",
+      "pilihan_jawaban": [
+        "A. Kewirausahaan Digital",
+        "B. Kewirausahaan Sosial",
+        "C. Korporat / Skala Besar",
+        "D. Usaha Kecil & Menengah",
+        "E. Kewirausahaan Konvensional"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 13,
+      "teks_pertanyaan": "Dalam tahapan memulai usaha, langkah \"menemukan peluang dan memahami kebutuhan konsumen\" termasuk tahap...",
+      "pilihan_jawaban": [
+        "A. Rencana Bisnis",
+        "B. Modal & Sumber Daya",
+        "C. Ide & Riset Pasar",
+        "D. Peluncuran Usaha",
+        "E. Evaluasi & Kembangkan"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 14,
+      "teks_pertanyaan": "Tahapan terakhir dalam memulai usaha, yaitu memantau kinerja dan terus berinovasi, disebut...",
+      "pilihan_jawaban": [
+        "A. Peluncuran Usaha",
+        "B. Modal & Sumber Daya",
+        "C. Rencana Bisnis",
+        "D. Evaluasi & Kembangkan",
+        "E. Ide & Riset Pasar"
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 15,
+      "teks_pertanyaan": "Tantangan berwirausaha yang berkaitan dengan sulitnya mengakses pendanaan awal untuk memulai dan mengembangkan usaha disebut...",
+      "pilihan_jawaban": [
+        "A. Persaingan Pasar",
+        "B. Manajemen Risiko",
+        "C. Konsistensi & Mental",
+        "D. Keterbatasan Modal",
+        "E. Evaluasi Usaha"
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 16,
+      "teks_pertanyaan": "Tradisi, gagasan, keterampilan, dan praktik yang diwariskan secara turun-temurun dalam suatu masyarakat, bukan berupa benda fisik, disebut...",
+      "pilihan_jawaban": [
+        "A. Warisan Budaya Benda",
+        "B. Kerajinan Tradisional",
+        "C. Warisan Budaya Tak Benda (Intangible Cultural Heritage)",
+        "D. Seni Pertunjukan",
+        "E. Kearifan Lokal"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 17,
+      "teks_pertanyaan": "Candi, keris, batik (kain), dan rumah adat termasuk contoh dari...",
+      "pilihan_jawaban": [
+        "A. Warisan Budaya Non Benda",
+        "B. Warisan Budaya Benda",
+        "C. Tradisi Lisan",
+        "D. Seni Pertunjukan",
+        "E. Upacara Adat"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 18,
+      "teks_pertanyaan": "Cerita rakyat, legenda, pantun, dan dongeng daerah termasuk kategori budaya non benda yaitu...",
+      "pilihan_jawaban": [
+        "A. Seni Pertunjukan",
+        "B. Adat & Ritual",
+        "C. Tradisi Lisan",
+        "D. Pengetahuan Alam",
+        "E. Keterampilan Tradisional"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 19,
+      "teks_pertanyaan": "Dalam tahapan merancang kerajinan, langkah \"menerjemahkan nilai/simbol budaya menjadi gagasan visual\" termasuk tahap...",
+      "pilihan_jawaban": [
+        "A. Identifikasi",
+        "B. Eksplorasi Ide",
+        "C. Desain",
+        "D. Produksi",
+        "E. Evaluasi"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 20,
+      "teks_pertanyaan": "Tahap terakhir dalam merancang kerajinan, yaitu menilai kesesuaian nilai budaya, fungsi, dan estetika produk, disebut tahap...",
+      "pilihan_jawaban": [
+        "A. Produksi",
+        "B. Desain",
+        "C. Identifikasi",
+        "D. Evaluasi",
+        "E. Eksplorasi Ide"
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 21,
+      "teks_pertanyaan": "Berikut ini yang termasuk contoh Tradisi Lisan adalah...",
+      "pilihan_jawaban": [
+        "A. Wayang dan gamelan",
+        "B. Upacara Ngaben dan Sekaten",
+        "C. Cerita rakyat dan dongeng daerah",
+        "D. Teknik membatik dan menenun",
+        "E. Jamu dan pengobatan tradisional"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 22,
+      "teks_pertanyaan": "Cerita Roro Jonggrang yang diangkat menjadi motif batik merupakan contoh nyata bahwa tradisi lisan dapat berperan sebagai...",
+      "pilihan_jawaban": [
+        "A. Bahan baku utama kerajinan",
+        "B. Sumber ide dan inspirasi untuk merancang produk kerajinan",
+        "C. Alat produksi kerajinan",
+        "D. Teknik pewarnaan kain",
+        "E. Standar harga jual produk"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 23,
+      "teks_pertanyaan": "Legenda daerah dan dongeng rakyat termasuk warisan budaya yang bersifat...",
+      "pilihan_jawaban": [
+        "A. Berupa benda fisik yang dapat disentuh",
+        "B. Tak benda, diwariskan turun-temurun secara lisan",
+        "C. Hanya dapat ditemukan di museum",
+        "D. Termasuk warisan budaya benda seperti candi",
+        "E. Hanya berlaku di satu daerah tanpa variasi"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 24,
+      "teks_pertanyaan": "Dalam tahapan merancang kerajinan, ketika seorang pelajar menggali cerita rakyat di daerahnya sebagai bahan awal sebelum merancang produk, ia sedang berada pada tahap...",
+      "pilihan_jawaban": [
+        "A. Desain",
+        "B. Produksi",
+        "C. Identifikasi",
+        "D. Evaluasi",
+        "E. Promosi"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 25,
+      "teks_pertanyaan": "Pelestarian tradisi lisan melalui produk kerajinan seperti batik bermotif cerita rakyat memberikan manfaat berupa...",
+      "pilihan_jawaban": [
+        "A. Menghilangkan nilai budaya asli",
+        "B. Pelestarian budaya sekaligus nilai edukasi bagi generasi muda",
+        "C. Mengganti cerita rakyat dengan cerita dari luar negeri",
+        "D. Menurunkan nilai ekonomi produk kerajinan",
+        "E. Membatasi kreativitas pengrajin"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 26,
+      "teks_pertanyaan": "Tenun ikat dengan motif diikat sebelum diwarnai merupakan kerajinan khas yang berasal dari daerah...",
+      "pilihan_jawaban": [
+        "A. Jawa",
+        "B. Kalimantan",
+        "C. Nusa Tenggara Timur",
+        "D. Jepara, Jawa Tengah",
+        "E. Kota Gede, Yogyakarta"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 27,
+      "teks_pertanyaan": "Kerajinan yang dirancang untuk memenuhi kebutuhan sehari-hari dengan mengutamakan aspek kegunaan (utility) tanpa mengabaikan keindahan, seperti tas anyaman dan tikar pandan, termasuk fungsi kerajinan sebagai...",
+      "pilihan_jawaban": [
+        "A. Benda Hias (Estetis)",
+        "B. Benda Pakai (Fungsional)",
+        "C. Benda Koleksi",
+        "D. Benda Upacara",
+        "E. Benda Seni Murni"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 28,
+      "teks_pertanyaan": "Unsur perancangan produk kerajinan yang berkaitan dengan produk yang nyaman dan aman digunakan, disesuaikan dengan bentuk dan ukuran tubuh pengguna, disebut...",
+      "pilihan_jawaban": [
+        "A. Unity (Kesatuan)",
+        "B. Keseimbangan",
+        "C. Kesesuaian Bahan",
+        "D. Ergonomis",
+        "E. Proporsi"
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 29,
+      "teks_pertanyaan": "Berikut ini yang termasuk tahap awal dalam proses produksi kerajinan lokal adalah...",
+      "pilihan_jawaban": [
+        "A. Finishing",
+        "B. Evaluasi & Kemasan",
+        "C. Proses Produksi",
+        "D. Penggalian Ide",
+        "E. Perancangan Desain"
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 30,
+      "teks_pertanyaan": "Upaya pelestarian kerajinan lokal untuk mengatasi tantangan berkurangnya regenerasi pengrajin muda dapat dilakukan melalui...",
+      "pilihan_jawaban": [
+        "A. Menghentikan produksi kerajinan tradisional",
+        "B. Pelatihan dan pendidikan keterampilan sejak dini",
+        "C. Mengganti bahan lokal dengan bahan impor sepenuhnya",
+        "D. Membatasi promosi produk kerajinan",
+        "E. Mengurangi inovasi desain"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 31,
+      "teks_pertanyaan": "UNESCO menetapkan Batik Indonesia sebagai Warisan Budaya Tak Benda pada tanggal...",
+      "pilihan_jawaban": [
+        "A. 17 Agustus 2009",
+        "B. 2 Oktober 2009",
+        "C. 1 Januari 2010",
+        "D. 10 November 2009",
+        "E. 5 Juni 2009"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 32,
+      "teks_pertanyaan": "Alat tulis dari tembaga yang digunakan untuk menorehkan malam pada kain saat membatik disebut...",
+      "pilihan_jawaban": [
+        "A. Wajan Cekik",
+        "B. Kain Mori",
+        "C. Canting",
+        "D. Pensil Pola",
+        "E. Panci Besar"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 33,
+      "teks_pertanyaan": "Tahap membatik yang berupa proses membuat pola atau menjiplak motif pada kain sebelum dicanting disebut...",
+      "pilihan_jawaban": [
+        "A. Mencanting",
+        "B. Nembok",
+        "C. Medel",
+        "D. Nyorek",
+        "E. Melorod"
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 34,
+      "teks_pertanyaan": "Tahap \"Nembok\" dalam proses membatik bertujuan untuk...",
+      "pilihan_jawaban": [
+        "A. Membuat pola awal pada kain",
+        "B. Menutup bagian kain yang ingin dipertahankan warna dasarnya",
+        "C. Mencelupkan kain ke dalam larutan pewarna",
+        "D. Meluruhkan malam dari kain",
+        "E. Menjiplak motif dari kertas klise"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 35,
+      "teks_pertanyaan": "Tahap akhir dalam proses membatik, yaitu merebus kain dalam air mendidih untuk meluruhkan seluruh lapisan malam, disebut...",
+      "pilihan_jawaban": [
+        "A. Nyorek",
+        "B. Mencanting",
+        "C. Nembok",
+        "D. Medel",
+        "E. Melorod"
+      ],
+      "kunci_jawaban": "E"
+    },
+    {
+      "id_soal": 36,
+      "teks_pertanyaan": "Tanaman berikut yang termasuk kelompok serealia adalah...",
+      "pilihan_jawaban": [
+        "A. Singkong",
+        "B. Kedelai",
+        "C. Jagung",
+        "D. Talas",
+        "E. Garut"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 37,
+      "teks_pertanyaan": "Akar tanaman kacang-kacangan memiliki bintil akar berisi Rhizobium yang berfungsi untuk...",
+      "pilihan_jawaban": [
+        "A. Menyerap air dari dalam tanah",
+        "B. Menyimpan cadangan pati",
+        "C. Menyerap fosfor dari batuan",
+        "D. Menahan erosi tanah",
+        "E. Mengikat nitrogen dari udara"
+      ],
+      "kunci_jawaban": "E"
+    },
+    {
+      "id_soal": 38,
+      "teks_pertanyaan": "Bagian kentang (Solanum tuberosum) yang dimanfaatkan sebagai bahan pangan adalah...",
+      "pilihan_jawaban": [
+        "A. Umbi akar",
+        "B. Umbi batang",
+        "C. Bulir",
+        "D. Biji",
+        "E. Pati batang"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 39,
+      "teks_pertanyaan": "Pada persiapan lahan, tanah dicangkul atau dibajak sedalam ... agar gembur dan berudara.",
+      "pilihan_jawaban": [
+        "A. 20-30 cm",
+        "B. 5-10 cm",
+        "C. 40-50 cm",
+        "D. 60-70 cm",
+        "E. 100 cm"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 40,
+      "teks_pertanyaan": "Bibit padi siap dipindah tanam pada umur ...",
+      "pilihan_jawaban": [
+        "A. 3-5 hari",
+        "B. 7-10 hari",
+        "C. 25-30 hari",
+        "D. 15-21 hari",
+        "E. 40-45 hari"
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 41,
+      "teks_pertanyaan": "Pada uji sederhana benih dengan air garam, benih yang dipilih untuk ditanam adalah benih yang...",
+      "pilihan_jawaban": [
+        "A. Mengapung",
+        "B. Melayang",
+        "C. Tenggelam",
+        "D. Berjamur",
+        "E. Sudah berkecambah"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 42,
+      "teks_pertanyaan": "Jarak tanam jagung yang umum digunakan adalah...",
+      "pilihan_jawaban": [
+        "A. 25 × 25 cm",
+        "B. 70-75 × 20-25 cm",
+        "C. 40 × 10-15 cm",
+        "D. 100 × 80 cm",
+        "E. 100 × 25 cm"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 43,
+      "teks_pertanyaan": "Kegiatan mengganti tanaman yang mati atau tidak tumbuh, paling lambat 7-10 hari setelah tanam, disebut...",
+      "pilihan_jawaban": [
+        "A. Penyiangan",
+        "B. Pembumbunan",
+        "C. Pemupukan susulan",
+        "D. Penyiraman",
+        "E. Penyulaman"
+      ],
+      "kunci_jawaban": "E"
+    },
+    {
+      "id_soal": 44,
+      "teks_pertanyaan": "Prinsip Pengendalian Hama Terpadu (PHT) yang benar adalah...",
+      "pilihan_jawaban": [
+        "A. Mengutamakan pencegahan, pestisida kimia menjadi pilihan terakhir",
+        "B. Langsung menyemprot pestisida kimia saat hama muncul",
+        "C. Membiarkan hama sampai merusak tanaman",
+        "D. Membakar lahan setelah panen",
+        "E. Menanam tanpa memperhatikan jarak tanam"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 45,
+      "teks_pertanyaan": "Gabah dikeringkan hingga kadar air sekitar ... agar tahan disimpan.",
+      "pilihan_jawaban": [
+        "A. 5%",
+        "B. 8%",
+        "C. 10%",
+        "D. 14%",
+        "E. 25%"
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 46,
+      "teks_pertanyaan": "Moda transportasi yang paling efisien untuk mengirim barang dalam jumlah besar antarpulau adalah...",
+      "pilihan_jawaban": [
+        "A. Sepeda motor",
+        "B. Pesawat kargo kecil",
+        "C. Becak",
+        "D. Kapal laut",
+        "E. Gerobak"
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 47,
+      "teks_pertanyaan": "Kelebihan utama pengiriman barang melalui transportasi udara dibandingkan transportasi laut adalah...",
+      "pilihan_jawaban": [
+        "A. Biayanya lebih murah",
+        "B. Dapat mengangkut barang berukuran sangat besar",
+        "C. Waktu pengiriman lebih cepat",
+        "D. Tidak terpengaruh cuaca",
+        "E. Kapasitas muatan paling besar"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 48,
+      "teks_pertanyaan": "Barang yang mudah rusak seperti buah, sayur, dan daging sebaiknya diangkut dengan...",
+      "pilihan_jawaban": [
+        "A. Truk bak terbuka tanpa penutup",
+        "B. Kendaraan berpendingin (cold chain)",
+        "C. Kendaraan tertutup tanpa ventilasi",
+        "D. Dijemur di bak kendaraan",
+        "E. Ditumpuk bersama bahan kimia"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 49,
+      "teks_pertanyaan": "Kemasan produk yang baik untuk keperluan pengiriman harus...",
+      "pilihan_jawaban": [
+        "A. Dibuat selemah mungkin agar ringan",
+        "B. Tanpa label agar hemat biaya",
+        "C. Kuat, melindungi barang, dan diberi label alamat serta tanda penanganan",
+        "D. Dibiarkan terbuka agar mudah diperiksa",
+        "E. Diisi penuh tanpa bantalan pelindung"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 50,
+      "teks_pertanyaan": "Alat transportasi darat yang berjalan di atas rel adalah...",
+      "pilihan_jawaban": [
+        "A. Bus",
+        "B. Truk",
+        "C. Kereta api",
+        "D. Kapal feri",
+        "E. Pesawat"
+      ],
+      "kunci_jawaban": "C"
+    }
+  ]
+}
