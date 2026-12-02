@@ -1,0 +1,610 @@
+{
+  "metadata": {
+    "mata_pelajaran": "Prakarya",
+    "jenis_ujian": "SAS_1",
+    "jumlah_soal": 50,
+    "durasi_menit": 90
+  },
+  "bank_soal": [
+    {
+      "id_soal": 1,
+      "teks_pertanyaan": "Dalam menganalisis peluang pasar, kegiatan mempelajari kelebihan dan kekurangan produk sejenis di pasar disebut...",
+      "pilihan_jawaban": [
+        "A. Segmentasi pasar",
+        "B. Analisis pesaing",
+        "C. Daya beli & tren harga",
+        "D. Kebutuhan konsumen",
+        "E. Rencana keuangan"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 2,
+      "teks_pertanyaan": "Dalam menganalisis peluang pasar, kegiatan mempelajari kelebihan dan kekurangan produk sejenis di pasar disebut...",
+      "pilihan_jawaban": [
+        "A. Segmentasi pasar",
+        "B. Analisis pesaing",
+        "C. Daya beli & tren harga",
+        "D. Kebutuhan konsumen",
+        "E. Rencana keuangan"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 3,
+      "teks_pertanyaan": "Komponen perencanaan usaha yang memuat nama usaha, jenis produk, serta visi misi disebut...",
+      "pilihan_jawaban": [
+        "A. Rencana Produksi",
+        "B. Rencana Keuangan",
+        "C. Deskripsi Usaha",
+        "D. Target Konsumen",
+        "E. Analisis Pesaing"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 4,
+      "teks_pertanyaan": "Urutan tahapan sistem produksi kerajinan yang benar adalah...",
+      "pilihan_jawaban": [
+        "A. Pembentukan → Perencanaan Bahan → Pengemasan → Pengecekan Kualitas → Perakitan",
+        "B. Perencanaan Bahan → Pembentukan → Perakitan/Penyelesaian → Pengecekan Kualitas → Pengemasan",
+        "C. Pengecekan Kualitas → Pembentukan → Perencanaan Bahan → Perakitan → Pengemasan",
+        "D. Pengemasan → Perakitan → Pembentukan → Pengecekan Kualitas → Perencanaan Bahan",
+        "E. Perakitan → Pengecekan Kualitas → Perencanaan Bahan → Pembentukan → Pengemasan"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 5,
+      "teks_pertanyaan": "Mengubah dimensi atau desain produk agar lebih fungsional dan modern termasuk jenis modifikasi...",
+      "pilihan_jawaban": [
+        "A. Modifikasi Bahan",
+        "B. Modifikasi Bentuk & Ukuran",
+        "C. Modifikasi Fungsi",
+        "D. Modifikasi Kemasan & Label",
+        "E. Modifikasi Harga"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 6,
+      "teks_pertanyaan": "Rumus Harga Pokok Produksi (HPP) yang tepat adalah...",
+      "pilihan_jawaban": [
+        "A. HPP = Biaya Bahan Baku + Biaya Pemasaran",
+        "B. HPP = Biaya Bahan Baku + Biaya Tenaga Kerja + Biaya Overhead",
+        "C. HPP = Harga Jual − Margin Keuntungan",
+        "D. HPP = Biaya Tenaga Kerja + Biaya Overhead saja",
+        "E. HPP = Modal Awal + Laba"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 7,
+      "teks_pertanyaan": "Menentukan harga jual produk kerajinan sebaiknya dilakukan dengan cara...",
+      "pilihan_jawaban": [
+        "A. Menyamakan harga dengan pesaing tanpa melihat biaya produksi",
+        "B. Menetapkan harga serendah mungkin agar cepat laku",
+        "C. Menjumlahkan HPP dengan margin keuntungan yang wajar",
+        "D. Menetapkan harga secara acak berdasarkan perkiraan",
+        "E. Mengabaikan biaya overhead dalam penentuan harga"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 8,
+      "teks_pertanyaan": "Strategi menjual produk dengan menitipkan barang ke mitra tanpa melalui distributor disebut...",
+      "pilihan_jawaban": [
+        "A. Personal Selling",
+        "B. Penjualan Tatap Muka",
+        "C. Konsinyasi Langsung",
+        "D. Promosi via Media Sosial",
+        "E. Segmentasi Pasar"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 9,
+      "teks_pertanyaan": "Evaluasi usaha yang menilai kesesuaian jumlah, kualitas, dan waktu produksi dengan target termasuk aspek...",
+      "pilihan_jawaban": [
+        "A. Aspek Keuangan",
+        "B. Aspek Produksi",
+        "C. Aspek Pemasaran",
+        "D. Aspek SDM",
+        "E. Aspek Perencanaan"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 10,
+      "teks_pertanyaan": "Hal yang mendukung penjualan langsung agar tetap untung adalah...",
+      "pilihan_jawaban": [
+        "A. Promosi besar-besaran tanpa perhitungan biaya",
+        "B. Perhitungan HPP yang akurat",
+        "C. Menjual dengan harga serendah mungkin",
+        "D. Mengabaikan evaluasi usaha",
+        "E. Menjual tanpa mempertimbangkan target konsumen"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 11,
+      "teks_pertanyaan": "Pasar yang menggunakan sistem pelayanan mandiri (self-service), harga tetap, dan fasilitas modern disebut...",
+      "pilihan_jawaban": [
+        "A. Pasar Tradisional",
+        "B. Pasar Lokal",
+        "C. Pasar Modern",
+        "D. Pasar Global",
+        "E. Pasar Kaget"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 12,
+      "teks_pertanyaan": "Sistem harga yang ditentukan melalui tawar-menawar antara penjual dan pembeli merupakan ciri khas dari...",
+      "pilihan_jawaban": [
+        "A. Pasar Tradisional",
+        "B. Pasar Modern",
+        "C. Pasar Global",
+        "D. Bursa saham dunia",
+        "E. E-commerce lintas negara"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 13,
+      "teks_pertanyaan": "Contoh pasar yang mencakup transaksi jual beli antarnegara, seperti Alibaba dan Amazon, termasuk kategori...",
+      "pilihan_jawaban": [
+        "A. Pasar Tradisional",
+        "B. Pasar Lokal",
+        "C. Pasar Modern",
+        "D. Pasar Global",
+        "E. Pasar Desa"
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 14,
+      "teks_pertanyaan": "Ciri interaksi penjual-pembeli yang langsung, akrab, dan sering disertai hubungan sosial/kekerabatan paling menonjol terdapat pada...",
+      "pilihan_jawaban": [
+        "A. Pasar Modern",
+        "B. Pasar Global",
+        "C. Pasar Lokal",
+        "D. Bursa saham dunia",
+        "E. Platform digital internasional"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 15,
+      "teks_pertanyaan": "Sistem pembayaran berupa transfer bank internasional, mata uang asing, dan sistem pembayaran digital global umumnya digunakan pada...",
+      "pilihan_jawaban": [
+        "A. Pasar Tradisional",
+        "B. Pasar Lokal",
+        "C. Pasar Modern",
+        "D. Pasar Global",
+        "E. Pasar oleh-oleh khas daerah"
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 16,
+      "teks_pertanyaan": "Budidaya unggas merupakan usaha budidaya yang ditujukan untuk menghasilkan...",
+      "pilihan_jawaban": [
+        "A. Susu dan wol",
+        "B. Daging dan telur",
+        "C. Kulit dan bulu saja",
+        "D. Madu dan lilin",
+        "E. Pupuk kompos saja"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 17,
+      "teks_pertanyaan": "Berikut yang BUKAN merupakan alasan telur menjadi komoditas unggulan di bidang peternakan adalah...",
+      "pilihan_jawaban": [
+        "A. Kandungan gizi dan protein tinggi",
+        "B. Harga terjangkau",
+        "C. Banyak dikonsumsi masyarakat",
+        "D. Permintaan selalu meningkat",
+        "E. Proses produksinya membutuhkan modal sangat besar dan berisiko tinggi"
+      ],
+      "kunci_jawaban": "E"
+    },
+    {
+      "id_soal": 18,
+      "teks_pertanyaan": "Manfaat kotoran unggas petelur dalam usaha budidaya adalah dapat dimanfaatkan sebagai...",
+      "pilihan_jawaban": [
+        "A. Pupuk berupa biogas",
+        "B. Bahan pakan ternak lain",
+        "C. Bahan baku tekstil",
+        "D. Obat-obatan",
+        "E. Bahan bangunan"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 19,
+      "teks_pertanyaan": "Kelompok hewan yang termasuk unggas petelur memiliki ciri-ciri berikut, kecuali...",
+      "pilihan_jawaban": [
+        "A. Bersayap",
+        "B. Berbulu",
+        "C. Berkaki",
+        "D. Memiliki paruh",
+        "E. Memiliki gigi"
+      ],
+      "kunci_jawaban": "E"
+    },
+    {
+      "id_soal": 20,
+      "teks_pertanyaan": "Ayam petelur yang berbulu putih, berjengger merah, bertubuh ramping, dan mampu bertelur lebih dari 260 butir per tahun adalah jenis ayam petelur...",
+      "pilihan_jawaban": [
+        "A. Petelur medium (coklat)",
+        "B. Ayam dwiguna",
+        "C. Petelur ringan (white leghorn)",
+        "D. Ayam kampung",
+        "E. Ayam pedaging"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 21,
+      "teks_pertanyaan": "Perbedaan warna telur ayam (putih dan coklat) disebabkan oleh...",
+      "pilihan_jawaban": [
+        "A. Jenis pakan yang diberikan",
+        "B. Umur ayam saat bertelur",
+        "C. Perbedaan genetik/jenis ayam",
+        "D. Suhu kandang",
+        "E. Cara pemeliharaan"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 22,
+      "teks_pertanyaan": "Puyuh petelur yang memiliki corak warna coklat emas dan sering disebut \"puyuh golden\" adalah...",
+      "pilihan_jawaban": [
+        "A. Puyuh Lokal (Coturnix japonica)",
+        "B. Puyuh Lokal Jumbo jenis super",
+        "C. Puyuh Lokal Jumbo (Coturnix japonica autumn)",
+        "D. Puyuh liar",
+        "E. Puyuh hias"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 23,
+      "teks_pertanyaan": "Dibandingkan dengan bebek, itik, atau ayam, angsa memiliki ciri khas berupa...",
+      "pilihan_jawaban": [
+        "A. Badan lebih kecil dan bulu berwarna coklat",
+        "B. Leher lebih pendek",
+        "C. Badan lebih tinggi dan besar dengan leher lebih panjang",
+        "D. Tidak bisa bertelur",
+        "E. Ukuran telur lebih kecil dari telur ayam"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 24,
+      "teks_pertanyaan": "Jenis itik petelur yang memiliki produksi telur tertinggi, yaitu mencapai sekitar 330 butir per tahun, adalah...",
+      "pilihan_jawaban": [
+        "A. Itik Tegal",
+        "B. Itik Mojosari",
+        "C. Itik Alabio",
+        "D. Itik Khaki Campbell",
+        "E. Itik Magelang"
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 25,
+      "teks_pertanyaan": "Itik Mojosari memiliki ciri khas cara berjalan yang megal-megol karena...",
+      "pilihan_jawaban": [
+        "A. Bulunya sangat lebat",
+        "B. Badannya sangat besar",
+        "C. Kakinya lebih pendek dibandingkan itik tegal",
+        "D. Paruhnya panjang",
+        "E. Warna bulunya cerah"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 26,
+      "teks_pertanyaan": "Salah satu alasan usaha ayam petelur menjanjikan adalah karena panen (produksi telur) berlangsung harian, sehingga usaha memiliki...",
+      "pilihan_jawaban": [
+        "A. Modal yang sangat kecil",
+        "B. Arus kas yang relatif lancar",
+        "C. Risiko yang lebih tinggi dari ternak potong",
+        "D. Tidak memerlukan perizinan",
+        "E. Skala usaha yang tetap"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 27,
+      "teks_pertanyaan": "Berikut ini yang merupakan enam tahapan utama memulai usaha ayam petelur, kecuali...",
+      "pilihan_jawaban": [
+        "A. Riset pasar dan rencana bisnis",
+        "B. Modal dan anggaran",
+        "C. Lokasi dan kandang",
+        "D. Bibit ayam berkualitas",
+        "E. Ekspor telur ke luar negeri"
+      ],
+      "kunci_jawaban": "E"
+    },
+    {
+      "id_soal": 28,
+      "teks_pertanyaan": "Dana yang dialokasikan untuk lahan, pembangunan kandang, dan peralatan utama yang dipakai bertahun-tahun disebut...",
+      "pilihan_jawaban": [
+        "A. Modal kerja",
+        "B. Dana cadangan",
+        "C. Modal investasi (tetap)",
+        "D. Modal pinjaman",
+        "E. Modal sosial"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 29,
+      "teks_pertanyaan": "Dalam memilih lokasi kandang ayam petelur, hal yang perlu diperhatikan adalah...",
+      "pilihan_jawaban": [
+        "A. Berada di tengah permukiman padat penduduk",
+        "B. Jauh dari sumber air bersih",
+        "C. Jauh dari permukiman padat, akses jalan baik, dan dekat sumber air bersih",
+        "D. Tidak memerlukan sirkulasi udara",
+        "E. Tidak perlu area karantina"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 30,
+      "teks_pertanyaan": "Anak ayam yang baru menetas dan biasa dibeli sebagai bibit awal usaha disebut...",
+      "pilihan_jawaban": [
+        "A. Pullet",
+        "B. DOC (Day Old Chick)",
+        "C. Layer",
+        "D. Starter",
+        "E. Grower"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 31,
+      "teks_pertanyaan": "Jika ingin produksi telur lebih cepat tanpa perlu membesarkan ayam dari awal, sebaiknya peternak membeli...",
+      "pilihan_jawaban": [
+        "A. DOC",
+        "B. Pullet (ayam dara siap bertelur)",
+        "C. Ayam afkir",
+        "D. Telur tetas",
+        "E. Ayam pedaging"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 32,
+      "teks_pertanyaan": "Jenis pakan yang digunakan secara bertahap sesuai umur ayam, yaitu starter, grower, dan layer, bertujuan untuk...",
+      "pilihan_jawaban": [
+        "A. Mengurangi biaya produksi semata",
+        "B. Menjaga pertumbuhan ayam agar optimal sesuai fase pertumbuhannya",
+        "C. Mempercepat masa afkir ayam",
+        "D. Menggantikan kebutuhan vitamin",
+        "E. Mengurangi produksi telur"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 33,
+      "teks_pertanyaan": "Legalitas usaha ayam petelur yang diurus melalui sistem OSS (Online Single Submission) adalah...",
+      "pilihan_jawaban": [
+        "A. Sertifikat kesehatan hewan",
+        "B. Izin lingkungan",
+        "C. Nomor Induk Berusaha (NIB)",
+        "D. Pembukuan keuangan",
+        "E. Surat izin distribusi"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 34,
+      "teks_pertanyaan": "Dalam manajemen harian kandang, tindakan membatasi orang dan kendaraan luar masuk ke area kandang bertujuan untuk...",
+      "pilihan_jawaban": [
+        "A. Mempercepat panen telur",
+        "B. Mencegah penyebaran penyakit (biosecurity)",
+        "C. Menghemat biaya pakan",
+        "D. Mempermudah pencatatan produksi",
+        "E. Meningkatkan harga jual telur"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 35,
+      "teks_pertanyaan": "Salah satu tips sukses memulai usaha ayam petelur adalah...",
+      "pilihan_jawaban": [
+        "A. Langsung memulai dalam skala besar meski modal terbatas",
+        "B. Mengabaikan kualitas bibit demi menekan biaya",
+        "C. Membangun jaringan distribusi sejak sebelum ayam mulai berproduksi",
+        "D. Tidak perlu mencatat pengeluaran dan hasil produksi",
+        "E. Menunda perizinan usaha selama mungkin"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 36,
+      "teks_pertanyaan": "Apa yang membedakan makanan fungsional dari makanan biasa...",
+      "pilihan_jawaban": [
+        "A. Hanya memenuhi kebutuhan kalori harian",
+        "B. Memberi manfaat kesehatan tambahan berkat kandungan bioaktif",
+        "C. Harganya selalu lebih murah",
+        "D. Hanya dikonsumsi saat sakit",
+        "E. Hanya dijual di apotek"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 37,
+      "teks_pertanyaan": "Manakah yang termasuk contoh makanan fungsional beserta manfaatnya yang tepat...",
+      "pilihan_jawaban": [
+        "A. Yoghurt probiotik untuk kesehatan pencernaan",
+        "B. Granola untuk kesehatan kulit dan sendi",
+        "C. Minuman kolagen untuk kesehatan pencernaan",
+        "D. Susu nabati fortifikasi untuk imunitas",
+        "E. Snack rendah gula untuk kesehatan tulang"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 38,
+      "teks_pertanyaan": "Model penjualan berupa paket rutin bulanan untuk pelanggan setia disebut...",
+      "pilihan_jawaban": [
+        "A. Direct-to-Consumer",
+        "B. Kemitraan ritel dan kafe sehat",
+        "C. Langganan (subscription)",
+        "D. B2B / katering korporat",
+        "E. Kemitraan dengan lembaga pemerintah"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 39,
+      "teks_pertanyaan": "Program cicip gratis di pusat kebugaran dan komunitas sehat termasuk strategi pemasaran...",
+      "pilihan_jawaban": [
+        "A. Edukasi konten",
+        "B. Kemasan dan branding",
+        "C. Kolaborasi influencer",
+        "D. Sampling dan uji coba",
+        "E. Penjualan dari pintu ke pintu"
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 40,
+      "teks_pertanyaan": "Aspek legal yang berfungsi mendaftarkan produk untuk menjamin keamanan dan legalitas pangan olahan adalah...",
+      "pilihan_jawaban": [
+        "A. Izin edar BPOM",
+        "B. Sertifikasi halal",
+        "C. Standar HACCP/GMP",
+        "D. Uji klaim kesehatan",
+        "E. Hak paten produk"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 41,
+      "teks_pertanyaan": "Untuk mengatasi tantangan masa simpan produk segar/probiotik yang terbatas, solusi yang disarankan adalah...",
+      "pilihan_jawaban": [
+        "A. Menurunkan harga jual",
+        "B. Berinvestasi pada kemasan dan teknologi pengawetan alami seperti cold chain dan fermentasi terkontrol",
+        "C. Menambah bahan pengawet kimia",
+        "D. Menjual hanya melalui toko fisik",
+        "E. Mengurangi jumlah produksi hingga setengahnya"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 42,
+      "teks_pertanyaan": "Kutipan \"Biarkan makanan menjadi obatmu, dan obat menjadi makananmu\" dikemukakan oleh...",
+      "pilihan_jawaban": [
+        "A. Aristoteles",
+        "B. Hippocrates",
+        "C. Galen",
+        "D. Socrates",
+        "E. Plato"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 43,
+      "teks_pertanyaan": "Makanan fungsional adalah pangan yang...",
+      "pilihan_jawaban": [
+        "A. Hanya berfungsi untuk mengenyangkan",
+        "B. Hanya dikonsumsi saat sedang sakit",
+        "C. Selain bergizi, juga memberi manfaat tambahan bagi kesehatan",
+        "D. Dapat menggantikan obat sepenuhnya",
+        "E. Hanya berasal dari bahan impor"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 44,
+      "teks_pertanyaan": "Tempe, yogurt, kefir, dan kombucha termasuk kelompok makanan fungsional...",
+      "pilihan_jawaban": [
+        "A. Tinggi serat",
+        "B. Probiotik",
+        "C. Herbal",
+        "D. Rempah",
+        "E. Fortifikasi"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 45,
+      "teks_pertanyaan": "Berikut ini adalah alasan peluang usaha makanan fungsional besar, KECUALI...",
+      "pilihan_jawaban": [
+        "A. Kesadaran hidup sehat meningkat",
+        "B. Bahan lokal melimpah, murah, dan mudah dicari",
+        "C. Produk bermanfaat jelas bernilai jual premium",
+        "D. Produk dengan manfaat jelas bisa dijual dengan margin lebih baik",
+        "E. Bahan baku harus diimpor dan harganya mahal"
+      ],
+      "kunci_jawaban": "E"
+    },
+    {
+      "id_soal": 46,
+      "teks_pertanyaan": "Prinsip yang tepat dalam menentukan produk awal adalah...",
+      "pilihan_jawaban": [
+        "A. Menggabungkan banyak manfaat sekaligus dalam satu produk",
+        "B. Langsung meluncurkan 5-6 varian",
+        "C. Fokus pada manfaat, rasa tidak terlalu penting",
+        "D. Memilih satu manfaat utama yang mudah dipahami dan memulai dari 1-2 varian",
+        "E. Menggunakan bahan yang pasokannya tidak menentu"
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 47,
+      "teks_pertanyaan": "Izin produk rumahan berisiko rendah (PIRT) diterbitkan oleh...",
+      "pilihan_jawaban": [
+        "A. BPOM pusat",
+        "B. BPJPH",
+        "C. Dinas Kesehatan setempat",
+        "D. OSS",
+        "E. Kementerian Perdagangan"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 48,
+      "teks_pertanyaan": "Tujuan utama menawarkan paket langganan mingguan/bulanan adalah...",
+      "pilihan_jawaban": [
+        "A. Mendapatkan pemasukan yang stabil",
+        "B. Menurunkan kualitas produk",
+        "C. Menghindari pengurusan legalitas",
+        "D. Menghilangkan kebutuhan edukasi",
+        "E. Mengurangi jumlah pelanggan"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 49,
+      "teks_pertanyaan": "Hal yang harus dihindari dalam usaha makanan fungsional adalah...",
+      "pilihan_jawaban": [
+        "A. Membuat klaim sesuai bukti dan aturan",
+        "B. Menguji daya simpan dan kebersihan produksi",
+        "C. Mendokumentasikan resep dan takaran",
+        "D. Mengklaim produk \"menyembuhkan\" atau sebagai \"pengganti obat\"",
+        "E. Mendengarkan masukan pelanggan awal"
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 50,
+      "teks_pertanyaan": "Snack oat, granola, dan pasta umbi merupakan contoh makanan fungsional yang kaya akan...",
+      "pilihan_jawaban": [
+        "A. Probiotik",
+        "B. Serat",
+        "C. Kolagen",
+        "D. Lemak jenuh",
+        "E. Pengawet"
+      ],
+      "kunci_jawaban": "B"
+    }
+  ]
+}
