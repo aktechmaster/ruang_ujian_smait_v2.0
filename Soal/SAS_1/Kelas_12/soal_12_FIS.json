@@ -1,0 +1,490 @@
+{
+  "metadata": {
+    "mata_pelajaran": "Fisika",
+    "jenis_ujian": "SAS_1",
+    "jumlah_soal": 40,
+    "durasi_menit": 90
+  },
+  "bank_soal": [
+    {
+      "id_soal": 1,
+      "teks_pertanyaan": "Nama penemu Hukum Ohm adalah...",
+      "pilihan_jawaban": [
+        "A. Michael Faraday",
+        "B. Georg Simon Ohm",
+        "C. Alessandro Volta",
+        "D. James Watt",
+        "E. André-Marie Ampère"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 2,
+      "teks_pertanyaan": "Bunyi Hukum Ohm yang paling tepat adalah...",
+      "pilihan_jawaban": [
+        "A. Kuat arus listrik berbanding lurus dengan tegangan dan berbanding terbalik dengan hambatan",
+        "B. Kuat arus listrik berbanding terbalik dengan tegangan dan berbanding lurus dengan hambatan",
+        "C. Tegangan berbanding terbalik dengan kuat arus dan hambatan",
+        "D. Hambatan berbanding lurus dengan tegangan dan kuat arus",
+        "E. Kuat arus listrik selalu tetap walaupun tegangan berubah"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 3,
+      "teks_pertanyaan": "Hambatan listrik adalah...",
+      "pilihan_jawaban": [
+        "A. Kemampuan suatu bahan untuk mempercepat aliran arus listrik",
+        "B. Kemampuan suatu bahan untuk menghambat aliran arus listrik",
+        "C. Jumlah muatan listrik yang mengalir per satuan waktu",
+        "D. Beda potensial antara dua titik dalam rangkaian",
+        "E. Energi listrik yang digunakan per satuan waktu"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 4,
+      "teks_pertanyaan": "Satuan hambatan listrik dalam SI adalah...",
+      "pilihan_jawaban": [
+        "A. Ampere (A)",
+        "B. Volt (V)",
+        "C. Ohm (Ω)",
+        "D. Watt (W)",
+        "E. Coulomb (C)"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 5,
+      "teks_pertanyaan": "Bahan yang memiliki hambatan jenis sangat kecil sehingga mudah menghantarkan listrik disebut...",
+      "pilihan_jawaban": [
+        "A. Isolator",
+        "B. Konduktor",
+        "C. Semikonduktor",
+        "D. Resistor",
+        "E. Kapasitor"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 6,
+      "teks_pertanyaan": "Bahan berikut yang termasuk isolator (penghambat listrik yang baik) adalah...",
+      "pilihan_jawaban": [
+        "A. Tembaga",
+        "B. Aluminium",
+        "C. Perak",
+        "D. Karet",
+        "E. Besi"
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 7,
+      "teks_pertanyaan": "Hambatan jenis (resistivitas) adalah...",
+      "pilihan_jawaban": [
+        "A. Hambatan total suatu kawat penghantar",
+        "B. Ukuran kemampuan suatu bahan untuk mengalirkan arus listrik",
+        "C. Perbandingan tegangan terhadap kuat arus",
+        "D. Hambatan yang bergantung pada panjang kawat saja",
+        "E. Kebalikan dari tegangan listrik"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 8,
+      "teks_pertanyaan": "Satuan hambatan jenis dalam SI adalah...",
+      "pilihan_jawaban": [
+        "A. Ω",
+        "B. Ω/m",
+        "C. Ω·m",
+        "D. Ω·m²",
+        "E. Ω/m²"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 9,
+      "teks_pertanyaan": "Superkonduktor adalah suatu bahan yang memiliki sifat...",
+      "pilihan_jawaban": [
+        "A. Hambatan listriknya sangat besar pada suhu rendah",
+        "B. Hambatan listriknya menjadi nol pada suhu di bawah suhu kritis",
+        "C. Hambatan listriknya bertambah ketika suhu diturunkan",
+        "D. Tidak dapat menghantarkan arus listrik sama sekali",
+        "E. Hanya dapat menghantarkan arus listrik pada suhu tinggi"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 10,
+      "teks_pertanyaan": "Sebuah resistor dengan hambatan 250 Ω dialiri arus listrik sebesar 0,8 A. Tegangan pada resistor tersebut adalah...",
+      "pilihan_jawaban": [
+        "A. 100 V",
+        "B. 150 V",
+        "C. 200 V",
+        "D. 250 V",
+        "E. 300 V"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 11,
+      "teks_pertanyaan": "Sebuah lampu memiliki hambatan 480 Ω dan dihubungkan pada tegangan 240 V. Kuat arus yang mengalir pada lampu adalah...",
+      "pilihan_jawaban": [
+        "A. 0,25 A",
+        "B. 0,5 A",
+        "C. 0,75 A",
+        "D. 1 A",
+        "E. 1,25 A"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 12,
+      "teks_pertanyaan": "Sebuah penghantar dialiri arus 1,5 A ketika diberi tegangan 180 V. Hambatan penghantar tersebut adalah...",
+      "pilihan_jawaban": [
+        "A. 90 Ω",
+        "B. 120 Ω",
+        "C. 150 Ω",
+        "D. 180 Ω",
+        "E. 270 Ω"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 13,
+      "teks_pertanyaan": "Sebuah resistor 600 Ω dialiri arus 0,4 A. Jika hambatan resistor diubah menjadi 1.200 Ω sedangkan tegangan tetap, maka kuat arus yang mengalir menjadi...",
+      "pilihan_jawaban": [
+        "A. 0,1 A",
+        "B. 0,2 A",
+        "C. 0,3 A",
+        "D. 0,4 A",
+        "E. 0,8 A"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 14,
+      "teks_pertanyaan": "Sebuah alat listrik memiliki hambatan 1.500 Ω dan dialiri arus 0,12 A. Tegangan yang diperlukan alat tersebut adalah...",
+      "pilihan_jawaban": [
+        "A. 120 V",
+        "B. 150 V",
+        "C. 180 V",
+        "D. 200 V",
+        "E. 240 V"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 15,
+      "teks_pertanyaan": "Sebuah kawat memiliki hambatan 8 Ω, panjang 4 m, dan luas penampang 2 × 10⁻⁶ m². Hambatan jenis kawat tersebut adalah...",
+      "pilihan_jawaban": [
+        "A. 1 × 10⁻⁶ Ω·m",
+        "B. 2 × 10⁻⁶ Ω·m",
+        "C. 4 × 10⁻⁶ Ω·m",
+        "D. 8 × 10⁻⁶ Ω·m",
+        "E. 16 × 10⁻⁶ Ω·m"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 16,
+      "teks_pertanyaan": "Sebuah kawat dengan hambatan jenis 2 × 10⁻⁸ Ω·m, panjang 10 m, dan luas penampang 4 × 10⁻⁶ m² memiliki hambatan sebesar...",
+      "pilihan_jawaban": [
+        "A. 5 × 10⁻² Ω",
+        "B. 5 × 10⁻³ Ω",
+        "C. 2 × 10⁻² Ω",
+        "D. 2 × 10⁻³ Ω",
+        "E. 8 × 10⁻² Ω"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 17,
+      "teks_pertanyaan": "Sebuah kawat memiliki hambatan 10 Ω, hambatan jenis 2 × 10⁻⁸ Ω·m, dan luas penampang 1 × 10⁻⁶ m². Panjang kawat tersebut adalah...",
+      "pilihan_jawaban": [
+        "A. 0,2 m",
+        "B. 0,5 m",
+        "C. 1 m",
+        "D. 2 m",
+        "E. 5 m"
+      ],
+      "kunci_jawaban": "E"
+    },
+    {
+      "id_soal": 18,
+      "teks_pertanyaan": "Kawat tembaga memiliki hambatan 4 Ω, hambatan jenis 1,7 × 10⁻⁸ Ω·m, dan luas penampang 1,7 × 10⁻⁶ m². Panjang kawat tembaga tersebut adalah...",
+      "pilihan_jawaban": [
+        "A. 100 m",
+        "B. 200 m",
+        "C. 300 m",
+        "D. 400 m",
+        "E. 500 m"
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 19,
+      "teks_pertanyaan": "Sebuah kawat nikrom memiliki hambatan 20 Ω dan luas penampang 2 × 10⁻⁶ m². Jika hambatan jenis nikrom 1 × 10⁻⁶ Ω·m, panjang kawat tersebut adalah...",
+      "pilihan_jawaban": [
+        "A. 10 m",
+        "B. 20 m",
+        "C. 30 m",
+        "D. 40 m",
+        "E. 50 m"
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 20,
+      "teks_pertanyaan": "Sebuah kawat dengan hambatan jenis 4 × 10⁻⁸ Ω·m dan luas penampang 2 × 10⁻⁶ m² memiliki hambatan 8 Ω. Panjang kawat tersebut adalah...",
+      "pilihan_jawaban": [
+        "A. 0,1 m",
+        "B. 0,2 m",
+        "C. 0,4 m",
+        "D. 0,8 m",
+        "E. 1,6 m"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 21,
+      "teks_pertanyaan": "Kawat penghantar memiliki hambatan 5 Ω, hambatan jenis 5 × 10⁻⁷ Ω·m, dan luas penampang 5 × 10⁻⁶ m². Panjang kawat tersebut adalah...",
+      "pilihan_jawaban": [
+        "A. 0,5 m",
+        "B. 5 m",
+        "C. 50 m",
+        "D. 500 m",
+        "E. 5.000 m"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 22,
+      "teks_pertanyaan": "Kawat dengan hambatan 12 Ω, panjang 6 m, dan luas penampang 4 × 10⁻⁷ m² memiliki hambatan jenis...",
+      "pilihan_jawaban": [
+        "A. 2 × 10⁻⁷ Ω·m",
+        "B. 4 × 10⁻⁷ Ω·m",
+        "C. 6 × 10⁻⁷ Ω·m",
+        "D. 8 × 10⁻⁷ Ω·m",
+        "E. 12 × 10⁻⁷ Ω·m"
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 23,
+      "teks_pertanyaan": "Kawat penghantar memiliki hambatan 15 Ω, panjang 5 m, dan luas penampang 1 × 10⁻⁶ m². Hambatan jenis kawat tersebut adalah...",
+      "pilihan_jawaban": [
+        "A. 1 × 10⁻⁶ Ω·m",
+        "B. 2 × 10⁻⁶ Ω·m",
+        "C. 3 × 10⁻⁶ Ω·m",
+        "D. 4 × 10⁻⁶ Ω·m",
+        "E. 5 × 10⁻⁶ Ω·m"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 24,
+      "teks_pertanyaan": "Kawat penghantar memiliki hambatan 30 Ω, panjang 6 m, dan luas penampang 2 × 10⁻⁶ m². Hambatan jenis kawat tersebut adalah...",
+      "pilihan_jawaban": [
+        "A. 1 × 10⁻⁵ Ω·m",
+        "B. 2 × 10⁻⁵ Ω·m",
+        "C. 3 × 10⁻⁵ Ω·m",
+        "D. 4 × 10⁻⁵ Ω·m",
+        "E. 5 × 10⁻⁵ Ω·m"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 25,
+      "teks_pertanyaan": "Arah arus listrik konvensional adalah...",
+      "pilihan_jawaban": [
+        "A. Searah dengan arah gerak elektron",
+        "B. Berlawanan dengan arah gerak elektron, yaitu dari kutub positif ke kutub negatif",
+        "C. Dari kutub negatif ke kutub positif",
+        "D. Selalu berubah-ubah arah",
+        "E. Tegak lurus terhadap arah gerak electron"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 26,
+      "teks_pertanyaan": "Pernyataan yang benar tentang arah arus konvensional dan arah gerak elektron adalah...",
+      "pilihan_jawaban": [
+        "A. Keduanya selalu searah",
+        "B. Keduanya selalu berlawanan arah",
+        "C. Arah arus konvensional dari negatif ke positif, elektron dari positif ke negatif",
+        "D. Arah arus konvensional dan elektron tidak berhubungan",
+        "E. Elektron bergerak dari positif ke negative"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 27,
+      "teks_pertanyaan": "Sebuah penghantar dialiri muatan listrik sebesar 4.800 C selama 120 detik. Kuat arus listrik yang mengalir pada penghantar tersebut adalah...",
+      "pilihan_jawaban": [
+        "A. 20 A",
+        "B. 30 A",
+        "C. 40 A",
+        "D. 50 A",
+        "E. 60 A"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 28,
+      "teks_pertanyaan": "Sebuah rangkaian memiliki hambatan 3.600 Ω dan dihubungkan dengan sumber tegangan 720 V. Kuat arus yang mengalir pada rangkaian adalah...",
+      "pilihan_jawaban": [
+        "A. 0,1 A",
+        "B. 0,2 A",
+        "C. 0,3 A",
+        "D. 0,4 A",
+        "E. 0,5 A"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 29,
+      "teks_pertanyaan": "Sebuah alat listrik memiliki hambatan 12.000 Ω dan dihubungkan pada tegangan 960 V. Kuat arus yang mengalir pada alat tersebut adalah...",
+      "pilihan_jawaban": [
+        "A. 0,04 A",
+        "B. 0,08 A",
+        "C. 0,12 A",
+        "D. 0,16 A",
+        "E. 0,20 A"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 30,
+      "teks_pertanyaan": "Kuat arus listrik sebesar 0,5 A mengalir melalui suatu kawat selama 8 menit. Muatan listrik yang mengalir adalah...",
+      "pilihan_jawaban": [
+        "A. 120 C",
+        "B. 180 C",
+        "C. 240 C",
+        "D. 300 C",
+        "E. 360 C"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 31,
+      "teks_pertanyaan": "Arus listrik sebesar 25 A mengalir pada suatu penghantar selama 2 menit. Besar muatan listrik yang mengalir adalah...",
+      "pilihan_jawaban": [
+        "A. 1.500 C",
+        "B. 2.000 C",
+        "C. 2.500 C",
+        "D. 3.000 C",
+        "E. 3.500 C"
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 32,
+      "teks_pertanyaan": "Sebuah rangkaian memiliki hambatan 250 Ω dan dihubungkan pada tegangan 200 V selama 1 menit. Muatan listrik yang mengalir pada rangkaian adalah...",
+      "pilihan_jawaban": [
+        "A. 24 C",
+        "B. 36 C",
+        "C. 48 C",
+        "D. 60 C",
+        "E. 72 C"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 33,
+      "teks_pertanyaan": "Muatan listrik sebesar 900 C mengalir melalui suatu penghantar dengan kuat arus 3 A. Waktu yang diperlukan adalah...",
+      "pilihan_jawaban": [
+        "A. 100 s",
+        "B. 200 s",
+        "C. 300 s",
+        "D. 400 s",
+        "E. 500 s"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 34,
+      "teks_pertanyaan": "Muatan listrik sebesar 36.000 C mengalir melalui penghantar dengan kuat arus 60 A. Waktu yang diperlukan adalah...",
+      "pilihan_jawaban": [
+        "A. 5 menit",
+        "B. 10 menit",
+        "C. 15 menit",
+        "D. 20 menit",
+        "E. 25 menit"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 35,
+      "teks_pertanyaan": "Sebuah alat listrik memiliki hambatan 9.000 Ω dan dihubungkan pada tegangan 900 V. Jika muatan listrik yang mengalir sebesar 600 C, waktu yang diperlukan adalah...",
+      "pilihan_jawaban": [
+        "A. 1.000 s",
+        "B. 2.000 s",
+        "C. 3.000 s",
+        "D. 4.000 s",
+        "E. 6.000 s"
+      ],
+      "kunci_jawaban": "E"
+    },
+    {
+      "id_soal": 36,
+      "teks_pertanyaan": "Susunan kapasitor seri adalah susunan kapasitor yang...",
+      "pilihan_jawaban": [
+        "A. Disusun berjajar sehingga setiap kapasitor mendapat tegangan yang sama",
+        "B. Disusun berurutan sehingga muatan pada setiap kapasitor sama dan tegangan total terbagi",
+        "C. Disusun bercabang sehingga muatan total terbagi pada setiap cabang",
+        "D. Disusun sehingga kapasitansi totalnya merupakan jumlah dari semua kapasitor",
+        "E. Disusun sehingga tegangan total sama dengan tegangan masing-masing kapasitor"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 37,
+      "teks_pertanyaan": "Susunan kapasitor paralel adalah susunan kapasitor yang...",
+      "pilihan_jawaban": [
+        "A. Disusun berurutan sehingga muatan sama pada setiap kapasitor",
+        "B. Disusun bercabang sehingga setiap kapasitor mendapat tegangan yang sama dan muatan total terbagi",
+        "C. Disusun sehingga kapasitansi total lebih kecil dari kapasitansi terkecil",
+        "D. Disusun sehingga tegangan total merupakan jumlah tegangan masing-masing kapasitor",
+        "E. Disusun sehingga muatan total sama dengan muatan masing-masing kapasitor"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 38,
+      "teks_pertanyaan": "Arus listrik terjadi ketika...",
+      "pilihan_jawaban": [
+        "A. Muatan listrik diam di dalam penghantar",
+        "B. Muatan listrik bergerak melalui penghantar akibat adanya beda potensial",
+        "C. Penghantar diputus dari sumber tegangan",
+        "D. Muatan listrik tersimpan dalam kapasitor",
+        "E. Benda digosok sehingga bermuatan listrik"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 39,
+      "teks_pertanyaan": "Voltmeter adalah alat yang digunakan untuk mengukur...",
+      "pilihan_jawaban": [
+        "A. Kuat arus listrik",
+        "B. Beda potensial (tegangan) listrik",
+        "C. Hambatan listrik",
+        "D. Daya listrik",
+        "E. Muatan listrik"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 40,
+      "teks_pertanyaan": "Multimeter digital dapat digunakan untuk mengukur...",
+      "pilihan_jawaban": [
+        "A. Hanya tegangan listrik",
+        "B. Hanya kuat arus listrik",
+        "C. Hanya hambatan listrik",
+        "D. Tegangan, kuat arus, dan hambatan listrik",
+        "E. Hanya daya listrik"
+      ],
+      "kunci_jawaban": "D"
+    }
+  ]
+}
