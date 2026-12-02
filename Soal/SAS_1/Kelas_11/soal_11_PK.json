@@ -1,0 +1,610 @@
+{
+  "metadata": {
+    "mata_pelajaran": "Prakarya",
+    "jenis_ujian": "SAS_1",
+    "jumlah_soal": 50,
+    "durasi_menit": 90
+  },
+  "bank_soal": [
+    {
+      "id_soal": 1,
+      "teks_pertanyaan": "Kerajinan limbah bangun datar adalah produk kerajinan yang dibuat dari bahan sisa yang secara alami berbentuk...",
+      "pilihan_jawaban": [
+        "A. Bulat dan berongga",
+        "B. Pipih atau datar",
+        "C. Tiga dimensi dan tebal",
+        "D. Cair dan mudah menguap",
+        "E. Berbentuk bola"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 2,
+      "teks_pertanyaan": "Berikut ini yang termasuk contoh limbah berbentuk lingkaran adalah...",
+      "pilihan_jawaban": [
+        "A. Kain perca",
+        "B. Sisa potongan kertas",
+        "C. Tutup botol dan potongan CD bekas",
+        "D. Kardus bekas",
+        "E. Kemasan sachet"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 3,
+      "teks_pertanyaan": "Limbah berupa sisa potongan kain dari konveksi dan penjahitan termasuk dalam kelompok bahan...",
+      "pilihan_jawaban": [
+        "A. Kertas & Karton",
+        "B. Kain Perca",
+        "C. Plastik Lembaran",
+        "D. Kaca & Logam Datar",
+        "E. Kayu Lembaran"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 4,
+      "teks_pertanyaan": "Pecahan kaca aman, lempeng seng, dan tutup kaleng termasuk dalam kelompok bahan limbah...",
+      "pilihan_jawaban": [
+        "A. Kertas & Karton",
+        "B. Kain Perca",
+        "C. Plastik Lembaran",
+        "D. Kaca & Logam Datar",
+        "E. Kardus"
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 5,
+      "teks_pertanyaan": "Syarat produk kerajinan yang menyatakan bahwa produk harus memiliki fungsi nyata dan bermanfaat bagi penggunanya disebut...",
+      "pilihan_jawaban": [
+        "A. Kenyamanan (Comfortable)",
+        "B. Keluwesan (Flexibility)",
+        "C. Kegunaan (Utility)",
+        "D. Keamanan (Safety)",
+        "E. Keindahan (Aesthetic)"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 6,
+      "teks_pertanyaan": "Syarat produk kerajinan yang berkaitan dengan bebasnya produk dari sisi tajam limbah termasuk aspek...",
+      "pilihan_jawaban": [
+        "A. Kegunaan (Utility)",
+        "B. Keamanan (Safety)",
+        "C. Kenyamanan (Comfortable)",
+        "D. Keluwesan (Flexibility)",
+        "E. Keindahan (Aesthetic)"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 7,
+      "teks_pertanyaan": "Urutan tahap proses produksi kerajinan limbah yang benar adalah...",
+      "pilihan_jawaban": [
+        "A. Pembuatan – Perencanaan – Pengolahan Bahan – Finishing",
+        "B. Perencanaan – Pengolahan Bahan – Pembuatan – Finishing",
+        "C. Pengolahan Bahan – Perencanaan – Finishing – Pembuatan",
+        "D. Finishing – Pembuatan – Pengolahan Bahan – Perencanaan",
+        "E. Perencanaan – Pembuatan – Pengolahan Bahan – Finishing"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 8,
+      "teks_pertanyaan": "Kegiatan membersihkan, memilah, dan memotong limbah sesuai pola termasuk tahap...",
+      "pilihan_jawaban": [
+        "A. Perencanaan",
+        "B. Pengolahan Bahan",
+        "C. Pembuatan",
+        "D. Finishing",
+        "E. Promosi"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 9,
+      "teks_pertanyaan": "Produk kerajinan berupa tas yang dibuat dari anyaman sachet kopi atau deterjen adalah contoh pemanfaatan limbah...",
+      "pilihan_jawaban": [
+        "A. Kain Perca",
+        "B. Kertas Koran",
+        "C. Plastik Kemasan",
+        "D. Kaleng",
+        "E. Mika"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 10,
+      "teks_pertanyaan": "Dalam analisis SWOT usaha kerajinan limbah, “bahan baku murah/gratis dan ramah lingkungan” termasuk faktor...",
+      "pilihan_jawaban": [
+        "A. Strength (Kekuatan)",
+        "B. Weakness (Kelemahan)",
+        "C. Opportunity (Peluang)",
+        "D. Threat (Ancaman)",
+        "E. Bukan salah satu dari SWOT"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 11,
+      "teks_pertanyaan": "Persaingan dengan produk pabrikan murah dan citra “barang bekas” pada sebagian konsumen merupakan contoh dari...",
+      "pilihan_jawaban": [
+        "A. Strength",
+        "B. Weakness",
+        "C. Opportunity",
+        "D. Threat",
+        "E. Product"
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 12,
+      "teks_pertanyaan": "Tren gaya hidup ramah lingkungan (eco-friendly) dan dukungan program daur ulang termasuk faktor...",
+      "pilihan_jawaban": [
+        "A. Strength",
+        "B. Weakness",
+        "C. Opportunity",
+        "D. Threat",
+        "E. Price"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 13,
+      "teks_pertanyaan": "Dalam strategi pemasaran 4P, elemen yang berkaitan dengan konten storytelling proses daur ulang dan kolaborasi komunitas ramah lingkungan adalah...",
+      "pilihan_jawaban": [
+        "A. Product",
+        "B. Price",
+        "C. Place",
+        "D. Promotion",
+        "E. Process"
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 14,
+      "teks_pertanyaan": "Contoh produk kerajinan yang dibuat dari gulungan kertas koran yang dianyam dan dipernis adalah...",
+      "pilihan_jawaban": [
+        "A. Tas dari plastik kemasan",
+        "B. Dompet kain perca",
+        "C. Vas bunga koran",
+        "D. Bros & aksesori mika",
+        "E. Tempat pensil kaleng"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 15,
+      "teks_pertanyaan": "Dalam strategi pemasaran 4P, pemilihan pasar daring (marketplace, media sosial), bazar, dan galeri UMKM lokal sebagai saluran penjualan termasuk elemen...",
+      "pilihan_jawaban": [
+        "A. Product",
+        "B. Price",
+        "C. Place",
+        "D. Promotion",
+        "E. People"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 16,
+      "teks_pertanyaan": "Tiga pilar utama dalam wirausaha produk rekayasa sistem teknik adalah...",
+      "pilihan_jawaban": [
+        "A. Rekayasa, Kewirausahaan, Nilai Pasar",
+        "B. Produksi, Distribusi, Promosi",
+        "C. Modal, SDM, Teknologi",
+        "D. Riset, Desain, Produksi",
+        "E. Inovasi, Risiko, Kerja Sama"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 17,
+      "teks_pertanyaan": "Karakteristik wirausahawan rekayasa yang jeli melihat kebutuhan pasar yang belum terpenuhi disebut...",
+      "pilihan_jawaban": [
+        "A. Inovatif",
+        "B. Berorientasi Peluang",
+        "C. Berani Ambil Risiko",
+        "D. Disiplin & Konsisten",
+        "E. Mampu Bekerja Sama"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 18,
+      "teks_pertanyaan": "Robot, lengan otomatis, dan sistem gerak presisi termasuk contoh produk rekayasa sistem teknik berupa...",
+      "pilihan_jawaban": [
+        "A. Sistem IoT & Smart Device",
+        "B. Alat Otomasi Industri",
+        "C. Perangkat Mekatronika",
+        "D. Energi Terbarukan",
+        "E. Panel surya portable"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 19,
+      "teks_pertanyaan": "Tahap merintis usaha produk rekayasa yang berfokus pada mendesain solusi dan membuat prototipe adalah tahap...",
+      "pilihan_jawaban": [
+        "A. Identifikasi Masalah",
+        "B. Riset & Perancangan",
+        "C. Uji Coba Produk",
+        "D. Produksi",
+        "E. Pemasaran & Penjualan"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 20,
+      "teks_pertanyaan": "Rumus untuk menghitung titik impas (BEP) dalam satuan unit adalah...",
+      "pilihan_jawaban": [
+        "A. BEP = Biaya Tetap × Harga Jual",
+        "B. BEP = Biaya Variabel ÷ Biaya Tetap",
+        "C. BEP = Biaya Tetap ÷ (Harga Jual − Biaya Variabel per Unit)",
+        "D. BEP = Harga Jual − Biaya Operasional",
+        "E. BEP = Total Biaya ÷ Jumlah Unit Terjual"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 21,
+      "teks_pertanyaan": "Pembenihan ikan adalah rangkaian kegiatan budidaya yang bertujuan menghasilkan...",
+      "pilihan_jawaban": [
+        "A. Ikan konsumsi siap jual",
+        "B. Benih ikan dari pemijahan induk hingga siap tebar",
+        "C. Pakan alami untuk larva",
+        "D. Kolam budidaya baru",
+        "E. Induk ikan unggul"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 22,
+      "teks_pertanyaan": "Urutan siklus pembenihan yang benar adalah...",
+      "pilihan_jawaban": [
+        "A. Pemijahan – Induk matang gonad – Penetasan telur – Pemeliharaan larva – Benih siap tebar",
+        "B. Induk matang gonad – Pemijahan – Penetasan telur – Pemeliharaan larva – Benih siap tebar",
+        "C. Penetasan telur – Pemijahan – Induk matang gonad – Benih siap tebar – Pemeliharaan larva",
+        "D. Induk matang gonad – Penetasan telur – Pemijahan – Pemeliharaan larva – Benih siap tebar",
+        "E. Pemeliharaan larva – Induk matang gonad – Pemijahan – Penetasan telur – Benih siap tebar"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 23,
+      "teks_pertanyaan": "Manfaat pembenihan yang berkaitan dengan menjaga mutu genetik induk agar hasil ikan konsumsi optimal disebut...",
+      "pilihan_jawaban": [
+        "A. Ketersediaan Benih",
+        "B. Ketahanan Pangan",
+        "C. Nilai Ekonomi",
+        "D. Kualitas Genetik",
+        "E. Nilai Sosial"
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 24,
+      "teks_pertanyaan": "Parameter kualitas air ideal untuk pembenihan ikan meliputi suhu, pH, dan...",
+      "pilihan_jawaban": [
+        "A. Kekeruhan air",
+        "B. Oksigen terlarut (DO)",
+        "C. Warna air",
+        "D. Tekanan air",
+        "E. Kedalaman kolam"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 25,
+      "teks_pertanyaan": "Ciri induk betina yang matang gonad dan siap memijah adalah...",
+      "pilihan_jawaban": [
+        "A. Perut ramping dan keluar cairan sperma putih kental",
+        "B. Perut membesar dan lembek, alat kelamin kemerahan, telur terlihat jelas",
+        "C. Gerakan lambat dan tubuh kurus",
+        "D. Sisik mengelupas dan warna pucat",
+        "E. Sirip robek dan tubuh kaku"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 26,
+      "teks_pertanyaan": "Proses pemijahan yang menggunakan rangsangan hormon dan pembuahan dilakukan secara stripping oleh teknisi disebut...",
+      "pilihan_jawaban": [
+        "A. Pemijahan alami",
+        "B. Pemijahan buatan",
+        "C. Pemijahan liar",
+        "D. Pemijahan musiman",
+        "E. Pemijahan pasif"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 27,
+      "teks_pertanyaan": "Pemijahan alami yang menggunakan kakaban sebagai substrat penempelan telur umumnya diterapkan pada...",
+      "pilihan_jawaban": [
+        "A. Lele dan patin",
+        "B. Ikan mas, nila, dan gurame",
+        "C. Udang dan kepiting",
+        "D. Ikan hias saja",
+        "E. Belut dan sidat"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 28,
+      "teks_pertanyaan": "Setelah cadangan kuning telur (yolk sac) habis, larva ikan diberi pakan alami berupa...",
+      "pilihan_jawaban": [
+        "A. Pelet crumble",
+        "B. Naupli artemia/infusoria",
+        "C. Cacing tanah",
+        "D. Tepung ikan",
+        "E. Dedak halus"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 29,
+      "teks_pertanyaan": "Kegiatan pemisahan benih berdasarkan ukuran untuk mencegah kanibalisme dan menyeragamkan pertumbuhan disebut...",
+      "pilihan_jawaban": [
+        "A. Grading benih",
+        "B. Penyifonan",
+        "C. Sampling",
+        "D. Stripping",
+        "E. Aklimatisasi"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 30,
+      "teks_pertanyaan": "Jamur Saprolegnia yang muncul pada telur/larva lemah dapat dicegah dengan cara...",
+      "pilihan_jawaban": [
+        "A. Pemberian pakan buatan",
+        "B. Air bersih dan sirkulasi baik",
+        "C. Penambahan garam berlebih",
+        "D. Pemanasan air tinggi",
+        "E. Pengurangan aerasi"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 31,
+      "teks_pertanyaan": "Amonia tinggi dalam wadah pemeliharaan benih yang memicu stres dan penyakit dapat dicegah dengan...",
+      "pilihan_jawaban": [
+        "A. Penambahan pakan",
+        "B. Sifon rutin",
+        "C. Penurunan suhu air",
+        "D. Pemberian hormon",
+        "E. Penambahan induk baru"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 32,
+      "teks_pertanyaan": "Dalam tahap panen dan distribusi benih, benih dikemas menggunakan kantong plastik berisi...",
+      "pilihan_jawaban": [
+        "A. Air garam",
+        "B. Oksigen",
+        "C. Es batu",
+        "D. Pakan alami",
+        "E. Larutan antiseptik"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 33,
+      "teks_pertanyaan": "Komoditas ikan yang memiliki masa panen benih tercepat (18–25 hari) dan tahan kepadatan tinggi adalah...",
+      "pilihan_jawaban": [
+        "A. Ikan mas",
+        "B. Nila",
+        "C. Gurame",
+        "D. Lele",
+        "E. Patin"
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 34,
+      "teks_pertanyaan": "Berikut ini yang merupakan kunci sukses pembenihan ikan konsumsi, kecuali...",
+      "pilihan_jawaban": [
+        "A. Induk berkualitas dan terawat baik",
+        "B. Kualitas air terjaga sepanjang siklus",
+        "C. Pakan sesuai fase pertumbuhan",
+        "D. Sanitasi dan pengendalian penyakit",
+        "E. Penggunaan pakan tunggal sepanjang siklus"
+      ],
+      "kunci_jawaban": "E"
+    },
+    {
+      "id_soal": 35,
+      "teks_pertanyaan": "Frekuensi pemberian pakan pada tahap pendederan benih yang dianjurkan adalah...",
+      "pilihan_jawaban": [
+        "A. 1 kali/hari",
+        "B. 2 kali/hari",
+        "C. 3–5 kali/hari",
+        "D. 6–8 kali/hari",
+        "E. Hanya saat larva menetas"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 36,
+      "teks_pertanyaan": "Makanan khas daerah adalah...",
+      "pilihan_jawaban": [
+        "A. Makanan modern yang populer di kota besar",
+        "B. Makanan impor yang diadaptasi dengan bahan lokal",
+        "C. Makanan cepat saji yang dijual di seluruh Indonesia",
+        "D. Makanan tradisional yang identik dengan suatu wilayah dan diwariskan turun-temurun",
+        "E. Makanan khusus yang hanya disajikan di restoran mewah"
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 37,
+      "teks_pertanyaan": "Ciri makanan khas daerah yang ditunjukkan oleh bumbu dan rempah yang membedakan tiap daerah adalah...",
+      "pilihan_jawaban": [
+        "A. Bahan lokal",
+        "B. Cita rasa khas",
+        "C. Teknik tradisional",
+        "D. Nilai budaya",
+        "E. Warisan sejarah"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 38,
+      "teks_pertanyaan": "Tempe dari Jawa dibuat dari kedelai dengan teknik...",
+      "pilihan_jawaban": [
+        "A. Fermentasi dengan ragi tempe",
+        "B. Pengasapan",
+        "C. Pemanggangan",
+        "D. Pengasinan",
+        "E. Perebusan dengan santan"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 39,
+      "teks_pertanyaan": "Bahan utama gudeg dari Yogyakarta adalah...",
+      "pilihan_jawaban": [
+        "A. Sagu",
+        "B. Ketan",
+        "C. Nangka muda",
+        "D. Kedelai",
+        "E. Daun singkong"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 40,
+      "teks_pertanyaan": "Papeda yang dibuat dari sagu dan diseduh air panas hingga mengental berasal dari...",
+      "pilihan_jawaban": [
+        "A. Jawa",
+        "B. Sumatera Barat",
+        "C. Bali",
+        "D. Sulawesi Selatan",
+        "E. Maluku dan Papua"
+      ],
+      "kunci_jawaban": "E"
+    },
+    {
+      "id_soal": 41,
+      "teks_pertanyaan": "Saus kacang pada gado-gado khas Betawi dibuat dengan cara...",
+      "pilihan_jawaban": [
+        "A. Diblender halus",
+        "B. Diulek",
+        "C. Dikukus",
+        "D. Difermentasi",
+        "E. Dipanggang"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 42,
+      "teks_pertanyaan": "Dodol Garut dibuat dari bahan utama...",
+      "pilihan_jawaban": [
+        "A. Kedelai, santan, dan garam",
+        "B. Sagu, kelapa, dan gula",
+        "C. Ubi, santan, dan gula",
+        "D. Ketan, santan, dan gula",
+        "E. Beras, susu, dan gula"
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 43,
+      "teks_pertanyaan": "Teknik memasak daging sapi dengan santan dalam waktu lama hingga kering, seperti pada rendang, disebut...",
+      "pilihan_jawaban": [
+        "A. Merendang",
+        "B. Memanggang",
+        "C. Mengukus",
+        "D. Mengasap",
+        "E. Menyeduh"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 44,
+      "teks_pertanyaan": "Pempek khas Palembang dibuat dari...",
+      "pilihan_jawaban": [
+        "A. Daging ayam dan tepung beras",
+        "B. Udang dan tepung terigu",
+        "C. Ikan tenggiri dan sagu",
+        "D. Ikan teri dan singkong",
+        "E. Daging sapi dan sagu"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 45,
+      "teks_pertanyaan": "Sate Madura diolah dengan cara...",
+      "pilihan_jawaban": [
+        "A. Direbus lalu digoreng",
+        "B. Dikukus dengan daun pisang",
+        "C. Difermentasi selama beberapa hari",
+        "D. Dimasak lama dengan santan hingga kering",
+        "E. Ditusuk, dibakar, lalu disajikan dengan bumbu kacang"
+      ],
+      "kunci_jawaban": "E"
+    },
+    {
+      "id_soal": 46,
+      "teks_pertanyaan": "Bahan yang memberi ciri khas pada rawon dari Jawa Timur adalah...",
+      "pilihan_jawaban": [
+        "A. Santan",
+        "B. Kluwek",
+        "C. Kacang tanah",
+        "D. Susu",
+        "E. Getah pepaya"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 47,
+      "teks_pertanyaan": "Coto Makassar yang berisi jeroan dan daging sapi dengan kacang tanah sangrai halus biasanya disantap dengan...",
+      "pilihan_jawaban": [
+        "A. Nasi putih dan emping",
+        "B. Lontong dan acar",
+        "C. Tauge dan sambal",
+        "D. Tomat dan emping",
+        "E. Ketupat"
+      ],
+      "kunci_jawaban": "E"
+    },
+    {
+      "id_soal": 48,
+      "teks_pertanyaan": "Berikut ini yang BUKAN termasuk contoh makanan hasil fermentasi adalah...",
+      "pilihan_jawaban": [
+        "A. Tempe",
+        "B. Tape",
+        "C. Rendang",
+        "D. Terasi",
+        "E. Semuanya hasil fermentasi"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 49,
+      "teks_pertanyaan": "Berikut ini yang BUKAN merupakan cara melestarikan makanan khas daerah adalah...",
+      "pilihan_jawaban": [
+        "A. Mendokumentasikan resep dan sejarahnya",
+        "B. Mengajarkan kepada generasi muda",
+        "C. Mendukung UMKM kuliner daerah",
+        "D. Mengganti seluruh bahan lokal dengan bahan impor",
+        "E. Mengenalkan lewat festival dan wisata kuliner"
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 50,
+      "teks_pertanyaan": "Melestarikan kuliner daerah memiliki manfaat berupa...",
+      "pilihan_jawaban": [
+        "A. Mengurangi keragaman budaya",
+        "B. Meningkatkan impor bahan pangan",
+        "C. Menghilangkan teknik masak tradisional",
+        "D. Mengurangi peran UMKM",
+        "E. Menjaga budaya sekaligus menggerakkan ekonomi lokal"
+      ],
+      "kunci_jawaban": "E"
+    }
+  ]
+}
