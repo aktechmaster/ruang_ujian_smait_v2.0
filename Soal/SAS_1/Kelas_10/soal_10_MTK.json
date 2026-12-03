@@ -1,488 +1,488 @@
 {
   "metadata": {
     "mata_pelajaran": "Matematika",
-    "jenis_ujian": "SAS_1",
+    "jenis_ujian": "ASAS_GANJIL",
     "jumlah_soal": 40,
-    "durasi_menit": 90
+    "durasi_menit": 60
   },
   "bank_soal": [
     {
       "id_soal": 1,
       "teks_pertanyaan": "Perbedaan utama antara barisan aritmetika dan barisan geometri terletak pada...",
       "pilihan_jawaban": [
-        "A. Banyaknya suku",
-        "B. Pola perubahan antar suku (beda tetap atau rasio tetap)",
-        "C. Nilai suku pertama",
-        "D. Arah barisan (naik/turun)",
-        "E. Jenis bilangan (bulat/pecahan)"
+        "a. Banyaknya suku",
+        "b. Pola perubahan antar suku (beda tetap atau rasio tetap)",
+        "c. Nilai suku pertama",
+        "d. Arah barisan (naik/turun)",
+        "e. Jenis bilangan (bulat/pecahan)"
       ],
       "kunci_jawaban": "B"
     },
     {
       "id_soal": 2,
-      "teks_pertanyaan": "Barisan 2, 6, 18, 54, ... merupakan barisan...",
+      "teks_pertanyaan": "Barisan $2, 6, 18, 54, \\dots$ merupakan barisan...",
       "pilihan_jawaban": [
-        "A. Aritmetika dengan b = 4",
-        "B. Geometri dengan r = 3",
-        "C. Aritmetika dengan b = 3",
-        "D. Geometri dengan r = 4",
-        "E. Bukan aritmetika maupun geometri"
+        "a. Aritmetika dengan $b = 4$",
+        "b. Geometri dengan $r = 3$",
+        "c. Aritmetika dengan $b = 3$",
+        "d. Geometri dengan $r = 4$",
+        "e. Bukan aritmetika maupun geometri"
       ],
       "kunci_jawaban": "B"
     },
     {
       "id_soal": 3,
-      "teks_pertanyaan": "Barisan 5, 9, 13, 17, ... merupakan barisan...",
+      "teks_pertanyaan": "Barisan $5, 9, 13, 17, \\dots$ merupakan barisan...",
       "pilihan_jawaban": [
-        "A. Geometri dengan r = 4",
-        "B. Aritmetika dengan b = 4",
-        "C. Geometri dengan r = 9/5",
-        "D. Aritmetika dengan b = 5",
-        "E. Bukan aritmetika maupun geometri"
+        "a. Geometri dengan $r = 4$",
+        "b. Aritmetika dengan $b = 4$",
+        "c. Geometri dengan $r = \\frac{9}{5}$",
+        "d. Aritmetika dengan $b = 5$",
+        "e. Bukan aritmetika maupun geometri"
       ],
       "kunci_jawaban": "B"
     },
     {
       "id_soal": 4,
-      "teks_pertanyaan": "Diketahui dua barisan:<br>(i) 4, 12, 36, 108, ...<br>(ii) 4, 12, 20, 28, ...<br>Pernyataan yang benar adalah...",
+      "teks_pertanyaan": "Diketahui dua barisan:\n(i) $4, 12, 36, 108, \\dots$\n(ii) $4, 12, 20, 28, \\dots$\nPernyataan yang benar adalah...",
       "pilihan_jawaban": [
-        "A. (i) aritmetika, (ii) geometri",
-        "B. (i) geometri, (ii) aritmetika",
-        "C. Keduanya aritmetika",
-        "D. Keduanya geometri",
-        "E. Bukan aritmetika maupun geometri"
+        "a. (i) aritmetika, (ii) geometri",
+        "b. (i) geometri, (ii) aritmetika",
+        "c. Keduanya aritmetika",
+        "d. Keduanya geometri",
+        "e. Bukan aritmetika maupun geometri"
       ],
       "kunci_jawaban": "B"
     },
     {
       "id_soal": 5,
-      "teks_pertanyaan": "Sebuah barisan memiliki sifat: U2 − U1 = U3 − U2 = U4 − U3. Barisan tersebut adalah...",
+      "teks_pertanyaan": "Sebuah barisan memiliki sifat: $U_2 - U_1 = U_3 - U_2 = U_4 - U_3$. Barisan tersebut adalah...",
       "pilihan_jawaban": [
-        "A. Geometri",
-        "B. Aritmetika",
-        "C. Bukan keduanya",
-        "D. Geometri tak hingga",
-        "E. Aritmatika bertingkat"
+        "a. Geometri",
+        "b. Aritmetika",
+        "c. Bukan keduanya",
+        "d. Geometri tak hingga",
+        "e. Aritmetika bertingkat"
       ],
       "kunci_jawaban": "B"
     },
     {
       "id_soal": 6,
-      "teks_pertanyaan": "Sebuah barisan memiliki sifat: U2/U1 = U3/U2 = U4/U3. Barisan tersebut adalah...",
+      "teks_pertanyaan": "Sebuah barisan memiliki sifat: $\\frac{U_2}{U_1} = \\frac{U_3}{U_2} = \\frac{U_4}{U_3}$. Barisan tersebut adalah...",
       "pilihan_jawaban": [
-        "A. Aritmetika",
-        "B. Geometri",
-        "C. Bukan keduanya",
-        "D. Aritmetika bertingkat",
-        "E. Geometri tak hingga"
+        "a. Aritmetika",
+        "b. Geometri",
+        "c. Bukan keduanya",
+        "d. Aritmetika bertingkat",
+        "e. Geometri tak hingga"
       ],
       "kunci_jawaban": "B"
     },
     {
       "id_soal": 7,
-      "teks_pertanyaan": "Diketahui barisan aritmetika: 3, 7, 11, 15, ...<br>Beda (b) dari barisan tersebut adalah...",
+      "teks_pertanyaan": "Diketahui barisan aritmetika: $3, 7, 11, 15, \\dots$\nBeda ($b$) dari barisan tersebut adalah...",
       "pilihan_jawaban": [
-        "A. 3",
-        "B. 4",
-        "C. 5",
-        "D. 7",
-        "E. 9"
+        "a. $3$",
+        "b. $4$",
+        "c. $5$",
+        "d. $7$",
+        "e. $9$"
       ],
       "kunci_jawaban": "B"
     },
     {
       "id_soal": 8,
-      "teks_pertanyaan": "Rumus beda (b) pada barisan aritmetika adalah...",
+      "teks_pertanyaan": "Rumus beda ($b$) pada barisan aritmetika adalah...",
       "pilihan_jawaban": [
-        "A. b = Un+1 × Un",
-        "B. b = Un+1 / Un",
-        "C. b = Un+1 − Un",
-        "D. b = Un − Un+1",
-        "E. b = Un+1 + Un"
+        "a. $b = U_{n+1} \\times U_n$",
+        "b. $b = \\frac{U_{n+1}}{U_n}$",
+        "c. $b = U_{n+1} - U_n$",
+        "d. $b = U_n - U_{n+1}$",
+        "e. $b = U_{n+1} + U_n$"
       ],
       "kunci_jawaban": "C"
     },
     {
       "id_soal": 9,
-      "teks_pertanyaan": "Rumus rasio (r) pada barisan geometri adalah...",
+      "teks_pertanyaan": "Rumus rasio ($r$) pada barisan geometri adalah...",
       "pilihan_jawaban": [
-        "A. r = Un+1 − Un",
-        "B. r = Un+1 / Un",
-        "C. r = Un+1 + Un",
-        "D. r = Un / Un+1",
-        "E. r = Un+1 × Un"
+        "a. $r = U_{n+1} - U_n$",
+        "b. $r = \\frac{U_{n+1}}{U_n}$",
+        "c. $r = U_{n+1} + U_n$",
+        "d. $r = \\frac{U_n}{U_{n+1}}$",
+        "e. $r = U_{n+1} \\times U_n$"
       ],
       "kunci_jawaban": "B"
     },
     {
       "id_soal": 10,
-      "teks_pertanyaan": "Diketahui barisan aritmetika: 4, 10, 16, 22, ...<br>Beda barisan tersebut adalah...",
+      "teks_pertanyaan": "Diketahui barisan aritmetika: $4, 10, 16, 22, \\dots$\nBeda barisan tersebut adalah...",
       "pilihan_jawaban": [
-        "A. 4",
-        "B. 5",
-        "C. 6",
-        "D. 7",
-        "E. 8"
+        "a. $4$",
+        "b. $5$",
+        "c. $6$",
+        "d. $7$",
+        "e. $8$"
       ],
       "kunci_jawaban": "C"
     },
     {
       "id_soal": 11,
-      "teks_pertanyaan": "Diketahui barisan aritmetika: 20, 15, 10, 5, ...<br>Beda barisan tersebut adalah...",
+      "teks_pertanyaan": "Diketahui barisan aritmetika: $20, 15, 10, 5, \\dots$\nBeda barisan tersebut adalah...",
       "pilihan_jawaban": [
-        "A. 5",
-        "B. −5",
-        "C. 10",
-        "D. −10",
-        "E. 15"
+        "a. $5$",
+        "b. $-5$",
+        "c. $10$",
+        "d. $-10$",
+        "e. $15$"
       ],
       "kunci_jawaban": "B"
     },
     {
       "id_soal": 12,
-      "teks_pertanyaan": "Diketahui barisan geometri: 64, 32, 16, 8, ...<br>Rasio barisan tersebut adalah...",
+      "teks_pertanyaan": "Diketahui barisan geometri: $64, 32, 16, 8, \\dots$\nRasio barisan tersebut adalah...",
       "pilihan_jawaban": [
-        "A. 2",
-        "B. −2",
-        "C. 1/2",
-        "D. −1/2",
-        "E. 1/4"
+        "a. $2$",
+        "b. $-2$",
+        "c. $\\frac{1}{2}$",
+        "d. $-\\frac{1}{2}$",
+        "e. $\\frac{1}{4}$"
       ],
       "kunci_jawaban": "C"
     },
     {
       "id_soal": 13,
-      "teks_pertanyaan": "Diketahui barisan aritmetika dengan U3 = 11 dan U7 = 27. Beda barisan tersebut adalah...",
+      "teks_pertanyaan": "Diketahui barisan aritmetika dengan $U_3 = 11$ dan $U_7 = 27$. Beda barisan tersebut adalah...",
       "pilihan_jawaban": [
-        "A. 3",
-        "B. 4",
-        "C. 5",
-        "D. 6",
-        "E. 7"
+        "a. $3$",
+        "b. $4$",
+        "c. $5$",
+        "d. $6$",
+        "e. $7$"
       ],
       "kunci_jawaban": "B"
     },
     {
       "id_soal": 14,
-      "teks_pertanyaan": "Diketahui barisan aritmetika dengan U4 = 17 dan U9 = 37. Beda barisan tersebut adalah...",
+      "teks_pertanyaan": "Diketahui barisan aritmetika dengan $U_4 = 17$ dan $U_9 = 37$. Beda barisan tersebut adalah...",
       "pilihan_jawaban": [
-        "A. 2",
-        "B. 3",
-        "C. 4",
-        "D. 5",
-        "E. 6"
+        "a. $2$",
+        "b. $3$",
+        "c. $4$",
+        "d. $5$",
+        "e. $6$"
       ],
       "kunci_jawaban": "C"
     },
     {
       "id_soal": 15,
-      "teks_pertanyaan": "Diketahui barisan geometri dengan U2 = 6 dan U5 = 48. Rasio barisan tersebut adalah...",
+      "teks_pertanyaan": "Diketahui barisan geometri dengan $U_2 = 6$ dan $U_5 = 48$. Rasio barisan tersebut adalah...",
       "pilihan_jawaban": [
-        "A. 1",
-        "B. 2",
-        "C. 3",
-        "D. 4",
-        "E. 5"
+        "a. $1$",
+        "b. $2$",
+        "c. $3$",
+        "d. $4$",
+        "e. $5$"
       ],
       "kunci_jawaban": "B"
     },
     {
       "id_soal": 16,
-      "teks_pertanyaan": "Diketahui barisan geometri dengan U3 = 12 dan U6 = 96. Rasio barisan tersebut adalah...",
+      "teks_pertanyaan": "Diketahui barisan geometri dengan $U_3 = 12$ dan $U_6 = 96$. Rasio barisan tersebut adalah...",
       "pilihan_jawaban": [
-        "A. 1",
-        "B. 2",
-        "C. 3",
-        "D. 4",
-        "E. 5"
+        "a. $1$",
+        "b. $2$",
+        "c. $3$",
+        "d. $4$",
+        "e. $5$"
       ],
       "kunci_jawaban": "B"
     },
     {
       "id_soal": 17,
-      "teks_pertanyaan": "Diketahui barisan aritmetika: 125, 138, 151, 164, ...<br>Suku ke-25 barisan tersebut adalah...",
+      "teks_pertanyaan": "Diketahui barisan aritmetika: $125, 138, 151, 164, \\dots$\nSuku ke-$25$ barisan tersebut adalah...",
       "pilihan_jawaban": [
-        "A. 427",
-        "B. 437",
-        "C. 447",
-        "D. 457",
-        "E. 467"
+        "a. $427$",
+        "b. $437$",
+        "c. $447$",
+        "d. $457$",
+        "e. $467$"
       ],
       "kunci_jawaban": "B"
     },
     {
       "id_soal": 18,
-      "teks_pertanyaan": "Diketahui deret geometri: 3 + 15 + 75 + 375 + ...<br>Jumlah 6 suku pertama deret tersebut adalah...",
+      "teks_pertanyaan": "Diketahui deret geometri: $3 + 15 + 75 + 375 + \\dots$\nJumlah $6$ suku pertama deret tersebut adalah...",
       "pilihan_jawaban": [
-        "A. 11.715",
-        "B. 11.718",
-        "C. 11.721",
-        "D. 11.724",
-        "E. 11.727"
+        "a. $11.715$",
+        "b. $11.718$",
+        "c. $11.721$",
+        "d. $11.724$",
+        "e. $11.727$"
       ],
       "kunci_jawaban": "B"
     },
     {
       "id_soal": 19,
-      "teks_pertanyaan": "Diketahui barisan aritmetika: 250, 265, 280, 295, ...<br>Suku ke-30 barisan tersebut adalah...",
+      "teks_pertanyaan": "Diketahui barisan aritmetika: $250, 265, 280, 295, \\dots$\nSuku ke-$30$ barisan tersebut adalah...",
       "pilihan_jawaban": [
-        "A. 655",
-        "B. 665",
-        "C. 675",
-        "D. 685",
-        "E. 695"
+        "a. $655$",
+        "b. $665$",
+        "c. $675$",
+        "d. $685$",
+        "e. $695$"
       ],
       "kunci_jawaban": "D"
     },
     {
       "id_soal": 20,
-      "teks_pertanyaan": "Suku ke-20 barisan aritmetika dengan suku pertama 175 dan beda 12 adalah...",
+      "teks_pertanyaan": "Suku ke-$20$ barisan aritmetika dengan suku pertama $175$ dan beda $12$ adalah...",
       "pilihan_jawaban": [
-        "A. 383",
-        "B. 393",
-        "C. 403",
-        "D. 413",
-        "E. 423"
+        "a. $383$",
+        "b. $393$",
+        "c. $403$",
+        "d. $413$",
+        "e. $423$"
       ],
       "kunci_jawaban": "C"
     },
     {
       "id_soal": 21,
-      "teks_pertanyaan": "Jumlah 4 suku pertama deret geometri 6 + 18 + 54 + ... adalah...",
+      "teks_pertanyaan": "Jumlah $4$ suku pertama deret geometri $6 + 18 + 54 + \\dots$ adalah...",
       "pilihan_jawaban": [
-        "A. 220",
-        "B. 240",
-        "C. 260",
-        "D. 280",
-        "E. 300"
+        "a. $220$",
+        "b. $240$",
+        "c. $260$",
+        "d. $280$",
+        "e. $300$"
       ],
       "kunci_jawaban": "B"
     },
     {
       "id_soal": 22,
-      "teks_pertanyaan": "Jumlah 7 suku pertama deret geometri 4 + 12 + 36 + ... adalah...",
+      "teks_pertanyaan": "Jumlah $7$ suku pertama deret geometri $4 + 12 + 36 + \\dots$ adalah...",
       "pilihan_jawaban": [
-        "A. 4.272",
-        "B. 4.372",
-        "C. 4.472",
-        "D. 4.572",
-        "E. 4.672"
+        "a. $4.272$",
+        "b. $4.372$",
+        "c. $4.472$",
+        "d. $4.572$",
+        "e. $4.672$"
       ],
       "kunci_jawaban": "B"
     },
     {
       "id_soal": 23,
-      "teks_pertanyaan": "Nilai dari 3⁴ × 3² adalah...",
+      "teks_pertanyaan": "Nilai dari $3^4 \\times 3^2$ adalah...",
       "pilihan_jawaban": [
-        "A. 3⁶",
-        "B. 3⁸",
-        "C. 6⁶",
-        "D. 9⁶",
-        "E. 3²"
+        "a. $3^6$",
+        "b. $3^8$",
+        "c. $6^6$",
+        "d. $9^6$",
+        "e. $3^2$"
       ],
       "kunci_jawaban": "A"
     },
     {
       "id_soal": 24,
-      "teks_pertanyaan": "Nilai dari 5⁷ ÷ 5⁴ adalah...",
+      "teks_pertanyaan": "Nilai dari $5^7 \\div 5^4$ adalah...",
       "pilihan_jawaban": [
-        "A. 5³",
-        "B. 5¹¹",
-        "C. 25³",
-        "D. 5²⁸",
-        "E. 1³"
+        "a. $5^3$",
+        "b. $5^{11}$",
+        "c. $25^3$",
+        "d. $5^{28}$",
+        "e. $1^3$"
       ],
       "kunci_jawaban": "A"
     },
     {
       "id_soal": 25,
-      "teks_pertanyaan": "Nilai dari ²log 32 + ²log 4 adalah...",
+      "teks_pertanyaan": "Nilai dari ${}^2\\log 32 + {}^2\\log 4$ adalah...",
       "pilihan_jawaban": [
-        "A. 5",
-        "B. 6",
-        "C. 7",
-        "D. 8",
-        "E. 9"
+        "a. $5$",
+        "b. $6$",
+        "c. $7$",
+        "d. $8$",
+        "e. $9$"
       ],
       "kunci_jawaban": "C"
     },
     {
       "id_soal": 26,
-      "teks_pertanyaan": "Nilai dari (2⁴ × 3⁴) ÷ (2² × 3²) adalah...",
+      "teks_pertanyaan": "Nilai dari $(2^4 \\times 3^4) \\div (2^2 \\times 3^2)$ adalah...",
       "pilihan_jawaban": [
-        "A. 2² × 3²",
-        "B. 2⁶ × 3⁶",
-        "C. 2² × 3⁶",
-        "D. 2⁶ × 3²",
-        "E. 2⁸ × 3⁸"
+        "a. $2^2 \\times 3^2$",
+        "b. $2^6 \\times 3^6$",
+        "c. $2^2 \\times 3^6$",
+        "d. $2^6 \\times 3^2$",
+        "e. $2^8 \\times 3^8$"
       ],
       "kunci_jawaban": "A"
     },
     {
       "id_soal": 27,
-      "teks_pertanyaan": "Jika 2ˣ⁺² = 32, maka nilai x adalah...",
+      "teks_pertanyaan": "Jika $2^{x+2} = 32$, maka nilai $x$ adalah...",
       "pilihan_jawaban": [
-        "A. 1",
-        "B. 2",
-        "C. 3",
-        "D. 4",
-        "E. 5"
+        "a. $1$",
+        "b. $2$",
+        "c. $3$",
+        "d. $4$",
+        "e. $5$"
       ],
       "kunci_jawaban": "C"
     },
     {
       "id_soal": 28,
-      "teks_pertanyaan": "Nilai dari (3¹² × 3⁸) / 3¹⁵ adalah...",
+      "teks_pertanyaan": "Nilai dari $\\frac{3^{12} \\times 3^8}{3^{15}}$ adalah...",
       "pilihan_jawaban": [
-        "A. 3³",
-        "B. 3⁵",
-        "C. 3⁸",
-        "D. 3²⁰",
-        "E. 3³⁵"
+        "a. $3^3$",
+        "b. $3^5$",
+        "c. $3^8$",
+        "d. $3^{20}$",
+        "e. $3^{35}$"
       ],
       "kunci_jawaban": "B"
     },
     {
       "id_soal": 29,
-      "teks_pertanyaan": "Nilai dari ((2⁵)⁶ × 2⁸) / 2¹² adalah...",
+      "teks_pertanyaan": "Nilai dari $\\frac{(2^5)^6 \\times 2^8}{2^{12}}$ adalah...",
       "pilihan_jawaban": [
-        "A. 2²⁰",
-        "B. 2²²",
-        "C. 2²⁴",
-        "D. 2²⁶",
-        "E. 2²⁸"
+        "a. $2^{20}$",
+        "b. $2^{22}$",
+        "c. $2^{24}$",
+        "d. $2^{26}$",
+        "e. $2^{28}$"
       ],
       "kunci_jawaban": "D"
     },
     {
       "id_soal": 30,
-      "teks_pertanyaan": "Jika 2ˣ⁺³ = 2¹⁸, nilai x adalah...",
+      "teks_pertanyaan": "Jika $2^{x+3} = 2^{18}$, nilai $x$ adalah...",
       "pilihan_jawaban": [
-        "A. 12",
-        "B. 13",
-        "C. 14",
-        "D. 15",
-        "E. 16"
+        "a. $12$",
+        "b. $13$",
+        "c. $14$",
+        "d. $15$",
+        "e. $16$"
       ],
       "kunci_jawaban": "D"
     },
     {
       "id_soal": 31,
-      "teks_pertanyaan": "Jika 3²ˣ⁻¹ = 3¹⁵, nilai x adalah...",
+      "teks_pertanyaan": "Jika $3^{2x-1} = 3^{15}$, nilai $x$ adalah...",
       "pilihan_jawaban": [
-        "A. 6",
-        "B. 7",
-        "C. 8",
-        "D. 9",
-        "E. 10"
+        "a. $6$",
+        "b. $7$",
+        "c. $8$",
+        "d. $9$",
+        "e. $10$"
       ],
       "kunci_jawaban": "C"
     },
     {
       "id_soal": 32,
-      "teks_pertanyaan": "Hasil dari (5⁶)⁴ adalah...",
+      "teks_pertanyaan": "Hasil dari $(5^6)^4$ adalah...",
       "pilihan_jawaban": [
-        "A. 5¹⁰",
-        "B. 5¹⁸",
-        "C. 5²⁰",
-        "D. 5²⁴",
-        "E. 5³⁰"
+        "a. $5^{10}$",
+        "b. $5^{18}$",
+        "c. $5^{20}$",
+        "d. $5^{24}$",
+        "e. $5^{30}$"
       ],
       "kunci_jawaban": "D"
     },
     {
       "id_soal": 33,
-      "teks_pertanyaan": "Nilai dari ⁵log 50 + ⁵log 10 − ⁵log 4 adalah...",
+      "teks_pertanyaan": "Nilai dari ${}^5\\log 50 + {}^5\\log 10 - {}^5\\log 4$ adalah...",
       "pilihan_jawaban": [
-        "A. 1",
-        "B. 2",
-        "C. 3",
-        "D. 4",
-        "E. 5"
+        "a. $1$",
+        "b. $2$",
+        "c. $3$",
+        "d. $4$",
+        "e. $5$"
       ],
       "kunci_jawaban": "C"
     },
     {
       "id_soal": 34,
-      "teks_pertanyaan": "Nilai dari ²log 6 + ²log 8 − ²log 3 adalah...",
+      "teks_pertanyaan": "Nilai dari ${}^2\\log 6 + {}^2\\log 8 - {}^2\\log 3$ adalah...",
       "pilihan_jawaban": [
-        "A. 2",
-        "B. 3",
-        "C. 4",
-        "D. 5",
-        "E. 6"
+        "a. $2$",
+        "b. $3$",
+        "c. $4$",
+        "d. $5$",
+        "e. $6$"
       ],
       "kunci_jawaban": "C"
     },
     {
       "id_soal": 35,
-      "teks_pertanyaan": "Nilai dari √144 × √25 adalah...",
+      "teks_pertanyaan": "Nilai dari $\\sqrt{144} \\times \\sqrt{25}$ adalah...",
       "pilihan_jawaban": [
-        "A. 40",
-        "B. 50",
-        "C. 60",
-        "D. 70",
-        "E. 80"
+        "a. $40$",
+        "b. $50$",
+        "c. $60$",
+        "d. $70$",
+        "e. $80$"
       ],
       "kunci_jawaban": "C"
     },
     {
       "id_soal": 36,
-      "teks_pertanyaan": "Nilai dari √324 × √49 adalah...",
+      "teks_pertanyaan": "Nilai dari $\\sqrt{324} \\times \\sqrt{49}$ adalah...",
       "pilihan_jawaban": [
-        "A. 106",
-        "B. 116",
-        "C. 126",
-        "D. 136",
-        "E. 146"
+        "a. $106$",
+        "b. $116$",
+        "c. $126$",
+        "d. $136$",
+        "e. $146$"
       ],
       "kunci_jawaban": "C"
     },
     {
       "id_soal": 37,
-      "teks_pertanyaan": "Nilai dari 4√50 × 6√8 adalah...",
+      "teks_pertanyaan": "Nilai dari $4\\sqrt{50} \\times 6\\sqrt{8}$ adalah...",
       "pilihan_jawaban": [
-        "A. 460",
-        "B. 480",
-        "C. 500",
-        "D. 520",
-        "E. 540"
+        "a. $460$",
+        "b. $480$",
+        "c. $500$",
+        "d. $520$",
+        "e. $540$"
       ],
       "kunci_jawaban": "B"
     },
     {
       "id_soal": 38,
-      "teks_pertanyaan": "Nilai dari 2√243 × 3√27 adalah...",
+      "teks_pertanyaan": "Nilai dari $2\\sqrt{243} \\times 3\\sqrt{27}$ adalah...",
       "pilihan_jawaban": [
-        "A. 466",
-        "B. 476",
-        "C. 486",
-        "D. 496",
-        "E. 506"
+        "a. $466$",
+        "b. $476$",
+        "c. $486$",
+        "d. $496$",
+        "e. $506$"
       ],
       "kunci_jawaban": "C"
     },
     {
       "id_soal": 39,
-      "teks_pertanyaan": "Hasil merasionalkan bentuk 12 / (5 − √13) adalah...",
+      "teks_pertanyaan": "Hasil merasionalkan bentuk $\\frac{12}{5 - \\sqrt{13}}$ adalah...",
       "pilihan_jawaban": [
-        "A. 15 + 3√13",
-        "B. 15 − 3√13",
-        "C. (15 + 3√13) / 2",
-        "D. (15 − 3√13) / 2",
-        "E. 5 + √13"
+        "a. $15 + 3\\sqrt{13}$",
+        "b. $15 - 3\\sqrt{13}$",
+        "c. $\\frac{15 + 3\\sqrt{13}}{2}$",
+        "d. $\\frac{15 - 3\\sqrt{13}}{2}$",
+        "e. $5 + \\sqrt{13}$"
       ],
       "kunci_jawaban": "E"
     },
     {
       "id_soal": 40,
-      "teks_pertanyaan": "Bentuk rasional dari 8 / (√7 + √3) adalah...",
+      "teks_pertanyaan": "Bentuk rasional dari $\\frac{3}{\\sqrt{7} + \\sqrt{3}}$ adalah...",
       "pilihan_jawaban": [
-        "A. 2(√7 + √3)",
-        "B. 2(√7 − √3)",
-        "C. 4(√7 − √3)",
-        "D. 4(√7 + √3)",
-        "E. √7 − √3"
+        "a. $2(\\sqrt{7} + \\sqrt{3})$",
+        "b. $2(\\sqrt{7} - \\sqrt{3})$",
+        "c. $4(\\sqrt{7} - \\sqrt{3})$",
+        "d. $4(\\sqrt{7} + \\sqrt{3})$",
+        "e. $\\sqrt{7} - \\sqrt{3}$"
       ],
       "kunci_jawaban": "B"
     }
