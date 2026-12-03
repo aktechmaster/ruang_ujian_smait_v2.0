@@ -62,7 +62,7 @@
         "b. Aritmetika",
         "c. Bukan keduanya",
         "d. Geometri tak hingga",
-        "e. Aritmetika bertingkat"
+        "e. Aritmatika bertingkat"
       ],
       "kunci_jawaban": "B"
     },
@@ -476,7 +476,7 @@
     },
     {
       "id_soal": 40,
-      "teks_pertanyaan": "Bentuk rasional dari $\\frac{3}{\\sqrt{7} + \\sqrt{3}}$ adalah...",
+      "teks_pertanyaan": "Bentuk rasional dari $\\frac{8}{\\sqrt{7} + \\sqrt{3}}$ adalah...",
       "pilihan_jawaban": [
         "a. $2(\\sqrt{7} + \\sqrt{3})$",
         "b. $2(\\sqrt{7} - \\sqrt{3})$",
