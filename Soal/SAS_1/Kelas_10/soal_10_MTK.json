@@ -1,0 +1,490 @@
+{
+  "metadata": {
+    "mata_pelajaran": "Matematika",
+    "jenis_ujian": "SAS_1",
+    "jumlah_soal": 40,
+    "durasi_menit": 90
+  },
+  "bank_soal": [
+    {
+      "id_soal": 1,
+      "teks_pertanyaan": "Perbedaan utama antara barisan aritmetika dan barisan geometri terletak pada...",
+      "pilihan_jawaban": [
+        "A. Banyaknya suku",
+        "B. Pola perubahan antar suku (beda tetap atau rasio tetap)",
+        "C. Nilai suku pertama",
+        "D. Arah barisan (naik/turun)",
+        "E. Jenis bilangan (bulat/pecahan)"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 2,
+      "teks_pertanyaan": "Barisan 2, 6, 18, 54, ... merupakan barisan...",
+      "pilihan_jawaban": [
+        "A. Aritmetika dengan b = 4",
+        "B. Geometri dengan r = 3",
+        "C. Aritmetika dengan b = 3",
+        "D. Geometri dengan r = 4",
+        "E. Bukan aritmetika maupun geometri"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 3,
+      "teks_pertanyaan": "Barisan 5, 9, 13, 17, ... merupakan barisan...",
+      "pilihan_jawaban": [
+        "A. Geometri dengan r = 4",
+        "B. Aritmetika dengan b = 4",
+        "C. Geometri dengan r = 9/5",
+        "D. Aritmetika dengan b = 5",
+        "E. Bukan aritmetika maupun geometri"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 4,
+      "teks_pertanyaan": "Diketahui dua barisan:<br>(i) 4, 12, 36, 108, ...<br>(ii) 4, 12, 20, 28, ...<br>Pernyataan yang benar adalah...",
+      "pilihan_jawaban": [
+        "A. (i) aritmetika, (ii) geometri",
+        "B. (i) geometri, (ii) aritmetika",
+        "C. Keduanya aritmetika",
+        "D. Keduanya geometri",
+        "E. Bukan aritmetika maupun geometri"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 5,
+      "teks_pertanyaan": "Sebuah barisan memiliki sifat: U2 − U1 = U3 − U2 = U4 − U3. Barisan tersebut adalah...",
+      "pilihan_jawaban": [
+        "A. Geometri",
+        "B. Aritmetika",
+        "C. Bukan keduanya",
+        "D. Geometri tak hingga",
+        "E. Aritmatika bertingkat"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 6,
+      "teks_pertanyaan": "Sebuah barisan memiliki sifat: U2/U1 = U3/U2 = U4/U3. Barisan tersebut adalah...",
+      "pilihan_jawaban": [
+        "A. Aritmetika",
+        "B. Geometri",
+        "C. Bukan keduanya",
+        "D. Aritmetika bertingkat",
+        "E. Geometri tak hingga"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 7,
+      "teks_pertanyaan": "Diketahui barisan aritmetika: 3, 7, 11, 15, ...<br>Beda (b) dari barisan tersebut adalah...",
+      "pilihan_jawaban": [
+        "A. 3",
+        "B. 4",
+        "C. 5",
+        "D. 7",
+        "E. 9"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 8,
+      "teks_pertanyaan": "Rumus beda (b) pada barisan aritmetika adalah...",
+      "pilihan_jawaban": [
+        "A. b = Un+1 × Un",
+        "B. b = Un+1 / Un",
+        "C. b = Un+1 − Un",
+        "D. b = Un − Un+1",
+        "E. b = Un+1 + Un"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 9,
+      "teks_pertanyaan": "Rumus rasio (r) pada barisan geometri adalah...",
+      "pilihan_jawaban": [
+        "A. r = Un+1 − Un",
+        "B. r = Un+1 / Un",
+        "C. r = Un+1 + Un",
+        "D. r = Un / Un+1",
+        "E. r = Un+1 × Un"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 10,
+      "teks_pertanyaan": "Diketahui barisan aritmetika: 4, 10, 16, 22, ...<br>Beda barisan tersebut adalah...",
+      "pilihan_jawaban": [
+        "A. 4",
+        "B. 5",
+        "C. 6",
+        "D. 7",
+        "E. 8"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 11,
+      "teks_pertanyaan": "Diketahui barisan aritmetika: 20, 15, 10, 5, ...<br>Beda barisan tersebut adalah...",
+      "pilihan_jawaban": [
+        "A. 5",
+        "B. −5",
+        "C. 10",
+        "D. −10",
+        "E. 15"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 12,
+      "teks_pertanyaan": "Diketahui barisan geometri: 64, 32, 16, 8, ...<br>Rasio barisan tersebut adalah...",
+      "pilihan_jawaban": [
+        "A. 2",
+        "B. −2",
+        "C. 1/2",
+        "D. −1/2",
+        "E. 1/4"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 13,
+      "teks_pertanyaan": "Diketahui barisan aritmetika dengan U3 = 11 dan U7 = 27. Beda barisan tersebut adalah...",
+      "pilihan_jawaban": [
+        "A. 3",
+        "B. 4",
+        "C. 5",
+        "D. 6",
+        "E. 7"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 14,
+      "teks_pertanyaan": "Diketahui barisan aritmetika dengan U4 = 17 dan U9 = 37. Beda barisan tersebut adalah...",
+      "pilihan_jawaban": [
+        "A. 2",
+        "B. 3",
+        "C. 4",
+        "D. 5",
+        "E. 6"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 15,
+      "teks_pertanyaan": "Diketahui barisan geometri dengan U2 = 6 dan U5 = 48. Rasio barisan tersebut adalah...",
+      "pilihan_jawaban": [
+        "A. 1",
+        "B. 2",
+        "C. 3",
+        "D. 4",
+        "E. 5"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 16,
+      "teks_pertanyaan": "Diketahui barisan geometri dengan U3 = 12 dan U6 = 96. Rasio barisan tersebut adalah...",
+      "pilihan_jawaban": [
+        "A. 1",
+        "B. 2",
+        "C. 3",
+        "D. 4",
+        "E. 5"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 17,
+      "teks_pertanyaan": "Diketahui barisan aritmetika: 125, 138, 151, 164, ...<br>Suku ke-25 barisan tersebut adalah...",
+      "pilihan_jawaban": [
+        "A. 427",
+        "B. 437",
+        "C. 447",
+        "D. 457",
+        "E. 467"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 18,
+      "teks_pertanyaan": "Diketahui deret geometri: 3 + 15 + 75 + 375 + ...<br>Jumlah 6 suku pertama deret tersebut adalah...",
+      "pilihan_jawaban": [
+        "A. 11.715",
+        "B. 11.718",
+        "C. 11.721",
+        "D. 11.724",
+        "E. 11.727"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 19,
+      "teks_pertanyaan": "Diketahui barisan aritmetika: 250, 265, 280, 295, ...<br>Suku ke-30 barisan tersebut adalah...",
+      "pilihan_jawaban": [
+        "A. 655",
+        "B. 665",
+        "C. 675",
+        "D. 685",
+        "E. 695"
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 20,
+      "teks_pertanyaan": "Suku ke-20 barisan aritmetika dengan suku pertama 175 dan beda 12 adalah...",
+      "pilihan_jawaban": [
+        "A. 383",
+        "B. 393",
+        "C. 403",
+        "D. 413",
+        "E. 423"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 21,
+      "teks_pertanyaan": "Jumlah 4 suku pertama deret geometri 6 + 18 + 54 + ... adalah...",
+      "pilihan_jawaban": [
+        "A. 220",
+        "B. 240",
+        "C. 260",
+        "D. 280",
+        "E. 300"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 22,
+      "teks_pertanyaan": "Jumlah 7 suku pertama deret geometri 4 + 12 + 36 + ... adalah...",
+      "pilihan_jawaban": [
+        "A. 4.272",
+        "B. 4.372",
+        "C. 4.472",
+        "D. 4.572",
+        "E. 4.672"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 23,
+      "teks_pertanyaan": "Nilai dari 3⁴ × 3² adalah...",
+      "pilihan_jawaban": [
+        "A. 3⁶",
+        "B. 3⁸",
+        "C. 6⁶",
+        "D. 9⁶",
+        "E. 3²"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 24,
+      "teks_pertanyaan": "Nilai dari 5⁷ ÷ 5⁴ adalah...",
+      "pilihan_jawaban": [
+        "A. 5³",
+        "B. 5¹¹",
+        "C. 25³",
+        "D. 5²⁸",
+        "E. 1³"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 25,
+      "teks_pertanyaan": "Nilai dari ²log 32 + ²log 4 adalah...",
+      "pilihan_jawaban": [
+        "A. 5",
+        "B. 6",
+        "C. 7",
+        "D. 8",
+        "E. 9"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 26,
+      "teks_pertanyaan": "Nilai dari (2⁴ × 3⁴) ÷ (2² × 3²) adalah...",
+      "pilihan_jawaban": [
+        "A. 2² × 3²",
+        "B. 2⁶ × 3⁶",
+        "C. 2² × 3⁶",
+        "D. 2⁶ × 3²",
+        "E. 2⁸ × 3⁸"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 27,
+      "teks_pertanyaan": "Jika 2ˣ⁺² = 32, maka nilai x adalah...",
+      "pilihan_jawaban": [
+        "A. 1",
+        "B. 2",
+        "C. 3",
+        "D. 4",
+        "E. 5"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 28,
+      "teks_pertanyaan": "Nilai dari (3¹² × 3⁸) / 3¹⁵ adalah...",
+      "pilihan_jawaban": [
+        "A. 3³",
+        "B. 3⁵",
+        "C. 3⁸",
+        "D. 3²⁰",
+        "E. 3³⁵"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 29,
+      "teks_pertanyaan": "Nilai dari ((2⁵)⁶ × 2⁸) / 2¹² adalah...",
+      "pilihan_jawaban": [
+        "A. 2²⁰",
+        "B. 2²²",
+        "C. 2²⁴",
+        "D. 2²⁶",
+        "E. 2²⁸"
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 30,
+      "teks_pertanyaan": "Jika 2ˣ⁺³ = 2¹⁸, nilai x adalah...",
+      "pilihan_jawaban": [
+        "A. 12",
+        "B. 13",
+        "C. 14",
+        "D. 15",
+        "E. 16"
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 31,
+      "teks_pertanyaan": "Jika 3²ˣ⁻¹ = 3¹⁵, nilai x adalah...",
+      "pilihan_jawaban": [
+        "A. 6",
+        "B. 7",
+        "C. 8",
+        "D. 9",
+        "E. 10"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 32,
+      "teks_pertanyaan": "Hasil dari (5⁶)⁴ adalah...",
+      "pilihan_jawaban": [
+        "A. 5¹⁰",
+        "B. 5¹⁸",
+        "C. 5²⁰",
+        "D. 5²⁴",
+        "E. 5³⁰"
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 33,
+      "teks_pertanyaan": "Nilai dari ⁵log 50 + ⁵log 10 − ⁵log 4 adalah...",
+      "pilihan_jawaban": [
+        "A. 1",
+        "B. 2",
+        "C. 3",
+        "D. 4",
+        "E. 5"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 34,
+      "teks_pertanyaan": "Nilai dari ²log 6 + ²log 8 − ²log 3 adalah...",
+      "pilihan_jawaban": [
+        "A. 2",
+        "B. 3",
+        "C. 4",
+        "D. 5",
+        "E. 6"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 35,
+      "teks_pertanyaan": "Nilai dari √144 × √25 adalah...",
+      "pilihan_jawaban": [
+        "A. 40",
+        "B. 50",
+        "C. 60",
+        "D. 70",
+        "E. 80"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 36,
+      "teks_pertanyaan": "Nilai dari √324 × √49 adalah...",
+      "pilihan_jawaban": [
+        "A. 106",
+        "B. 116",
+        "C. 126",
+        "D. 136",
+        "E. 146"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 37,
+      "teks_pertanyaan": "Nilai dari 4√50 × 6√8 adalah...",
+      "pilihan_jawaban": [
+        "A. 460",
+        "B. 480",
+        "C. 500",
+        "D. 520",
+        "E. 540"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 38,
+      "teks_pertanyaan": "Nilai dari 2√243 × 3√27 adalah...",
+      "pilihan_jawaban": [
+        "A. 466",
+        "B. 476",
+        "C. 486",
+        "D. 496",
+        "E. 506"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 39,
+      "teks_pertanyaan": "Hasil merasionalkan bentuk 12 / (5 − √13) adalah...",
+      "pilihan_jawaban": [
+        "A. 15 + 3√13",
+        "B. 15 − 3√13",
+        "C. (15 + 3√13) / 2",
+        "D. (15 − 3√13) / 2",
+        "E. 5 + √13"
+      ],
+      "kunci_jawaban": "E"
+    },
+    {
+      "id_soal": 40,
+      "teks_pertanyaan": "Bentuk rasional dari 8 / (√7 + √3) adalah...",
+      "pilihan_jawaban": [
+        "A. 2(√7 + √3)",
+        "B. 2(√7 − √3)",
+        "C. 4(√7 − √3)",
+        "D. 4(√7 + √3)",
+        "E. √7 − √3"
+      ],
+      "kunci_jawaban": "B"
+    }
+  ]
+}
