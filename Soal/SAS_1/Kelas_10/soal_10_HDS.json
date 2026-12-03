@@ -1,0 +1,490 @@
+{
+  "metadata": {
+    "mata_pelajaran": "Hadits",
+    "jenis_ujian": "SAS_1",
+    "jumlah_soal": 40,
+    "durasi_menit": 90
+  },
+  "bank_soal": [
+    {
+      "id_soal": 1,
+      "teks_pertanyaan": "الدِّينُ النَّصِيحَةُ، قُلْنَا لِمَنْ؟",
+      "pilihan_jawaban": [
+        "A. قَالَ: لِلَّهِ وَلِكِتَابِهِ",
+        "B. قَالَ: لِلَّهِ وَلِرَسُولِهِ",
+        "C. قَالَ: لِلْمُسْلِمِينَ",
+        "D. قَالَ: لِلَّهِ تَعَالَى",
+        "E. قَالَ: لِلْأُمَّةِ"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 2,
+      "teks_pertanyaan": "قَالَ: لِلَّهِ وَلِكِتَابِهِ<br>Lanjutan yang benar adalah ....",
+      "pilihan_jawaban": [
+        "A. وَلِلْمُؤْمِنِينَ",
+        "B. وَلِرَسُولِهِ",
+        "C. وَلِلْمُسْلِمِينَ",
+        "D. وَلِأَنْبِيَائِهِ",
+        "E. وَلِعِبَادِهِ"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 3,
+      "teks_pertanyaan": "وَلِرَسُولِهِ<br>Lanjutan hadits tersebut adalah ....",
+      "pilihan_jawaban": [
+        "A. وَلِكِتَابِهِ",
+        "B. وَلِلَّهِ",
+        "C. وَلِأَئِمَّةِ الْمُسْلِمِينَ",
+        "D. وَلِلْمُؤْمِنِينَ",
+        "E. وَلِعَامَّتِهِمْ"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 4,
+      "teks_pertanyaan": "وَلِأَئِمَّةِ الْمُسْلِمِينَ<br>Lanjutan yang benar adalah ....",
+      "pilihan_jawaban": [
+        "A. وَلِكِتَابِهِ",
+        "B. وَلِرَسُولِهِ",
+        "C. وَعَامَّتِهِمْ",
+        "D. وَلِلَّهِ",
+        "E. وَعِبَادِهِ"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 5,
+      "teks_pertanyaan": "عَنْ أَبِي رُقَيَّةَ تَمِيمِ بْنِ أَوْسٍ الدَّارِيِّ<br>Lanjutan yang benar adalah ....",
+      "pilihan_jawaban": [
+        "A. رَضِيَ اللَّهُ عَنْهُ",
+        "B. رَضِيَ اللَّهُ عَنْهُمَا",
+        "C. صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ",
+        "D. رَحِمَهُ اللَّهُ",
+        "E. رَضِيَ اللَّهُ عَنْهُمْ"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 6,
+      "teks_pertanyaan": "أُمِرْتُ أَنْ أُقَاتِلَ النَّاسَ<br>Lanjutan hadits tersebut adalah ....",
+      "pilihan_jawaban": [
+        "A. حَتَّى يَشْهَدُوا",
+        "B. حَتَّى يُصَلُّوا",
+        "C. حَتَّى يَصُومُوا",
+        "D. حَتَّى يَحُجُّوا",
+        "E. حَتَّى يَتُوبُوا"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 7,
+      "teks_pertanyaan": "حَتَّى يَشْهَدُوا أَنْ لَا إِلَهَ إِلَّا اللَّهُ<br>Lanjutan yang benar adalah ....",
+      "pilihan_jawaban": [
+        "A. وَيُؤْتُوا الزَّكَاةَ",
+        "B. وَأَنَّ مُحَمَّدًا رَسُولُ اللَّهِ",
+        "C. وَيُقِيمُوا الصَّلَاةَ",
+        "D. وَيَصُومُوا رَمَضَانَ",
+        "E. وَيَحُجُّوا الْبَيْتَ"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 8,
+      "teks_pertanyaan": "وَأَنَّ مُحَمَّدًا رَسُولُ اللَّهِ<br>Lanjutan hadits tersebut adalah ....",
+      "pilihan_jawaban": [
+        "A. وَيُؤْتُوا الزَّكَاةَ",
+        "B. وَيَصُومُوا رَمَضَانَ",
+        "C. وَيُقِيمُوا الصَّلَاةَ",
+        "D. فَإِذَا فَعَلُوا ذَلِكَ",
+        "E. وَيَحُجُّوا الْبَيْتَ"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 9,
+      "teks_pertanyaan": "وَيُقِيمُوا الصَّلَاةَ<br>Lanjutan yang benar adalah ....",
+      "pilihan_jawaban": [
+        "A. وَيَصُومُوا رَمَضَانَ",
+        "B. وَيَحُجُّوا الْبَيْتَ",
+        "C. وَيُؤْتُوا الزَّكَاةَ",
+        "D. وَيَتُوبُوا إِلَى اللَّهِ",
+        "E. وَيَذْكُرُوا اللَّهَ"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 10,
+      "teks_pertanyaan": "فَإِذَا فَعَلُوا ذَلِكَ عَصَمُوا مِنِّي<br>Lanjutan hadits tersebut adalah ....",
+      "pilihan_jawaban": [
+        "A. أَنْفُسَهُمْ وَأَهْلِيهِمْ",
+        "B. دِمَاءَهُمْ وَأَمْوَالَهُمْ",
+        "C. أَعْمَالَهُمْ وَأَقْوَالَهُمْ",
+        "D. أَوْلَادَهُمْ وَأَهْلِيهِمْ",
+        "E. أَمْوَالَهُمْ وَأَوْلَادَهُمْ"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 11,
+      "teks_pertanyaan": "مَا نَهَيْتُكُمْ عَنْهُ<br>Lanjutan hadits tersebut adalah ....",
+      "pilihan_jawaban": [
+        "A. فَأْتُوا مِنْهُ مَا اسْتَطَعْتُمْ",
+        "B. فَاجْتَنِبُوهُ",
+        "C. فَاعْمَلُوا بِهِ",
+        "D. فَاتَّبِعُوهُ",
+        "E. فَاذْكُرُوهُ"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 12,
+      "teks_pertanyaan": "وَمَا أَمَرْتُكُمْ بِهِ<br>Lanjutan yang benar adalah ....",
+      "pilihan_jawaban": [
+        "A. فَاجْتَنِبُوهُ",
+        "B. فَاتْرُكُوهُ",
+        "C. فَأْتُوا مِنْهُ مَا اسْتَطَعْتُمْ",
+        "D. فَاسْتَغْفِرُوا",
+        "E. فَاصْبِرُوا"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 13,
+      "teks_pertanyaan": "فَإِنَّمَا أَهْلَكَ الَّذِينَ مِنْ قَبْلِكُمْ<br>Lanjutan hadits tersebut adalah ....",
+      "pilihan_jawaban": [
+        "A. كَثْرَةُ مَسَائِلِهِمْ",
+        "B. قِلَّةُ عِبَادَتِهِمْ",
+        "C. كَثْرَةُ أَمْوَالِهِمْ",
+        "D. قِلَّةُ صَلَاتِهِمْ",
+        "E. كَثْرَةُ أَوْلَادِهِمْ"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 14,
+      "teks_pertanyaan": "كَثْرَةُ مَسَائِلِهِمْ<br>Lanjutan yang benar adalah ....",
+      "pilihan_jawaban": [
+        "A. وَكَثْرَةُ أَمْوَالِهِمْ",
+        "B. وَاخْتِلَافُهُمْ عَلَى أَنْبِيَائِهِمْ",
+        "C. وَقِلَّةُ عِبَادَتِهِمْ",
+        "D. وَتَرْكُهُمُ الصَّلَاةَ",
+        "E. وَبُعْدُهُمْ عَنِ اللَّهِ"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 15,
+      "teks_pertanyaan": "وَمَا أَمَرْتُكُمْ بِهِ فَأْتُوا مِنْهُ<br>Lanjutan yang benar adalah ....",
+      "pilihan_jawaban": [
+        "A. مَا نَهَيْتُكُمْ عَنْهُ",
+        "B. مَا اسْتَطَعْتُمْ",
+        "C. كَثْرَةُ مَسَائِلِهِمْ",
+        "D. وَاخْتِلَافُهُمْ",
+        "E. عَلَى أَنْبِيَائِهِمْ"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 16,
+      "teks_pertanyaan": "إِنَّ اللَّهَ تَعَالَى طَيِّبٌ<br>Lanjutan hadits tersebut adalah ....",
+      "pilihan_jawaban": [
+        "A. وَاللَّهُ غَفُورٌ رَحِيمٌ",
+        "B. لَا يَقْبَلُ إِلَّا طَيِّبًا",
+        "C. وَهُوَ عَلَى كُلِّ شَيْءٍ قَدِيرٌ",
+        "D. وَهُوَ السَّمِيعُ الْبَصِيرُ",
+        "E. إِنَّ اللَّهَ عَلِيمٌ"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 17,
+      "teks_pertanyaan": "وَإِنَّ اللَّهَ أَمَرَ الْمُؤْمِنِينَ<br>Lanjutan yang benar adalah ....",
+      "pilihan_jawaban": [
+        "A. بِالصَّلَاةِ وَالزَّكَاةِ",
+        "B. بِمَا أَمَرَ بِهِ الْمُرْسَلِينَ",
+        "C. بِالصَّبْرِ وَالشُّكْرِ",
+        "D. بِالْعِلْمِ وَالْعَمَلِ",
+        "E. بِالْإِيمَانِ وَالتَّقْوَى"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 18,
+      "teks_pertanyaan": "يَا أَيُّهَا الرُّسُلُ كُلُوا مِنَ الطَّيِّبَاتِ<br>Lanjutan ayat tersebut adalah ....",
+      "pilihan_jawaban": [
+        "A. وَاشْكُرُوا لِلَّهِ",
+        "B. وَاعْمَلُوا صَالِحًا",
+        "C. وَأَقِيمُوا الصَّلَاةَ",
+        "D. وَآتُوا الزَّكَاةَ",
+        "E. وَاسْتَغْفِرُوا اللَّهَ"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 19,
+      "teks_pertanyaan": "يَا أَيُّهَا الَّذِينَ آمَنُوا كُلُوا مِنْ طَيِّبَاتِ<br>Lanjutan yang benar adalah ....",
+      "pilihan_jawaban": [
+        "A. مَا عِنْدَ اللَّهِ",
+        "B. مَا تَعْمَلُونَ",
+        "C. مَا رَزَقْنَاكُمْ",
+        "D. مَا تَشْكُرُونَ",
+        "E. مَا تَسْتَغْفِرُونَ"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 20,
+      "teks_pertanyaan": "ثُمَّ ذَكَرَ الرَّجُلَ يُطِيلُ السَّفَرَ<br>Lanjutan hadits tersebut adalah ....",
+      "pilihan_jawaban": [
+        "A. يَأْكُلُ مِنَ الطَّيِّبَاتِ",
+        "B. أَشْعَثَ أَغْبَرَ",
+        "C. يُصَلِّي فِي اللَّيْلِ",
+        "D. يَذْكُرُ اللَّهَ كَثِيرًا",
+        "E. يَصُومُ النَّهَارَ"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 21,
+      "teks_pertanyaan": "Apa arti dari kalimat الدِّينُ النَّصِيحَةُ?",
+      "pilihan_jawaban": [
+        "A. Agama itu adalah kesabaran.",
+        "B. Agama itu adalah nasihat.",
+        "C. Agama itu adalah kejujuran.",
+        "D. Agama itu adalah keikhlasan.",
+        "E. Agama itu adalah ibadah."
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 22,
+      "teks_pertanyaan": "Kepada siapa nasihat dalam hadits ke-7 ditujukan?",
+      "pilihan_jawaban": [
+        "A. Kepada Allah, Kitab-Nya, Rasul-Nya, para pemimpin kaum muslimin, dan kaum muslimin secara umum.",
+        "B. Kepada keluarga dan saudara saja.",
+        "C. Kepada para pemimpin saja.",
+        "D. Kepada orang-orang kaya saja.",
+        "E. Kepada orang-orang yang berilmu saja."
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 23,
+      "teks_pertanyaan": "Siapakah sahabat yang meriwayatkan hadits ke-7?",
+      "pilihan_jawaban": [
+        "A. Abu Hurairah.",
+        "B. Ibnu Umar.",
+        "C. Abu Ruqayyah Tamim bin Aus ad-Daari.",
+        "D. Umar bin Khattab.",
+        "E. Abu Bakar Ash-Shiddiq."
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 24,
+      "teks_pertanyaan": "Apa judul hadits ke-7 dalam buku tersebut?",
+      "pilihan_jawaban": [
+        "A. Larangan Banyak Bertanya.",
+        "B. Sebab Terkabulnya Do'a.",
+        "C. Haramnya Darah dan Harta Seorang Muslim.",
+        "D. Nasihat Adalah Tiang Agama.",
+        "E. Keutamaan Menuntut Ilmu."
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 25,
+      "teks_pertanyaan": "Menurut hadits ke-7, selain kepada Allah, Kitab-Nya, dan Rasul-Nya, nasihat juga ditujukan kepada ....",
+      "pilihan_jawaban": [
+        "A. Para pemimpin kaum muslimin dan kaum muslimin secara umum.",
+        "B. Para pedagang dan petani saja.",
+        "C. Orang-orang kaya saja.",
+        "D. Para pemimpin negara saja.",
+        "E. Keluarga sendiri saja."
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 26,
+      "teks_pertanyaan": "Apa judul hadits ke-8?",
+      "pilihan_jawaban": [
+        "A. Nasihat Adalah Tiang Agama.",
+        "B. Haramnya Darah dan Harta Seorang Muslim.",
+        "C. Larangan Banyak Bertanya.",
+        "D. Sebab Terkabulnya Do'a.",
+        "E. Keutamaan Sedekah."
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 27,
+      "teks_pertanyaan": "Apa kesaksian pertama yang disebutkan dalam hadits ke-8?",
+      "pilihan_jawaban": [
+        "A. Bersaksi bahwa Allah Maha Pengasih.",
+        "B. Bersaksi bahwa Nabi Muhammad adalah seorang nabi.",
+        "C. Bersaksi bahwa tidak ada ilah yang berhak disembah selain Allah.",
+        "D. Bersaksi bahwa semua manusia adalah saudara.",
+        "E. Bersaksi bahwa malaikat adalah makhluk Allah."
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 28,
+      "teks_pertanyaan": "Selain bersaksi bahwa Nabi Muhammad adalah utusan Allah, dua kewajiban yang disebutkan dalam hadits ke-8 adalah ....",
+      "pilihan_jawaban": [
+        "A. Puasa dan haji.",
+        "B. Zikir dan sedekah.",
+        "C. Membaca Al-Qur'an dan berdo'a.",
+        "D. Mendirikan shalat dan menunaikan zakat.",
+        "E. Berpuasa dan membaca Al-Qur'an."
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 29,
+      "teks_pertanyaan": "Apa yang terlindungi setelah seseorang melaksanakan kewajiban yang disebutkan dalam hadits ke-8?",
+      "pilihan_jawaban": [
+        "A. Darah dan hartanya.",
+        "B. Rumah dan kendaraannya.",
+        "C. Keluarga dan saudaranya.",
+        "D. Pekerjaan dan jabatannya.",
+        "E. Ilmu dan amalnya."
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 30,
+      "teks_pertanyaan": "Kepada siapa perhitungan amal manusia diserahkan menurut hadits ke-8?",
+      "pilihan_jawaban": [
+        "A. Kepada para malaikat.",
+        "B. Kepada para nabi.",
+        "C. Kepada para pemimpin.",
+        "D. Kepada sesama manusia.",
+        "E. Kepada Allah Ta'ala."
+      ],
+      "kunci_jawaban": "E"
+    },
+    {
+      "id_soal": 31,
+      "teks_pertanyaan": "Apa yang harus dilakukan terhadap sesuatu yang dilarang oleh Rasulullah SAW?",
+      "pilihan_jawaban": [
+        "A. Mengerjakannya sedikit demi sedikit.",
+        "B. Meninggalkannya atau menjauhinya.",
+        "C. Mencobanya terlebih dahulu.",
+        "D. Menanyakannya kepada teman.",
+        "E. Melakukannya jika memungkinkan."
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 32,
+      "teks_pertanyaan": "Bagaimana sikap kita terhadap perintah Rasulullah SAW?",
+      "pilihan_jawaban": [
+        "A. Meninggalkannya jika sulit.",
+        "B. Mengabaikannya.",
+        "C. Melaksanakannya sesuai kemampuan.",
+        "D. Melaksanakannya hanya jika diperintah orang lain.",
+        "E. Menundanya tanpa alasan."
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 33,
+      "teks_pertanyaan": "Apa yang menyebabkan umat-umat terdahulu binasa menurut hadits ke-9?",
+      "pilihan_jawaban": [
+        "A. Karena terlalu banyak harta.",
+        "B. Karena terlalu banyak bepergian.",
+        "C. Karena kurang bekerja.",
+        "D. Karena banyak bertanya dan berselisih terhadap nabi-nabi mereka.",
+        "E. Karena kurang makan."
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 34,
+      "teks_pertanyaan": "Siapakah sahabat yang meriwayatkan hadits ke-9?",
+      "pilihan_jawaban": [
+        "A. Abu Hurairah Abdurrahman bin Shakhr.",
+        "B. Abu Ruqayyah Tamim bin Aus.",
+        "C. Ibnu Umar.",
+        "D. Ali bin Abi Thalib.",
+        "E. Utsman bin Affan."
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 35,
+      "teks_pertanyaan": "Apa judul hadits ke-9?",
+      "pilihan_jawaban": [
+        "A. Sebab Terkabulnya Do'a.",
+        "B. Nasihat Adalah Tiang Agama.",
+        "C. Haramnya Darah dan Harta Seorang Muslim.",
+        "D. Larangan Banyak Bertanya.",
+        "E. Keutamaan Bersedekah."
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 36,
+      "teks_pertanyaan": "Apa arti dari kalimat إِنَّ اللَّهَ تَعَالَى طَيِّبٌ لَا يَقْبَلُ إِلَّا طَيِّبًا?",
+      "pilihan_jawaban": [
+        "A. Sesungguhnya Allah Maha Pengampun.",
+        "B. Sesungguhnya Allah Maha Mengetahui.",
+        "C. Sesungguhnya Allah Mahabaik dan tidak menerima kecuali yang baik.",
+        "D. Sesungguhnya Allah Maha Mendengar.",
+        "E. Sesungguhnya Allah Maha Penyayang."
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 37,
+      "teks_pertanyaan": "Apa yang diperintahkan Allah kepada para rasul dan orang-orang beriman dalam hadits ke-10?",
+      "pilihan_jawaban": [
+        "A. Memperbanyak harta.",
+        "B. Makan dari makanan yang baik dan mengerjakan amal saleh.",
+        "C. Bepergian ke tempat yang jauh.",
+        "D. Mengumpulkan kekayaan.",
+        "E. Memperbanyak tidur."
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 38,
+      "teks_pertanyaan": "Bagaimana keadaan seorang laki-laki yang disebutkan dalam hadits ke-10 ketika berdo'a?",
+      "pilihan_jawaban": [
+        "A. Berpakaian bagus dan memiliki banyak harta.",
+        "B. Sedang duduk di rumah.",
+        "C. Sedang makan bersama keluarganya.",
+        "D. Melakukan perjalanan jauh, kusut, dan berdebu.",
+        "E. Sedang bekerja di kebun."
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 39,
+      "teks_pertanyaan": "Mengapa do'a laki-laki tersebut sulit dikabulkan?",
+      "pilihan_jawaban": [
+        "A. Karena dia melakukan perjalanan jauh.",
+        "B. Karena dia berdo'a dengan suara keras.",
+        "C. Karena makanan, minuman, pakaian, dan sumber gizinya berasal dari yang haram.",
+        "D. Karena dia berdo'a pada siang hari.",
+        "E. Karena dia berdo'a terlalu lama."
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 40,
+      "teks_pertanyaan": "Apa pelajaran utama dari hadits ke-10?",
+      "pilihan_jawaban": [
+        "A. Kita boleh memakan apa saja.",
+        "B. Harta yang banyak membuat do'a terkabul.",
+        "C. Bepergian jauh merupakan syarat terkabulnya do'a.",
+        "D. Berdo'a harus dilakukan dengan suara keras.",
+        "E. Mengonsumsi yang halal dan baik merupakan hal penting dalam kehidupan seorang muslim."
+      ],
+      "kunci_jawaban": "E"
+    }
+  ]
+}
