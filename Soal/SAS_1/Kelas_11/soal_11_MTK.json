@@ -1,20 +1,20 @@
 {
   "metadata": {
     "mata_pelajaran": "Matematika",
-    "jenis_ujian": "SAS_1",
+    "jenis_ujian": "ASAS_GANJIL",
     "jumlah_soal": 40,
-    "durasi_menit": 90
+    "durasi_menit": 60
   },
   "bank_soal": [
     {
       "id_soal": 1,
       "teks_pertanyaan": "Matriks adalah...",
       "pilihan_jawaban": [
-        "A. Kumpulan bilangan yang disusun dalam satu baris",
-        "B. Susunan bilangan berbentuk persegi panjang yang diatur menurut baris dan kolom",
-        "C. Kumpulan bilangan yang disusun secara acak",
-        "D. Susunan bilangan yang hanya memiliki satu kolom",
-        "E. Kumpulan angka yang dijumlahkan"
+        "a. Kumpulan bilangan yang disusun dalam satu baris",
+        "b. Susunan bilangan berbentuk persegi panjang yang diatur menurut baris dan kolom",
+        "c. Kumpulan bilangan yang disusun secara acak",
+        "d. Susunan bilangan yang hanya memiliki satu kolom",
+        "e. Kumpulan angka yang dijumlahkan"
       ],
       "kunci_jawaban": "B"
     },
@@ -22,11 +22,11 @@
       "id_soal": 2,
       "teks_pertanyaan": "Ordo matriks menyatakan...",
       "pilihan_jawaban": [
-        "A. Jumlah elemen matriks",
-        "B. Banyaknya baris dan kolom matriks",
-        "C. Nilai terbesar dalam matriks",
-        "D. Jumlah baris dikali jumlah kolom",
-        "E. Banyaknya elemen diagonal"
+        "a. Jumlah elemen matriks",
+        "b. Banyaknya baris dan kolom matriks",
+        "c. Nilai terbesar dalam matriks",
+        "d. Jumlah baris dikali jumlah kolom",
+        "e. Banyaknya elemen diagonal"
       ],
       "kunci_jawaban": "B"
     },
@@ -34,35 +34,35 @@
       "id_soal": 3,
       "teks_pertanyaan": "Matriks yang memiliki jumlah baris sama dengan jumlah kolom disebut matriks...",
       "pilihan_jawaban": [
-        "A. Persegi panjang",
-        "B. Persegi",
-        "C. Diagonal",
-        "D. Identitas",
-        "E. Nol"
+        "a. Persegi panjang",
+        "b. Persegi",
+        "c. Diagonal",
+        "d. Identitas",
+        "e. Nol"
       ],
       "kunci_jawaban": "B"
     },
     {
       "id_soal": 4,
-      "teks_pertanyaan": "Syarat utama agar dua matriks A dan B dapat dikalikan (A × B) adalah...",
+      "teks_pertanyaan": "Syarat utama agar dua matriks $A$ dan $B$ dapat dikalikan ($A \\times B$) adalah...",
       "pilihan_jawaban": [
-        "A. Kedua matriks harus berordo sama",
-        "B. Jumlah kolom matriks A sama dengan jumlah baris matriks B",
-        "C. Jumlah baris matriks A sama dengan jumlah kolom matriks B",
-        "D. Kedua matriks harus matriks persegi",
-        "E. Kedua matriks harus memiliki determinan tidak nol"
+        "a. Kedua matriks harus berordo sama",
+        "b. Jumlah kolom matriks $A$ sama dengan jumlah baris matriks $B$",
+        "c. Jumlah baris matriks $A$ sama dengan jumlah kolom matriks $B$",
+        "d. Kedua matriks harus matriks persegi",
+        "e. Kedua matriks harus memiliki determinan tidak nol"
       ],
       "kunci_jawaban": "B"
     },
     {
       "id_soal": 5,
-      "teks_pertanyaan": "Pasangan matriks berikut yang dapat dikalikan A × B adalah...",
+      "teks_pertanyaan": "Pasangan matriks berikut yang dapat dikalikan $A \\times B$ adalah...",
       "pilihan_jawaban": [
-        "A. A₂ₓ₃ dan B₂ₓ₃",
-        "B. A₃ₓ₂ dan B₂ₓ₄",
-        "C. A₂ₓ₄ dan B₃ₓ₂",
-        "D. A₄ₓ₂ dan B₃ₓ₄",
-        "E. A₃ₓ₃ dan B₂ₓ₂"
+        "a. $A_{2\\times 3}$ dan $B_{2\\times 3}$",
+        "b. $A_{3\\times 2}$ dan $B_{2\\times 4}$",
+        "c. $A_{2\\times 4}$ dan $B_{3\\times 2}$",
+        "d. $A_{4\\times 2}$ dan $B_{3\\times 4}$",
+        "e. $A_{3\\times 3}$ dan $B_{2\\times 2}$"
       ],
       "kunci_jawaban": "B"
     },
@@ -70,35 +70,35 @@
       "id_soal": 6,
       "teks_pertanyaan": "Manakah pasangan matriks berikut yang TIDAK dapat dikalikan (dalam urutan yang diberikan)?",
       "pilihan_jawaban": [
-        "A. [[1, 2, 3], [4, 5, 6]] dengan [[7, 8], [9, 10], [11, 12]]",
-        "B. [[1, 2], [3, 4], [5, 6]] dengan [[7, 8], [9, 10]]",
-        "C. [[1, 2], [3, 4]] dengan [[5, 6, 7], [8, 9, 10]]",
-        "D. [[1, 2, 3]] dengan [[4], [5], [6]]",
-        "E. [[1, 2], [3, 4]] dengan [[5, 6, 7], [8, 9, 10], [11, 12, 13]]"
+        "a. $\\begin{pmatrix} 1 & 2 & 3 \\\\ 4 & 5 & 6 \\end{pmatrix}$ dengan $\\begin{pmatrix} 7 & 8 \\\\ 9 & 10 \\\\ 11 & 12 \\end{pmatrix}$",
+        "b. $\\begin{pmatrix} 1 & 2 \\\\ 3 & 4 \\\\ 5 & 6 \\end{pmatrix}$ dengan $\\begin{pmatrix} 7 & 8 \\\\ 9 & 10 \\end{pmatrix}$",
+        "c. $\\begin{pmatrix} 1 & 2 \\\\ 3 & 4 \\end{pmatrix}$ dengan $\\begin{pmatrix} 5 & 6 & 7 \\\\ 8 & 9 & 10 \\end{pmatrix}$",
+        "d. $\\begin{pmatrix} 1 & 2 & 3 \\end{pmatrix}$ dengan $\\begin{pmatrix} 4 \\\\ 5 \\\\ 6 \\end{pmatrix}$",
+        "e. $\\begin{pmatrix} 1 & 2 \\\\ 3 & 4 \\end{pmatrix}$ dengan $\\begin{pmatrix} 5 & 6 & 7 \\\\ 8 & 9 & 10 \\\\ 11 & 12 & 13 \\end{pmatrix}$"
       ],
       "kunci_jawaban": "E"
     },
     {
       "id_soal": 7,
-      "teks_pertanyaan": "Diketahui matriks B = [[4, 0, 0], [0, 7, 0], [0, 0, 2]]. Matriks B merupakan contoh matriks...",
+      "teks_pertanyaan": "Diketahui matriks $B = \\begin{pmatrix} 4 & 0 & 0 \\\\ 0 & 7 & 0 \\\\ 0 & 0 & 2 \\end{pmatrix}$. Matriks $B$ merupakan contoh matriks...",
       "pilihan_jawaban": [
-        "A. Nol",
-        "B. Identitas",
-        "C. Diagonal",
-        "D. Segitiga bawah",
-        "E. Baris"
+        "a. Nol",
+        "b. Identitas",
+        "c. Diagonal",
+        "d. Segitiga bawah",
+        "e. Baris"
       ],
       "kunci_jawaban": "C"
     },
     {
       "id_soal": 8,
-      "teks_pertanyaan": "Perhatikan matriks berikut: C = [[2, 0, 0], [0, 2, 0], [0, 0, 2]]. Matriks C merupakan contoh matriks...",
+      "teks_pertanyaan": "Perhatikan matriks berikut: $C = \\begin{pmatrix} 2 & 0 & 0 \\\\ 0 & 2 & 0 \\\\ 0 & 0 & 2 \\end{pmatrix}$. Matriks $C$ merupakan contoh matriks...",
       "pilihan_jawaban": [
-        "A. Identitas",
-        "B. Skalar",
-        "C. Diagonal biasa",
-        "D. Nol",
-        "E. Segitiga atas"
+        "a. Identitas",
+        "b. Skalar",
+        "c. Diagonal biasa",
+        "d. Nol",
+        "e. Segitiga atas"
       ],
       "kunci_jawaban": "B"
     },
@@ -106,11 +106,11 @@
       "id_soal": 9,
       "teks_pertanyaan": "Dua matriks dapat dijumlahkan atau dikurangkan jika dan hanya jika...",
       "pilihan_jawaban": [
-        "A. Jumlah elemennya sama",
-        "B. Memiliki ordo yang sama",
-        "C. Keduanya matriks persegi",
-        "D. Keduanya matriks diagonal",
-        "E. Determinan keduanya sama"
+        "a. Jumlah elemennya sama",
+        "b. Memiliki ordo yang sama",
+        "c. Keduanya matriks persegi",
+        "d. Keduanya matriks diagonal",
+        "e. Determinan keduanya sama"
       ],
       "kunci_jawaban": "B"
     },
@@ -118,323 +118,323 @@
       "id_soal": 10,
       "teks_pertanyaan": "Manakah pasangan matriks berikut yang TIDAK dapat dijumlahkan?",
       "pilihan_jawaban": [
-        "A. [[1, 2], [3, 4]] dengan [[5, 6], [7, 8]]",
-        "B. [[1, 2, 3], [4, 5, 6]] dengan [[7, 8, 9], [1, 2, 3]]",
-        "C. [[1], [2], [3]] dengan [[4], [5], [6]]",
-        "D. [[1, 2], [3, 4]] dengan [[5, 6, 7], [8, 9, 10]]",
-        "E. [[2, 1], [0, 3]] dengan [[1, 0], [4, 2]]"
+        "a. $\\begin{pmatrix} 1 & 2 \\\\ 3 & 4 \\end{pmatrix}$ dengan $\\begin{pmatrix} 5 & 6 \\\\ 7 & 8 \\end{pmatrix}$",
+        "b. $\\begin{pmatrix} 1 & 2 & 3 \\\\ 4 & 5 & 6 \\end{pmatrix}$ dengan $\\begin{pmatrix} 7 & 8 & 9 \\\\ 1 & 2 & 3 \\end{pmatrix}$",
+        "c. $\\begin{pmatrix} 1 & 2 & 3 \\end{pmatrix}$ dengan $\\begin{pmatrix} 4 & 5 & 6 \\end{pmatrix}$",
+        "d. $\\begin{pmatrix} 1 & 2 \\\\ 3 & 4 \\end{pmatrix}$ dengan $\\begin{pmatrix} 5 & 6 & 7 \\\\ 8 & 9 & 10 \\end{pmatrix}$",
+        "e. $\\begin{pmatrix} 2 & 1 \\\\ 0 & 3 \\end{pmatrix}$ dengan $\\begin{pmatrix} 1 & 0 \\\\ 4 & 2 \\end{pmatrix}$"
       ],
       "kunci_jawaban": "D"
     },
     {
       "id_soal": 11,
-      "teks_pertanyaan": "Diketahui matriks D = [[18, 25, 31], [42, 56, 63], [71, 84, 97]]. Nilai dari d₁₃ + d₂₂ + d₃₁ adalah...",
+      "teks_pertanyaan": "Diketahui matriks $D = \\begin{pmatrix} 18 & 25 & 31 \\\\ 42 & 56 & 63 \\\\ 71 & 84 & 97 \\end{pmatrix}$. Nilai dari $d_{13} + d_{22} + d_{31}$ adalah...",
       "pilihan_jawaban": [
-        "A. 140",
-        "B. 145",
-        "C. 148",
-        "D. 152",
-        "E. 158"
+        "a. $140$",
+        "b. $145$",
+        "c. $148$",
+        "d. $152$",
+        "e. $158$"
       ],
       "kunci_jawaban": "E"
     },
     {
       "id_soal": 12,
-      "teks_pertanyaan": "Diketahui matriks A = [[12, 25, 8], [34, 17, 46], [53, 29, 61]]. Nilai dari a₂₃ + a₃₁ − a₁₂ adalah...",
+      "teks_pertanyaan": "Diketahui matriks $A = \\begin{pmatrix} 12 & 25 & 8 \\\\ 34 & 17 & 46 \\\\ 53 & 29 & 61 \\end{pmatrix}$. Nilai dari $a_{23} + a_{31} - a_{12}$ adalah...",
       "pilihan_jawaban": [
-        "A. 64",
-        "B. 70",
-        "C. 74",
-        "D. 78",
-        "E. 82"
+        "a. $64$",
+        "b. $70$",
+        "c. $74$",
+        "d. $78$",
+        "e. $82$"
       ],
       "kunci_jawaban": "C"
     },
     {
       "id_soal": 13,
-      "teks_pertanyaan": "Diketahui A = [[2, 5], [1, 3]] dan B = [[4, 1], [6, 2]]. Hasil A + B adalah...",
+      "teks_pertanyaan": "Diketahui $A = \\begin{pmatrix} 2 & 5 \\\\ 1 & 3 \\end{pmatrix}$ dan $B = \\begin{pmatrix} 4 & 1 \\\\ 6 & 2 \\end{pmatrix}$. Hasil $A + B$ adalah...",
       "pilihan_jawaban": [
-        "A. [[6, 6], [7, 5]]",
-        "B. [[6, 6], [7, 6]]",
-        "C. [[6, 6], [6, 5]]",
-        "D. [[6, 5], [7, 5]]",
-        "E. [[5, 6], [7, 5]]"
+        "a. $\\begin{pmatrix} 6 & 6 \\\\ 7 & 5 \\end{pmatrix}$",
+        "b. $\\begin{pmatrix} 6 & 6 \\\\ 7 & 6 \\end{pmatrix}$",
+        "c. $\\begin{pmatrix} 6 & 6 \\\\ 6 & 5 \\end{pmatrix}$",
+        "d. $\\begin{pmatrix} 6 & 5 \\\\ 7 & 5 \\end{pmatrix}$",
+        "e. $\\begin{pmatrix} 5 & 6 \\\\ 7 & 5 \\end{pmatrix}$"
       ],
       "kunci_jawaban": "A"
     },
     {
       "id_soal": 14,
-      "teks_pertanyaan": "Diketahui A = [[3, 1], [2, 5]] dan B = [[6, 4], [1, 7]]. Hasil A − B adalah...",
+      "teks_pertanyaan": "Diketahui $A = \\begin{pmatrix} 3 & 1 \\\\ 2 & 5 \\end{pmatrix}$ dan $B = \\begin{pmatrix} 6 & 4 \\\\ 1 & 7 \\end{pmatrix}$. Hasil $A - B$ adalah...",
       "pilihan_jawaban": [
-        "A. [[-3, -3], [1, -2]]",
-        "B. [[-3, -3], [-1, -2]]",
-        "C. [[-3, -3], [1, 2]]",
-        "D. [[3, 3], [1, -2]]",
-        "E. [[-3, 3], [1, -2]]"
+        "a. $\\begin{pmatrix} 3 & -3 \\\\ 1 & -2 \\end{pmatrix}$",
+        "b. $\\begin{pmatrix} -3 & 3 \\\\ 1 & 2 \\end{pmatrix}$",
+        "c. $\\begin{pmatrix} -3 & -3 \\\\ -1 & -2 \\end{pmatrix}$",
+        "d. $\\begin{pmatrix} 3 & 3 \\\\ 1 & 2 \\end{pmatrix}$",
+        "e. $\\begin{pmatrix} -3 & -3 \\\\ 1 & -2 \\end{pmatrix}$"
       ],
-      "kunci_jawaban": "A"
+      "kunci_jawaban": "E"
     },
     {
       "id_soal": 15,
-      "teks_pertanyaan": "Diketahui A = [[2, 1], [3, 4]] dan B = [[5, 2], [1, 3]]. Hasil A × B adalah...",
+      "teks_pertanyaan": "Diketahui $A = \\begin{pmatrix} 2 & 1 \\\\ 3 & 4 \\end{pmatrix}$ dan $B = \\begin{pmatrix} 5 & 2 \\\\ 1 & 3 \\end{pmatrix}$. Hasil $A \\times B$ adalah...",
       "pilihan_jawaban": [
-        "A. [[11, 7], [19, 18]]",
-        "B. [[11, 7], [19, 17]]",
-        "C. [[11, 6], [19, 18]]",
-        "D. [[10, 7], [19, 18]]",
-        "E. [[11, 7], [18, 18]]"
+        "a. $\\begin{pmatrix} 11 & 7 \\\\ 19 & 18 \\end{pmatrix}$",
+        "b. $\\begin{pmatrix} 11 & 7 \\\\ 19 & 17 \\end{pmatrix}$",
+        "c. $\\begin{pmatrix} 11 & 6 \\\\ 19 & 18 \\end{pmatrix}$",
+        "d. $\\begin{pmatrix} 10 & 7 \\\\ 19 & 18 \\end{pmatrix}$",
+        "e. $\\begin{pmatrix} 11 & 7 \\\\ 18 & 18 \\end{pmatrix}$"
       ],
       "kunci_jawaban": "A"
     },
     {
       "id_soal": 16,
-      "teks_pertanyaan": "Diketahui A = [[1, 2], [3, 4]]. Hasil dari A² adalah...",
+      "teks_pertanyaan": "Diketahui $A = \\begin{pmatrix} 1 & 2 \\\\ 3 & 4 \\end{pmatrix}$. Hasil dari $A^2$ adalah...",
       "pilihan_jawaban": [
-        "A. [[7, 10], [15, 22]]",
-        "B. [[7, 10], [15, 21]]",
-        "C. [[7, 9], [15, 22]]",
-        "D. [[6, 10], [15, 22]]",
-        "E. [[7, 10], [14, 22]]"
+        "a. $\\begin{pmatrix} 7 & 10 \\\\ 15 & 22 \\end{pmatrix}$",
+        "b. $\\begin{pmatrix} 7 & 10 \\\\ 15 & 21 \\end{pmatrix}$",
+        "c. $\\begin{pmatrix} 7 & 9 \\\\ 15 & 22 \\end{pmatrix}$",
+        "d. $\\begin{pmatrix} 6 & 10 \\\\ 15 & 22 \\end{pmatrix}$",
+        "e. $\\begin{pmatrix} 7 & 10 \\\\ 14 & 22 \\end{pmatrix}$"
       ],
       "kunci_jawaban": "A"
     },
     {
       "id_soal": 17,
-      "teks_pertanyaan": "Diketahui A = [[13, 26, 39], [52, 65, 78], [91, 104, 117]]. Hasil dari 3A adalah...",
+      "teks_pertanyaan": "Diketahui $A = \\begin{pmatrix} 13 & 26 & 39 \\\\ 52 & 65 & 78 \\\\ 91 & 104 & 117 \\end{pmatrix}$. Hasil dari $3A$ adalah...",
       "pilihan_jawaban": [
-        "A. [[39, 78, 117], [156, 195, 234], [273, 312, 351]]",
-        "B. [[39, 78, 117], [156, 195, 234], [273, 312, 350]]",
-        "C. [[39, 78, 117], [156, 195, 235], [273, 312, 351]]",
-        "D. [[39, 78, 117], [156, 196, 234], [273, 312, 351]]",
-        "E. [[39, 78, 118], [156, 195, 234], [273, 312, 351]]"
+        "a. $\\begin{pmatrix} 39 & 78 & 117 \\\\ 156 & 195 & 234 \\\\ 273 & 312 & 351 \\end{pmatrix}$",
+        "b. $\\begin{pmatrix} 39 & 78 & 117 \\\\ 156 & 195 & 234 \\\\ 273 & 312 & 350 \\end{pmatrix}$",
+        "c. $\\begin{pmatrix} 39 & 78 & 117 \\\\ 156 & 195 & 235 \\\\ 273 & 312 & 351 \\end{pmatrix}$",
+        "d. $\\begin{pmatrix} 39 & 78 & 117 \\\\ 156 & 196 & 234 \\\\ 273 & 312 & 351 \\end{pmatrix}$",
+        "e. $\\begin{pmatrix} 39 & 78 & 118 \\\\ 156 & 195 & 234 \\\\ 273 & 312 & 351 \\end{pmatrix}$"
       ],
       "kunci_jawaban": "A"
     },
     {
       "id_soal": 18,
-      "teks_pertanyaan": "Diketahui A = [[3, 2, 1], [1, 4, 2], [2, 1, 5]] dan B = [[1, 0, 2], [3, 1, 0], [0, 2, 1]]. Hasil dari AB adalah...",
+      "teks_pertanyaan": "Diketahui $A = \\begin{pmatrix} 3 & 2 & 1 \\\\ 1 & 4 & 2 \\\\ 2 & 1 & 5 \\end{pmatrix}$ dan $B = \\begin{pmatrix} 1 & 0 & 2 \\\\ 3 & 1 & 0 \\\\ 0 & 2 & 1 \\end{pmatrix}$. Hasil dari $AB$ adalah...",
       "pilihan_jawaban": [
-        "A. [[9, 4, 7], [13, 8, 4], [5, 11, 9]]",
-        "B. [[9, 4, 7], [13, 8, 4], [5, 11, 8]]",
-        "C. [[9, 4, 7], [13, 7, 4], [5, 11, 9]]",
-        "D. [[9, 4, 7], [12, 8, 4], [5, 11, 9]]",
-        "E. [[9, 4, 6], [13, 8, 4], [5, 11, 9]]"
+        "a. $\\begin{pmatrix} 9 & 4 & 7 \\\\ 13 & 8 & 4 \\\\ 5 & 11 & 9 \\end{pmatrix}$",
+        "b. $\\begin{pmatrix} 9 & 4 & 7 \\\\ 13 & 8 & 4 \\\\ 5 & 11 & 8 \\end{pmatrix}$",
+        "c. $\\begin{pmatrix} 9 & 4 & 7 \\\\ 13 & 7 & 4 \\\\ 5 & 11 & 9 \\end{pmatrix}$",
+        "d. $\\begin{pmatrix} 9 & 4 & 7 \\\\ 12 & 8 & 4 \\\\ 5 & 11 & 9 \\end{pmatrix}$",
+        "e. $\\begin{pmatrix} 9 & 4 & 6 \\\\ 13 & 8 & 4 \\\\ 5 & 11 & 9 \\end{pmatrix}$"
       ],
       "kunci_jawaban": "A"
     },
     {
       "id_soal": 19,
-      "teks_pertanyaan": "Diketahui A = [[1, 2, 0], [3, 1, 4], [0, 2, 1]]. Hasil dari A² adalah...",
+      "teks_pertanyaan": "Diketahui $A = \\begin{pmatrix} 1 & 2 & 0 \\\\ 3 & 1 & 4 \\\\ 0 & 2 & 1 \\end{pmatrix}$. Hasil dari $A^2$ adalah...",
       "pilihan_jawaban": [
-        "A. [[7, 4, 8], [6, 15, 8], [6, 4, 9]]",
-        "B. [[7, 4, 8], [6, 15, 8], [6, 4, 8]]",
-        "C. [[7, 4, 8], [6, 14, 8], [6, 4, 9]]",
-        "D. [[7, 4, 8], [6, 15, 7], [6, 4, 9]]",
-        "E. [[7, 4, 8], [5, 15, 8], [6, 4, 9]]"
+        "a. $\\begin{pmatrix} 7 & 4 & 8 \\\\ 6 & 15 & 8 \\\\ 6 & 4 & 9 \\end{pmatrix}$",
+        "b. $\\begin{pmatrix} 7 & 4 & 8 \\\\ 6 & 15 & 8 \\\\ 6 & 4 & 8 \\end{pmatrix}$",
+        "c. $\\begin{pmatrix} 7 & 4 & 8 \\\\ 6 & 14 & 8 \\\\ 6 & 4 & 9 \\end{pmatrix}$",
+        "d. $\\begin{pmatrix} 7 & 4 & 8 \\\\ 6 & 15 & 7 \\\\ 6 & 4 & 9 \\end{pmatrix}$",
+        "e. $\\begin{pmatrix} 7 & 4 & 8 \\\\ 5 & 15 & 8 \\\\ 6 & 4 & 9 \\end{pmatrix}$"
       ],
       "kunci_jawaban": "A"
     },
     {
       "id_soal": 20,
-      "teks_pertanyaan": "Diketahui matriks A = [[2, 5, 8], [1, 4, 7], [3, 6, 9]]. Transpose matriks A adalah...",
+      "teks_pertanyaan": "Diketahui matriks $A = \\begin{pmatrix} 2 & 5 & 8 \\\\ 1 & 4 & 7 \\\\ 3 & 6 & 9 \\end{pmatrix}$. Transpose matriks $A$ adalah...",
       "pilihan_jawaban": [
-        "A. [[2, 1, 3], [5, 4, 6], [8, 7, 9]]",
-        "B. [[9, 6, 3], [7, 4, 1], [8, 5, 2]]",
-        "C. [[2, 5, 8], [1, 4, 7], [3, 6, 9]]",
-        "D. [[2, 1, 8], [5, 4, 7], [3, 6, 9]]",
-        "E. [[2, 5, 3], [1, 4, 6], [8, 7, 9]]"
+        "a. $\\begin{pmatrix} 2 & 1 & 3 \\\\ 5 & 4 & 6 \\\\ 8 & 7 & 9 \\end{pmatrix}$",
+        "b. $\\begin{pmatrix} 9 & 6 & 3 \\\\ 7 & 4 & 1 \\\\ 8 & 5 & 2 \\end{pmatrix}$",
+        "c. $\\begin{pmatrix} 2 & 5 & 8 \\\\ 1 & 4 & 7 \\\\ 3 & 6 & 9 \\end{pmatrix}$",
+        "d. $\\begin{pmatrix} 2 & 1 & 8 \\\\ 5 & 4 & 7 \\\\ 3 & 6 & 9 \\end{pmatrix}$",
+        "e. $\\begin{pmatrix} 2 & 5 & 3 \\\\ 1 & 4 & 6 \\\\ 8 & 7 & 9 \\end{pmatrix}$"
       ],
       "kunci_jawaban": "A"
     },
     {
       "id_soal": 21,
-      "teks_pertanyaan": "Diketahui matriks A = [[3, 7], [5, 2]]. Transpose matriks A adalah...",
+      "teks_pertanyaan": "Diketahui matriks $A = \\begin{pmatrix} 3 & 7 \\\\ 5 & 2 \\end{pmatrix}$. Transpose matriks $A$ adalah...",
       "pilihan_jawaban": [
-        "A. [[3, 5], [7, 2]]",
-        "B. [[2, 7], [5, 3]]",
-        "C. [[3, 7], [5, 2]]",
-        "D. [[7, 3], [2, 5]]",
-        "E. [[5, 3], [2, 7]]"
+        "a. $\\begin{pmatrix} 3 & 5 \\\\ 7 & 2 \\end{pmatrix}$",
+        "b. $\\begin{pmatrix} 2 & 7 \\\\ 5 & 3 \\end{pmatrix}$",
+        "c. $\\begin{pmatrix} 3 & 7 \\\\ 5 & 2 \\end{pmatrix}$",
+        "d. $\\begin{pmatrix} 7 & 3 \\\\ 2 & 5 \\end{pmatrix}$",
+        "e. $\\begin{pmatrix} 5 & 3 \\\\ 2 & 7 \\end{pmatrix}$"
       ],
       "kunci_jawaban": "A"
     },
     {
       "id_soal": 22,
-      "teks_pertanyaan": "Diketahui matriks B = [[4, 1, 6], [2, 8, 3]]. Ordo matriks Bᵀ adalah...",
+      "teks_pertanyaan": "Diketahui matriks $B = \\begin{pmatrix} 4 & 1 & 6 \\\\ 2 & 8 & 3 \\end{pmatrix}$. Ordo matriks $B^T$ adalah...",
       "pilihan_jawaban": [
-        "A. 2 × 3",
-        "B. 3 × 2",
-        "C. 2 × 2",
-        "D. 3 × 3",
-        "E. 1 × 3"
+        "a. $2 \\times 3$",
+        "b. $3 \\times 2$",
+        "c. $2 \\times 2$",
+        "d. $3 \\times 3$",
+        "e. $1 \\times 3$"
       ],
       "kunci_jawaban": "B"
     },
     {
       "id_soal": 23,
-      "teks_pertanyaan": "Diketahui P = [[1, 2], [3, 5]] dan Q = [[4, 1], [2, 3]]. Hasil dari (P × Q)ᵀ adalah...",
+      "teks_pertanyaan": "Diketahui $P = \\begin{pmatrix} 1 & 2 \\\\ 3 & 5 \\end{pmatrix}$ dan $Q = \\begin{pmatrix} 4 & 1 \\\\ 2 & 3 \\end{pmatrix}$. Hasil dari $(P \\times Q)^T$ adalah...",
       "pilihan_jawaban": [
-        "A. [[8, 22], [7, 18]]",
-        "B. [[8, 7], [22, 18]]",
-        "C. [[18, 22], [7, 8]]",
-        "D. [[8, 22], [18, 7]]",
-        "E. [[7, 18], [8, 22]]"
+        "a. $\\begin{pmatrix} 8 & 22 \\\\ 7 & 18 \\end{pmatrix}$",
+        "b. $\\begin{pmatrix} 8 & 7 \\\\ 22 & 18 \\end{pmatrix}$",
+        "c. $\\begin{pmatrix} 18 & 22 \\\\ 7 & 8 \\end{pmatrix}$",
+        "d. $\\begin{pmatrix} 8 & 22 \\\\ 18 & 7 \\end{pmatrix}$",
+        "e. $\\begin{pmatrix} 7 & 18 \\\\ 8 & 22 \\end{pmatrix}$"
       ],
       "kunci_jawaban": "A"
     },
     {
       "id_soal": 24,
-      "teks_pertanyaan": "Diketahui A = [[1, 3, 5], [2, 4, 6], [7, 8, 9]] dan B = [[9, 7, 5], [8, 6, 4], [1, 2, 3]]. Hasil dari Aᵀ − Bᵀ adalah...",
+      "teks_pertanyaan": "Diketahui $A = \\begin{pmatrix} 1 & 3 & 5 \\\\ 2 & 4 & 6 \\\\ 7 & 8 & 9 \\end{pmatrix}$ dan $B = \\begin{pmatrix} 9 & 7 & 5 \\\\ 8 & 6 & 4 \\\\ 1 & 2 & 3 \\end{pmatrix}$. Hasil dari $A^T - B^T$ adalah...",
       "pilihan_jawaban": [
-        "A. [[-8, -6, 6], [-4, -2, 6], [0, 2, 6]]",
-        "B. [[-8, -6, 6], [-4, -2, 6], [0, 2, 5]]",
-        "C. [[-8, -6, 6], [-4, -2, 5], [0, 2, 6]]",
-        "D. [[-8, -5, 6], [-4, -2, 6], [0, 2, 6]]",
-        "E. [[-8, -6, 6], [-3, -2, 6], [0, 2, 6]]"
+        "a. $\\begin{pmatrix} -8 & -6 & 6 \\\\ -4 & -2 & 6 \\\\ 0 & 2 & 6 \\end{pmatrix}$",
+        "b. $\\begin{pmatrix} -8 & -6 & 6 \\\\ -4 & -2 & 6 \\\\ 0 & 2 & 5 \\end{pmatrix}$",
+        "c. $\\begin{pmatrix} 8 & 6 & 6 \\\\ 4 & 2 & 5 \\\\ 0 & 2 & 6 \\end{pmatrix}$",
+        "d. $\\begin{pmatrix} 8 & 5 & 6 \\\\ 4 & 2 & 6 \\\\ 0 & 2 & 6 \\end{pmatrix}$",
+        "e. $\\begin{pmatrix} -8 & -6 & 6 \\\\ -3 & -2 & 6 \\\\ 0 & 2 & 6 \\end{pmatrix}$"
       ],
       "kunci_jawaban": "A"
     },
     {
       "id_soal": 25,
-      "teks_pertanyaan": "Diketahui [[5, 3y], [9, 12]] = [[5, 21], [9, 12]]. Nilai y adalah...",
+      "teks_pertanyaan": "Diketahui $\\begin{pmatrix} 5 & 3y \\\\ 9 & 12 \\end{pmatrix} = \\begin{pmatrix} 5 & 21 \\\\ 9 & 12 \\end{pmatrix}$. Nilai $y$ adalah...",
       "pilihan_jawaban": [
-        "A. 4",
-        "B. 5",
-        "C. 6",
-        "D. 7",
-        "E. 8"
+        "a. $4$",
+        "b. $5$",
+        "c. $6$",
+        "d. $7$",
+        "e. $8$"
       ],
       "kunci_jawaban": "D"
     },
     {
       "id_soal": 26,
-      "teks_pertanyaan": "Diketahui [[2x, 6], [8, 10]] = [[14, 6], [8, 10]]. Nilai x adalah...",
+      "teks_pertanyaan": "Diketahui $\\begin{pmatrix} 2x & 6 \\\\ 8 & 10 \\end{pmatrix} = \\begin{pmatrix} 14 & 6 \\\\ 8 & 10 \\end{pmatrix}$. Nilai $x$ adalah...",
       "pilihan_jawaban": [
-        "A. 3",
-        "B. 5",
-        "C. 7",
-        "D. 9",
-        "E. 11"
+        "a. $3$",
+        "b. $5$",
+        "c. $7$",
+        "d. $9$",
+        "e. $11$"
       ],
       "kunci_jawaban": "C"
     },
     {
       "id_soal": 27,
-      "teks_pertanyaan": "Diketahui [[2x, 1], [3, 4]] [[3, 2], [1, y]] = [[13, 11], [13, 18]]. Nilai x + y adalah...",
+      "teks_pertanyaan": "Diketahui $\\begin{pmatrix} 2x & 1 \\\\ 3 & 4 \\end{pmatrix} \\begin{pmatrix} 3 & 2 \\\\ 1 & y \\end{pmatrix} = \\begin{pmatrix} 13 & 11 \\\\ 13 & 18 \\end{pmatrix}$. Nilai $x + y$ adalah...",
       "pilihan_jawaban": [
-        "A. 5",
-        "B. 6",
-        "C. 7",
-        "D. 8",
-        "E. 9"
+        "a. $5$",
+        "b. $6$",
+        "c. $7$",
+        "d. $8$",
+        "e. $9$"
       ],
       "kunci_jawaban": "A"
     },
     {
       "id_soal": 28,
-      "teks_pertanyaan": "Diketahui [[3x, 2], [5, 4y]] = [[12, 2], [5, 20]]. Nilai x + y adalah...",
+      "teks_pertanyaan": "Diketahui $\\begin{pmatrix} 3x & 2 \\\\ 5 & 4y \\end{pmatrix} = \\begin{pmatrix} 12 & 2 \\\\ 5 & 20 \\end{pmatrix}$. Nilai $x + y$ adalah...",
       "pilihan_jawaban": [
-        "A. 6",
-        "B. 7",
-        "C. 8",
-        "D. 9",
-        "E. 10"
+        "a. $6$",
+        "b. $7$",
+        "c. $8$",
+        "d. $9$",
+        "e. $10$"
       ],
       "kunci_jawaban": "D"
     },
     {
       "id_soal": 29,
-      "teks_pertanyaan": "Diketahui [[2, x], [4, 3]] [[1, 2], [5, y]] = [[17, 19], [19, 23]]. Nilai x · y adalah...",
+      "teks_pertanyaan": "Diketahui $\\begin{pmatrix} 2 & x \\\\ 4 & 3 \\end{pmatrix} \\begin{pmatrix} 1 & 2 \\\\ 5 & y \\end{pmatrix} = \\begin{pmatrix} 17 & 19 \\\\ 19 & 23 \\end{pmatrix}$. Nilai $x \\cdot y$ adalah...",
       "pilihan_jawaban": [
-        "A. 6",
-        "B. 8",
-        "C. 10",
-        "D. 12",
-        "E. 15"
+        "a. $6$",
+        "b. $8$",
+        "c. $10$",
+        "d. $12$",
+        "e. $15$"
       ],
       "kunci_jawaban": "E"
     },
     {
       "id_soal": 30,
-      "teks_pertanyaan": "Diketahui [[3x, 5], [2y, 7]] + [[4, 1], [6, 3]] = [[25, 6], [14, 10]]. Nilai x − y adalah...",
+      "teks_pertanyaan": "Diketahui $\\begin{pmatrix} 3x & 5 \\\\ 2y & 7 \\end{pmatrix} + \\begin{pmatrix} 4 & 1 \\\\ 6 & 3 \\end{pmatrix} = \\begin{pmatrix} 25 & 6 \\\\ 14 & 10 \\end{pmatrix}$. Nilai $x - y$ adalah...",
       "pilihan_jawaban": [
-        "A. 1",
-        "B. 2",
-        "C. 3",
-        "D. 4",
-        "E. 5"
+        "a. $1$",
+        "b. $2$",
+        "c. $3$",
+        "d. $4$",
+        "e. $5$"
       ],
       "kunci_jawaban": "C"
     },
     {
       "id_soal": 31,
-      "teks_pertanyaan": "Diketahui f(x) = 2x − 5 dan g(x) = x + 3. Hasil dari (f ∘ g)(x) adalah...",
+      "teks_pertanyaan": "Diketahui $f(x) = 2x - 5$ dan $g(x) = x + 3$. Hasil dari $(f \\circ g)(x)$ adalah...",
       "pilihan_jawaban": [
-        "A. 2x + 1",
-        "B. 2x − 2",
-        "C. 2x + 8",
-        "D. 2x − 8",
-        "E. 2x + 11"
+        "a. $2x + 1$",
+        "b. $2x - 2$",
+        "c. $2x + 8$",
+        "d. $2x - 8$",
+        "e. $2x + 11$"
       ],
       "kunci_jawaban": "A"
     },
     {
       "id_soal": 32,
-      "teks_pertanyaan": "Diketahui f(x) = 3x + 6. Fungsi invers f⁻¹(x) adalah...",
+      "teks_pertanyaan": "Diketahui $f(x) = 3x + 6$. Fungsi invers $f^{-1}(x)$ adalah...",
       "pilihan_jawaban": [
-        "A. (x − 6) / 3",
-        "B. (x + 6) / 3",
-        "C. (x / 3) − 6",
-        "D. 3x − 6",
-        "E. 3 / (x − 6)"
+        "a. $\\frac{x - 6}{3}$",
+        "b. $\\frac{x + 6}{3}$",
+        "c. $\\frac{x}{3} - 6$",
+        "d. $3x - 6$",
+        "e. $\\frac{3}{x - 6}$"
       ],
       "kunci_jawaban": "A"
     },
     {
       "id_soal": 33,
-      "teks_pertanyaan": "Diketahui f(x) = 4x − 1. Nilai f⁻¹(7) adalah...",
+      "teks_pertanyaan": "Diketahui $f(x) = 4x - 1$. Nilai $f^{-1}(7)$ adalah...",
       "pilihan_jawaban": [
-        "A. 1",
-        "B. 2",
-        "C. 3",
-        "D. 4",
-        "E. 5"
+        "a. $1$",
+        "b. $2$",
+        "c. $3$",
+        "d. $4$",
+        "e. $5$"
       ],
       "kunci_jawaban": "B"
     },
     {
       "id_soal": 34,
-      "teks_pertanyaan": "Diketahui f(x) = x² + 1 dan g(x) = 2x. Hasil dari (g ∘ f)(x) adalah...",
+      "teks_pertanyaan": "Diketahui $f(x) = x^2 + 1$ dan $g(x) = 2x$. Hasil dari $(g \\circ f)(x)$ adalah...",
       "pilihan_jawaban": [
-        "A. 2x² + 1",
-        "B. 2x² + 2",
-        "C. 4x² + 1",
-        "D. 2x² − 2",
-        "E. 4x² + 2"
+        "a. $2x^2 + 1$",
+        "b. $2x^2 + 2$",
+        "c. $4x^2 + 1$",
+        "d. $2x^2 - 2$",
+        "e. $4x^2 + 2$"
       ],
       "kunci_jawaban": "B"
     },
     {
       "id_soal": 35,
-      "teks_pertanyaan": "Diketahui f(x) = 2x + 1 dan g(x) = 3x − 4. Hasil dari (f ∘ g)(2) adalah...",
+      "teks_pertanyaan": "Diketahui $f(x) = 2x + 1$ dan $g(x) = 3x - 4$. Hasil dari $(f \\circ g)(2)$ adalah...",
       "pilihan_jawaban": [
-        "A. 3",
-        "B. 5",
-        "C. 7",
-        "D. 9",
-        "E. 11"
+        "a. $3$",
+        "b. $5$",
+        "c. $7$",
+        "d. $9$",
+        "e. $11$"
       ],
       "kunci_jawaban": "B"
     },
     {
       "id_soal": 36,
-      "teks_pertanyaan": "Diketahui f(x) = x + 2 dan g(x) = x² − 3. Hasil dari (g ∘ f)(x) adalah...",
+      "teks_pertanyaan": "Diketahui $f(x) = x + 2$ dan $g(x) = x^2 - 3$. Hasil dari $(g \\circ f)(x)$ adalah...",
       "pilihan_jawaban": [
-        "A. x² + 4x + 1",
-        "B. x² + 4x − 1",
-        "C. x² + 2x + 1",
-        "D. x² − 4x + 1",
-        "E. x² + 4x + 7"
+        "a. $x^2 + 4x + 1$",
+        "b. $x^2 + 4x - 1$",
+        "c. $x^2 + 2x + 1$",
+        "d. $x^2 - 4x + 1$",
+        "e. $x^2 + 4x + 7$"
       ],
       "kunci_jawaban": "A"
     },
@@ -442,47 +442,47 @@
       "id_soal": 37,
       "teks_pertanyaan": "Fungsi yang sekaligus injektif dan surjektif disebut fungsi...",
       "pilihan_jawaban": [
-        "A. Konstan",
-        "B. Identitas",
-        "C. Bijektif (korespondensi satu-satu)",
-        "D. Linear",
-        "E. Kuadrat"
+        "a. Konstan",
+        "b. Identitas",
+        "c. Bijektif (korespondensi satu-satu)",
+        "d. Linear",
+        "e. Kuadrat"
       ],
       "kunci_jawaban": "C"
     },
     {
       "id_soal": 38,
-      "teks_pertanyaan": "Diketahui fungsi f(x) = 2x − 6, nilai dari fungsi f(−12) adalah...",
+      "teks_pertanyaan": "Diketahui fungsi $f(x) = 2x - 6$, nilai dari fungsi $f(-12)$ adalah...",
       "pilihan_jawaban": [
-        "A. −30",
-        "B. −18",
-        "C. −6",
-        "D. 18",
-        "E. 30"
+        "a. $-30$",
+        "b. $-18$",
+        "c. $-6$",
+        "d. $18$",
+        "e. $30$"
       ],
       "kunci_jawaban": "A"
     },
     {
       "id_soal": 39,
-      "teks_pertanyaan": "Diketahui fungsi f(x) = x² − 3x + 9, nilai dari fungsi f(−4) adalah...",
+      "teks_pertanyaan": "Diketahui fungsi $f(x) = x^2 - 3x + 9$, nilai dari fungsi $f(-4)$ adalah...",
       "pilihan_jawaban": [
-        "A. −37",
-        "B. −13",
-        "C. 5",
-        "D. 13",
-        "E. 37"
+        "a. $-37$",
+        "b. $-13$",
+        "c. $5$",
+        "d. $13$",
+        "e. $37$"
       ],
       "kunci_jawaban": "E"
     },
     {
       "id_soal": 40,
-      "teks_pertanyaan": "Diketahui f(x) = 2x + 1 dan g(x) = x². Berapakah nilai (f ∘ g)(2) adalah...",
+      "teks_pertanyaan": "Diketahui $f(x) = 2x + 1$ dan $g(x) = x^2$. Berapakah nilai $(f \\circ g)(2)$ adalah ....",
       "pilihan_jawaban": [
-        "A. 5",
-        "B. 9",
-        "C. 11",
-        "D. 8",
-        "E. 12"
+        "a. $5$",
+        "b. $9$",
+        "c. $11$",
+        "d. $8$",
+        "e. $12$"
       ],
       "kunci_jawaban": "B"
     }
