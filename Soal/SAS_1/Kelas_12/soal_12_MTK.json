@@ -1,0 +1,490 @@
+{
+  "metadata": {
+    "mata_pelajaran": "Matematika",
+    "jenis_ujian": "ASAS_GANJIL",
+    "jumlah_soal": 40,
+    "durasi_menit": 60
+  },
+  "bank_soal": [
+    {
+      "id_soal": 1,
+      "teks_pertanyaan": "Permutasi adalah...",
+      "pilihan_jawaban": [
+        "a. Susunan objek yang tidak memperhatikan urutan",
+        "b. Pemilihan objek yang selalu menggunakan seluruh objek",
+        "c. Susunan objek yang memperhatikan urutan",
+        "d. Pemilihan objek dengan pengulangan",
+        "e. Penjumlahan beberapa objek"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 2,
+      "teks_pertanyaan": "Kombinasi adalah...",
+      "pilihan_jawaban": [
+        "a. Susunan objek dengan memperhatikan urutan",
+        "b. Pemilihan objek yang tidak memperhatikan urutan",
+        "c. Penyusunan objek secara melingkar",
+        "d. Penyusunan semua objek yang tersedia",
+        "e. Pemilihan objek dengan pengulangan"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 3,
+      "teks_pertanyaan": "Nilai dari $P(10,4) = ....$",
+      "pilihan_jawaban": [
+        "a. $210$",
+        "b. $840$",
+        "c. $1.680$",
+        "d. $3.024$",
+        "e. $5.040$"
+      ],
+      "kunci_jawaban": "E"
+    },
+    {
+      "id_soal": 4,
+      "teks_pertanyaan": "Nilai dari $C(10,2) \\times C(6,3) = ...$",
+      "pilihan_jawaban": [
+        "a. $720$",
+        "b. $780$",
+        "c. $840$",
+        "d. $900$",
+        "e. $1.000$"
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 5,
+      "teks_pertanyaan": "Manakah kegiatan berikut yang merupakan contoh permutasi?",
+      "pilihan_jawaban": [
+        "a. Memilih $4$ siswa untuk menjadi anggota kelompok",
+        "b. Memilih $3$ siswa untuk mengikuti lomba",
+        "c. Memilih $6$ buku untuk dipinjam",
+        "d. Menentukan juara $1, 2, 3,$ dan $4$ dalam suatu perlombaan",
+        "e. Memilih $7$ siswa untuk menjadi anggota kelas"
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 6,
+      "teks_pertanyaan": "Manakah dari kegiatan berikut yang bukan merupakan contoh permutasi?",
+      "pilihan_jawaban": [
+        "a. Menyusun $4$ buku berbeda pada rak",
+        "b. Membuat kode PIN $6$ angka berbeda",
+        "c. Menentukan ketua, sekretaris, dan bendahara dari $10$ calon",
+        "d. Memilih $3$ siswa untuk menjadi anggota kelompok",
+        "e. Menyusun huruf dari kata \"MELATI\""
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 7,
+      "teks_pertanyaan": "Seseorang ingin membuat kode loker yang terdiri dari $4$ angka berbeda. Jika ia menggunakan angka $1\\text{-}2\\text{-}3\\text{-}4$, maka kode itu tidak akan bisa membuka loker jika ia memasukkan $4\\text{-}3\\text{-}2\\text{-}1$. Hal ini menunjukkan bahwa masalah tersebut harus diselesaikan dengan...",
+      "pilihan_jawaban": [
+        "a. Kombinasi $C(10,4)$",
+        "b. Permutasi $P(10,4)$",
+        "c. Aturan Perkalian $10 \\times 10 \\times 10 \\times 10$",
+        "d. Kombinasi dengan pengulangan",
+        "e. Permutasi siklis"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 8,
+      "teks_pertanyaan": "Ibu pergi ke pasar dan ingin membeli $5$ jenis buah dari $12$ jenis buah yang tersedia di kios. Urutan buah yang dimasukkan ke dalam keranjang tidak menjadi masalah bagi Ibu. Banyaknya cara Ibu memilih buah adalah...",
+      "pilihan_jawaban": [
+        "a. $P(12,5) = 95.040$",
+        "b. $12! = 479.001.600$",
+        "c. $C(12,5) = 792$",
+        "d. $5! = 120$",
+        "e. $12^5 = 248.832$"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 9,
+      "teks_pertanyaan": "Manakah dari pernyataan berikut yang merupakan penerapan kombinasi dalam kehidupan sehari-hari?",
+      "pilihan_jawaban": [
+        "a. Menyusun struktur organisasi (Ketua, Sekretaris, Bendahara)",
+        "b. Menentukan juara $1, 2,$ dan $3$ perlombaan",
+        "c. Memilih $5$ siswa untuk menjadi anggota kelompok",
+        "d. Membuat plat nomor kendaraan yang terdiri dari angka dan huruf",
+        "e. Menyusun kata-kata baru dari huruf \"PELAJARAN\""
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 10,
+      "teks_pertanyaan": "Dalam sebuah pertemuan, $10$ orang akan duduk melingkar. Banyaknya susunan tempat duduk yang mungkin adalah...",
+      "pilihan_jawaban": [
+        "a. $362.880$",
+        "b. $725.760$",
+        "c. $1.814.400$",
+        "d. $3.628.800$",
+        "e. $7.257.600$"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 11,
+      "teks_pertanyaan": "Banyaknya cara $6$ orang duduk melingkar jika $2$ orang tertentu harus selalu berdampingan adalah...",
+      "pilihan_jawaban": [
+        "a. $24$",
+        "b. $48$",
+        "c. $72$",
+        "d. $96$",
+        "e. $120$"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 12,
+      "teks_pertanyaan": "Himpunan semua hasil yang mungkin dari suatu percobaan disebut...",
+      "pilihan_jawaban": [
+        "a. Titik sampel",
+        "b. Ruang sampel",
+        "c. Kejadian",
+        "d. Peluang",
+        "e. Komplemen"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 13,
+      "teks_pertanyaan": "Sebuah dadu dilempar satu kali. Banyaknya titik sampel adalah...",
+      "pilihan_jawaban": [
+        "a. $2$",
+        "b. $4$",
+        "c. $6$",
+        "d. $8$",
+        "e. $12$"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 14,
+      "teks_pertanyaan": "Dua buah koin dilempar bersamaan. Ruang sampelnya adalah...",
+      "pilihan_jawaban": [
+        "a. $\\{A, G\\}$",
+        "b. $\\{AA, AG, GA, GG\\}$",
+        "c. $\\{AA, GG\\}$",
+        "d. $\\{A, G, AA, GG\\}$",
+        "e. $\\{AG, GA\\}$"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 15,
+      "teks_pertanyaan": "Sebuah koin dan sebuah dadu dilempar bersamaan. Banyaknya titik sampel adalah...",
+      "pilihan_jawaban": [
+        "a. $6$",
+        "b. $8$",
+        "c. $10$",
+        "d. $12$",
+        "e. $14$"
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 16,
+      "teks_pertanyaan": "Tiga buah koin dilempar bersamaan. Banyaknya ruang sampel adalah...",
+      "pilihan_jawaban": [
+        "a. $3$",
+        "b. $6$",
+        "c. $8$",
+        "d. $9$",
+        "e. $12$"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 17,
+      "teks_pertanyaan": "Dua dadu dilempar bersamaan. Kejadian munculnya jumlah mata dadu $7$ memiliki banyak titik sampel...",
+      "pilihan_jawaban": [
+        "a. $4$",
+        "b. $5$",
+        "c. $6$",
+        "d. $7$",
+        "e. $8$"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 18,
+      "teks_pertanyaan": "Dari $6$ calon pengurus, akan dipilih ketua, sekretaris, dan bendahara. Banyaknya susunan yang mungkin adalah...",
+      "pilihan_jawaban": [
+        "a. $20$",
+        "b. $60$",
+        "c. $120$",
+        "d. $180$",
+        "e. $216$"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 19,
+      "teks_pertanyaan": "Banyaknya susunan huruf dari kata \"BUKU\" adalah...",
+      "pilihan_jawaban": [
+        "a. $6$",
+        "b. $12$",
+        "c. $24$",
+        "d. $36$",
+        "e. $48$"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 20,
+      "teks_pertanyaan": "Dari angka $1, 2, 3, 4, 5$ akan dibentuk bilangan $3$ angka berbeda. Banyaknya bilangan yang terbentuk adalah...",
+      "pilihan_jawaban": [
+        "a. $20$",
+        "b. $40$",
+        "c. $60$",
+        "d. $80$",
+        "e. $120$"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 21,
+      "teks_pertanyaan": "Dalam sebuah kotak terdapat $5$ bola merah dan $3$ bola biru. Akan diambil $2$ bola merah dan $1$ bola biru. Banyaknya cara pengambilan adalah...",
+      "pilihan_jawaban": [
+        "a. $10$",
+        "b. $20$",
+        "c. $30$",
+        "d. $40$",
+        "e. $50$"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 22,
+      "teks_pertanyaan": "Diketahui $P(A) = 0,55$ dan $P(B) = 0,35$. Jika $A$ dan $B$ saling lepas, maka $P(A \\cup B)$ adalah...",
+      "pilihan_jawaban": [
+        "a. $0,20$",
+        "b. $0,35$",
+        "c. $0,55$",
+        "d. $0,90$",
+        "e. $1,00$"
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 23,
+      "teks_pertanyaan": "Dari $200$ siswa, $120$ siswa gemar Matematika, $90$ siswa gemar Fisika, dan $50$ siswa gemar keduanya. Peluang seorang siswa yang dipilih secara acak gemar Matematika atau Fisika adalah...",
+      "pilihan_jawaban": [
+        "a. $\\frac{3}{10}$",
+        "b. $\\frac{2}{5}$",
+        "c. $\\frac{1}{2}$",
+        "d. $\\frac{4}{5}$",
+        "e. $\\frac{9}{10}$"
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 24,
+      "teks_pertanyaan": "Sebuah dadu dilempar satu kali. Peluang muncul mata dadu genap atau mata dadu $3$ adalah...",
+      "pilihan_jawaban": [
+        "a. $\\frac{1}{3}$",
+        "b. $\\frac{1}{2}$",
+        "c. $\\frac{2}{3}$",
+        "d. $\\frac{5}{6}$",
+        "e. $1$"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 25,
+      "teks_pertanyaan": "Diketahui $P(A) = 0,60$, $P(B) = 0,45$, dan $P(A \\cap B) = 0,25$. Peluang $A$ atau $B$ adalah...",
+      "pilihan_jawaban": [
+        "a. $0,70$",
+        "b. $0,75$",
+        "c. $0,80$",
+        "d. $0,85$",
+        "e. $0,90$"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 26,
+      "teks_pertanyaan": "Dari $150$ orang, $90$ orang suka warna biru, $70$ orang suka warna hijau, dan $40$ orang suka keduanya. Peluang seseorang yang dipilih secara acak suka warna biru atau hijau adalah...",
+      "pilihan_jawaban": [
+        "a. $\\frac{2}{3}$",
+        "b. $\\frac{3}{4}$",
+        "c. $\\frac{4}{5}$",
+        "d. $\\frac{5}{6}$",
+        "e. $\\frac{7}{8}$"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 27,
+      "teks_pertanyaan": "Dalam sebuah kantong terdapat $20$ bola bernomor $1\\text{-}20$. Satu bola diambil secara acak. Peluang terambil bola bernomor kelipatan $3$ atau kelipatan $5$ adalah...",
+      "pilihan_jawaban": [
+        "a. $\\frac{2}{5}$",
+        "b. $\\frac{9}{20}$",
+        "c. $\\frac{1}{2}$",
+        "d. $\\frac{11}{20}$",
+        "e. $\\frac{3}{5}$"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 28,
+      "teks_pertanyaan": "Jika $A$ dan $B$ saling lepas dengan $P(A) = 0,42$ dan $P(B) = 0,38$, maka $P(A \\cup B)$ adalah...",
+      "pilihan_jawaban": [
+        "a. $0,04$",
+        "b. $0,38$",
+        "c. $0,42$",
+        "d. $0,80$",
+        "e. $1,00$"
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 29,
+      "teks_pertanyaan": "Dari $300$ siswa, $180$ siswa mengikuti ekstrakurikuler Pramuka, $150$ siswa mengikuti ekstrakurikuler PMR, dan $90$ siswa mengikuti keduanya. Peluang siswa yang dipilih secara acak mengikuti Pramuka atau PMR adalah...",
+      "pilihan_jawaban": [
+        "a. $\\frac{3}{5}$",
+        "b. $\\frac{2}{3}$",
+        "c. $\\frac{4}{5}$",
+        "d. $\\frac{5}{6}$",
+        "e. $\\frac{9}{10}$"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 30,
+      "teks_pertanyaan": "Dua dadu dilempar bersamaan. Peluang muncul mata dadu pertama ganjil atau jumlah kedua mata dadu $8$ adalah...",
+      "pilihan_jawaban": [
+        "a. $\\frac{1}{3}$",
+        "b. $\\frac{5}{12}$",
+        "c. $\\frac{1}{2}$",
+        "d. $\\frac{7}{12}$",
+        "e. $\\frac{2}{3}$"
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 31,
+      "teks_pertanyaan": "Sebuah dadu dilempar satu kali. Peluang muncul mata dadu prima atau kelipatan $3$ adalah...",
+      "pilihan_jawaban": [
+        "a. $\\frac{1}{3}$",
+        "b. $\\frac{1}{2}$",
+        "c. $\\frac{2}{3}$",
+        "d. $\\frac{5}{6}$",
+        "e. $1$"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 32,
+      "teks_pertanyaan": "Dalam sebuah survey terhadap $500$ orang, $320$ orang menyukai film action, $280$ orang menyukai film komedi, dan $200$ orang menyukai keduanya. Peluang seseorang yang dipilih secara acak tidak menyukai keduanya adalah...",
+      "pilihan_jawaban": [
+        "a. $\\frac{1}{5}$",
+        "b. $\\frac{1}{4}$",
+        "c. $\\frac{3}{10}$",
+        "d. $\\frac{2}{5}$",
+        "e. $\\frac{1}{2}$"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 33,
+      "teks_pertanyaan": "Dua dadu dilempar bersamaan. Peluang muncul jumlah mata dadu $7$ atau $11$ adalah...",
+      "pilihan_jawaban": [
+        "a. $\\frac{1}{6}$",
+        "b. $\\frac{2}{9}$",
+        "c. $\\frac{5}{18}$",
+        "d. $\\frac{1}{3}$",
+        "e. $\\frac{7}{18}$"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 34,
+      "teks_pertanyaan": "Diketahui $P(A \\cup B) = 0,92$, $P(A) = 0,68$, dan $P(B) = 0,54$. Nilai $P(A \\cap B)$ adalah...",
+      "pilihan_jawaban": [
+        "a. $0,20$",
+        "b. $0,25$",
+        "c. $0,30$",
+        "d. $0,35$",
+        "e. $0,40$"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 35,
+      "teks_pertanyaan": "Dari $600$ siswa, $380$ siswa lulus Matematika, $320$ siswa lulus Fisika, dan $200$ siswa lulus keduanya. Peluang siswa yang dipilih secara acak lulus Matematika atau Fisika adalah...",
+      "pilihan_jawaban": [
+        "a. $\\frac{2}{3}$",
+        "b. $\\frac{3}{4}$",
+        "c. $\\frac{4}{5}$",
+        "d. $\\frac{5}{6}$",
+        "e. $\\frac{7}{8}$"
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 36,
+      "teks_pertanyaan": "Dalam sebuah kelas terdapat $240$ siswa. $150$ siswa menyukai pelajaran Matematika, $130$ siswa menyukai pelajaran IPA, dan $80$ siswa menyukai keduanya. Peluang siswa yang dipilih secara acak tidak menyukai keduanya adalah...",
+      "pilihan_jawaban": [
+        "a. $\\frac{1}{6}$",
+        "b. $\\frac{1}{4}$",
+        "c. $\\frac{1}{3}$",
+        "d. $\\frac{5}{12}$",
+        "e. $\\frac{1}{2}$"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 37,
+      "teks_pertanyaan": "Diketahui $P(A) = \\frac{2}{3}$, $P(B) = \\frac{1}{4}$ dan $A, B$ saling lepas. Nilai $P(A \\cup B)$ adalah...",
+      "pilihan_jawaban": [
+        "a. $\\frac{1}{12}$",
+        "b. $\\frac{1}{3}$",
+        "c. $\\frac{5}{12}$",
+        "d. $\\frac{7}{12}$",
+        "e. $\\frac{11}{12}$"
+      ],
+      "kunci_jawaban": "E"
+    },
+    {
+      "id_soal": 38,
+      "teks_pertanyaan": "Diketahui $P(A) = \\frac{5}{8}$, $P(B) = \\frac{1}{4}$ dan $A, B$ saling lepas. Nilai $P(A \\cup B)$ adalah...",
+      "pilihan_jawaban": [
+        "a. $\\frac{1}{8}$",
+        "b. $\\frac{3}{8}$",
+        "c. $\\frac{1}{2}$",
+        "d. $\\frac{5}{8}$",
+        "e. $\\frac{7}{8}$"
+      ],
+      "kunci_jawaban": "E"
+    },
+    {
+      "id_soal": 39,
+      "teks_pertanyaan": "Diketahui $P(A) = \\frac{1}{3}$, $P(B) = \\frac{1}{4}$, $P(C) = \\frac{1}{6}$, dan $A, B, C$ saling lepas. Nilai $P(A \\cup B \\cup C)$ adalah...",
+      "pilihan_jawaban": [
+        "a. $\\frac{1}{4}$",
+        "b. $\\frac{1}{3}$",
+        "c. $\\frac{1}{2}$",
+        "d. $\\frac{3}{4}$",
+        "e. $\\frac{5}{6}$"
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 40,
+      "teks_pertanyaan": "Diketahui $P(A) = \\frac{3}{5}$, $A$ dan $B$ saling lepas, serta $P(A \\cup B) = \\frac{11}{15}$. Nilai $P(B)$ adalah...",
+      "pilihan_jawaban": [
+        "a. $\\frac{1}{15}$",
+        "b. $\\frac{2}{15}$",
+        "c. $\\frac{1}{5}$",
+        "d. $\\frac{4}{15}$",
+        "e. $\\frac{1}{3}$"
+      ],
+      "kunci_jawaban": "B"
+    }
+  ]
+}
