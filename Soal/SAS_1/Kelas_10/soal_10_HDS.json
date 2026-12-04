@@ -8,483 +8,483 @@
   "bank_soal": [
     {
       "id_soal": 1,
-      "teks_pertanyaan": "<div dir=\"ltr\" style=\"text-align: left;\">Lanjutan yang tepat dari potongan hadits berikut adalah:</div><div dir=\"rtl\" style=\"text-align: right;\">كُلُّ سُلَامَى مِنَ النَّاسِ عَلَيْهِ صَدَقَةٌ ...</div>",
+      "teks_pertanyaan": "<bdi>الدِّينُ النَّصِيحَةُ، قُلْنَا لِمَنْ؟</bdi>\n<span dir=\"ltr\">Lanjutan yang benar adalah ....</span>",
       "pilihan_jawaban": [
-        "a. وَالْكَلِمَةُ الطَّيِّبَةُ صَدَقَةٌ",
-        "b. كُلَّ يَوْمٍ تَطْلُعُ فِيهِ الشَّمْسُ",
-        "c. وَتَمِيطُ الْأَذَى عَنِ الطَّرِيقِ",
-        "d. وَبِكُلِّ خُطْوَةٍ تَمْشِيهَا",
-        "e. وَحَرَّمَ أَشْيَاءَ فَلَا تَنْتَهِكُوهَا"
-      ],
-      "kunci_jawaban": "B"
-    },
-    {
-      "id_soal": 2,
-      "teks_pertanyaan": "<div dir=\"ltr\" style=\"text-align: left;\">Lengkapilah potongan hadits berikut!</div><div dir=\"rtl\" style=\"text-align: right;\">كُلَّ يَوْمٍ تَطْلُعُ فِيهِ الشَّمْسُ ...</div>",
-      "pilihan_jawaban": [
-        "a. الْبِرُّ حُسْنُ الْخُلُقِ",
-        "b. وَالْإِثْمُ مَا حَاكَ فِي نَفْسِكَ",
-        "c. تَعْدِلُ بَيْنَ الِاثْنَيْنِ صَدَقَةٌ",
-        "d. وَتُمِيطُ الْأَذَى عَنِ الطَّرِيقِ",
-        "e. فَلَا تَبْحَثُوا عَنْهَا"
-      ],
-      "kunci_jawaban": "C"
-    },
-    {
-      "id_soal": 3,
-      "teks_pertanyaan": "<div dir=\"ltr\" style=\"text-align: left;\">Lanjutan yang tepat dari potongan berikut adalah:</div><div dir=\"rtl\" style=\"text-align: right;\">وَتُعِينُ الرَّجُلَ فِي دَابَّتِهِ ...</div>",
-      "pilihan_jawaban": [
-        "a. فَتَحْمِلُهُ عَلَيْهَا",
-        "b. فَلَا تَضِيعُوهَا",
-        "c. فَلَا تَعْتَدُوهَا",
-        "d. وَالْكَلِمَةُ الطَّيِّبَةُ صَدَقَةٌ",
-        "e. وَسَكَتَ عَنْ أَشْيَاءَ"
+        "a. قَالَ: لِلَّهِ وَلِكِتَابِهِ",
+        "b. قَالَ: لِلَّهِ وَلِرَسُولِهِ",
+        "c. قَالَ: لِلْمُسْلِمِينَ",
+        "d. قَالَ: لِلَّهِ تَعَالَى",
+        "e. قَالَ: لِلْأُمَّةِ"
       ],
       "kunci_jawaban": "A"
     },
     {
-      "id_soal": 4,
-      "teks_pertanyaan": "<div dir=\"ltr\" style=\"text-align: left;\">Lengkapilah potongan hadits berikut!</div><div dir=\"rtl\" style=\"text-align: right;\">أَوْ تَرْفَعُ لَهُ عَلَيْهَا مَتَاعَهُ ...</div>",
+      "id_soal": 2,
+      "teks_pertanyaan": "<bdi>قَالَ: لِلَّهِ وَلِكِتَابِهِ</bdi>\n<span dir=\"ltr\">Lanjutan hadits tersebut adalah ....</span>",
       "pilihan_jawaban": [
-        "a. حُسْنُ الْخُلُقِ",
-        "b. صَدَقَةٌ",
-        "c. غَيْرَ نِسْيَانٍ",
-        "d. فَلَا تَنْتَهِكُوهَا",
-        "e. فَلَا تَبْحَثُوا عَنْهَا"
+        "a. وَلِلْمُؤْمِنِينَ",
+        "b. وَلِرَسُولِهِ",
+        "c. وَلِلْمُسْلِمِينَ",
+        "d. وَلِأَنْبِيَائِهِ",
+        "e. وَلِعِبَادِهِ"
       ],
       "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 3,
+      "teks_pertanyaan": "<bdi>وَلِرَسُولِهِ</bdi>\n<span dir=\"ltr\">Lanjutan yang benar adalah ....</span>",
+      "pilihan_jawaban": [
+        "a. وَلِكِتَابِهِ",
+        "b. وَلِلَّهِ",
+        "c. وَلِأَئِمَّةِ الْمُسْلِمِينَ",
+        "d. وَلِلْمُؤْمِنِينَ",
+        "e. وَلِعَامَّتِهِمْ"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 4,
+      "teks_pertanyaan": "<bdi>وَلِأَئِمَّةِ الْمُسْلِمِينَ</bdi>\n<span dir=\"ltr\">Lanjutan yang benar adalah ....</span>",
+      "pilihan_jawaban": [
+        "a. وَلِكِتَابِهِ",
+        "b. وَلِرَسُولِهِ",
+        "c. وَعَامَّتِهِمْ",
+        "d. وَلِلَّهِ",
+        "e. وَعِبَادِهِ"
+      ],
+      "kunci_jawaban": "C"
     },
     {
       "id_soal": 5,
-      "teks_pertanyaan": "<div dir=\"ltr\" style=\"text-align: left;\">Lanjutan yang tepat dari potongan berikut adalah:</div><div dir=\"rtl\" style=\"text-align: right;\">وَالْكَلِمَةُ الطَّيِّبَةُ ...</div>",
+      "teks_pertanyaan": "<bdi>عَنْ أَبِي رُقَيَّةَ تَمِيمِ بْنِ أَوْسٍ الدَّارِيِّ</bdi>\n<span dir=\"ltr\">Lanjutan yang benar adalah ....</span>",
       "pilihan_jawaban": [
-        "a. حُسْنُ الْخُلُقِ",
-        "b. صَدَقَةٌ",
-        "c. فَلَا تَضِيعُوهَا",
-        "d. فَلَا تَعْتَدُوهَا",
-        "e. وَالْإِثْمُ"
+        "a. رَضِيَ اللَّهُ عَنْهُ",
+        "b. رَضِيَ اللَّهُ عَنْهُمَا",
+        "c. صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ",
+        "d. رَحِمَهُ اللَّهُ",
+        "e. رَضِيَ اللَّهُ عَنْهُمْ"
       ],
-      "kunci_jawaban": "B"
+      "kunci_jawaban": "A"
     },
     {
       "id_soal": 6,
-      "teks_pertanyaan": "<div dir=\"ltr\" style=\"text-align: left;\">Lengkapilah potongan hadits berikut!</div><div dir=\"rtl\" style=\"text-align: right;\">وَبِكُلِّ خُطْوَةٍ تَمْشِيهَا إِلَى الصَّلَاةِ ...</div>",
+      "teks_pertanyaan": "<bdi>أُمِرْتُ أَنْ أُقَاتِلَ النَّاسَ</bdi>\n<span dir=\"ltr\">Lanjutan hadits tersebut adalah ....</span>",
       "pilihan_jawaban": [
-        "a. صَدَقَةٌ",
-        "b. فَلَا تَبْحَثُوا عَنْهَا",
-        "c. حُسْنُ الْخُلُقِ",
-        "d. فَلَا تَنْتَهِكُوهَا",
-        "e. غَيْرَ نِسْيَانٍ"
+        "a. حَتَّى يَشْهَدُوا",
+        "b. حَتَّى يُصَلُّوا",
+        "c. حَتَّى يَصُومُوا",
+        "d. حَتَّى يَحُجُّوا",
+        "e. حَتَّى يَتُوبُوا"
       ],
       "kunci_jawaban": "A"
     },
     {
       "id_soal": 7,
-      "teks_pertanyaan": "<div dir=\"ltr\" style=\"text-align: left;\">Lanjutan yang tepat dari potongan berikut adalah:</div><div dir=\"rtl\" style=\"text-align: right;\">وَتُمِيطُ الْأَذَى عَنِ الطَّرِيقِ ...</div>",
+      "teks_pertanyaan": "<bdi>حَتَّى يَشْهَدُوا أَنْ لَا إِلَهَ إِلَّا اللَّهُ</bdi>\n<span dir=\"ltr\">Lanjutan yang benar adalah ....</span>",
       "pilihan_jawaban": [
-        "a. فَلَا تَضِيعُوهَا",
-        "b. صَدَقَةٌ",
-        "c. وَالْإِثْمُ مَا حَاكَ",
-        "d. وَحَدَّ حُدُودًا",
-        "e. فَلَا تَعْتَدُوهَا"
+        "a. وَيُؤْتُوا الزَّكَاةَ",
+        "b. وَأَنَّ مُحَمَّدًا رَسُولُ اللَّهِ",
+        "c. وَيُقِيمُوا الصَّلَاةَ",
+        "d. وَيَصُومُوا رَمَضَانَ",
+        "e. وَيَحُجُّوا الْبَيْتَ"
       ],
       "kunci_jawaban": "B"
     },
     {
       "id_soal": 8,
-      "teks_pertanyaan": "<div dir=\"ltr\" style=\"text-align: left;\">Lengkapilah potongan hadits ke-27 berikut!</div><div dir=\"rtl\" style=\"text-align: right;\">الْبِرُّ ...</div>",
+      "teks_pertanyaan": "<bdi>وَأَنَّ مُحَمَّدًا رَسُولُ اللَّهِ</bdi>\n<span dir=\"ltr\">Lanjutan hadits tersebut adalah ....</span>",
       "pilihan_jawaban": [
-        "a. مَا حَاكَ فِي نَفْسِكَ",
-        "b. حُسْنُ الْخُلُقِ",
-        "c. صَدَقَةٌ",
-        "d. فَلَا تَضِيعُوهَا",
-        "e. غَيْرَ نِسْيَانٍ"
+        "a. وَيُؤْتُوا الزَّكَاةَ",
+        "b. وَيَصُومُوا رَمَضَانَ",
+        "c. وَيُقِيمُوا الصَّلَاةَ",
+        "d. فَإِذَا فَعَلُوا ذَلِكَ",
+        "e. وَيَحُجُّوا الْبَيْتَ"
       ],
-      "kunci_jawaban": "B"
+      "kunci_jawaban": "C"
     },
     {
       "id_soal": 9,
-      "teks_pertanyaan": "<div dir=\"ltr\" style=\"text-align: left;\">Lanjutan yang tepat dari potongan hadits berikut adalah:</div><div dir=\"rtl\" style=\"text-align: right;\">وَالْإِثْمُ ...</div>",
+      "teks_pertanyaan": "<bdi>وَيُقِيمُوا الصَّلَاةَ</bdi>\n<span dir=\"ltr\">Lanjutan yang benar adalah ....</span>",
       "pilihan_jawaban": [
-        "a. حُسْنُ الْخُلُقِ",
-        "b. صَدَقَةٌ",
-        "c. مَا حَاكَ فِي نَفْسِكَ",
-        "d. وَتُمِيطُ الْأَذَى",
-        "e. وَحَدَّ حُدُودًا"
+        "a. وَيَصُومُوا رَمَضَانَ",
+        "b. وَيَحُجُّوا الْبَيْتَ",
+        "c. وَيُؤْتُوا الزَّكَاةَ",
+        "d. وَيَتُوبُوا إِلَى اللَّهِ",
+        "e. وَيَذْكُرُوا اللَّهَ"
       ],
       "kunci_jawaban": "C"
     },
     {
       "id_soal": 10,
-      "teks_pertanyaan": "<div dir=\"ltr\" style=\"text-align: left;\">Lengkapilah potongan hadits berikut!</div><div dir=\"rtl\" style=\"text-align: right;\">وَالْإِثْمُ مَا حَاكَ فِي نَفْسِكَ ...</div>",
+      "teks_pertanyaan": "<bdi>فَإِذَا فَعَلُوا ذَلِكَ عَصَمُوا مِنِّي</bdi>\n<span dir=\"ltr\">Lanjutan hadits tersebut adalah ....</span>",
       "pilihan_jawaban": [
-        "a. وَكَرِهْتَ أَنْ يَطَّلِعَ عَلَيْهِ النَّاسُ",
-        "b. فَلَا تَضِيعُوهَا",
-        "c. فَلَا تَنْتَهِكُوهَا",
-        "d. وَتُعِينُ الرَّجُلَ",
-        "e. وَبِكُلِّ خُطْوَةٍ"
+        "a. أَنْفُسَهُمْ وَأَهْلِيهِمْ",
+        "b. دِمَاءَهُمْ وَأَمْوَالَهُمْ",
+        "c. أَعْمَالَهُمْ وَأَقْوَالَهُمْ",
+        "d. أَوْلَادَهُمْ وَأَهْلِيهِمْ",
+        "e. أَمْوَالَهُمْ وَأَوْلَادَهُمْ"
       ],
-      "kunci_jawaban": "A"
+      "kunci_jawaban": "B"
     },
     {
       "id_soal": 11,
-      "teks_pertanyaan": "<div dir=\"ltr\" style=\"text-align: left;\">Lengkapilah potongan hadits ke-30 berikut!</div><div dir=\"rtl\" style=\"text-align: right;\">إِنَّ اللهَ تَعَالَى فَرَضَ فَرَائِضَ ...</div>",
+      "teks_pertanyaan": "<bdi>مَا نَهَيْتُكُمْ عَنْهُ</bdi>\n<span dir=\"ltr\">Lanjutan hadits tersebut adalah ....</span>",
       "pilihan_jawaban": [
-        "a. فَلَا تَعْتَدُوهَا",
-        "b. فَلَا تَضِيعُوهَا",
-        "c. فَلَا تَبْحَثُوا عَنْهَا",
-        "d. فَلَا تَنْتَهِكُوهَا",
-        "e. حُسْنُ الْخُلُقِ"
+        "a. فَأْتُوا مِنْهُ مَا اسْتَطَعْتُمْ",
+        "b. فَاجْتَنِبُوهُ",
+        "c. فَاعْمَلُوا بِهِ",
+        "d. فَاتَّبِعُوهُ",
+        "e. فَاذْكُرُوهُ"
       ],
       "kunci_jawaban": "B"
     },
     {
       "id_soal": 12,
-      "teks_pertanyaan": "<div dir=\"ltr\" style=\"text-align: left;\">Lanjutan yang tepat dari potongan berikut adalah:</div><div dir=\"rtl\" style=\"text-align: right;\">وَحَدَّ حُدُودًا ...</div>",
+      "teks_pertanyaan": "<bdi>وَمَا أَمَرْتُكُمْ بِهِ</bdi>\n<span dir=\"ltr\">Lanjutan yang benar adalah ....</span>",
       "pilihan_jawaban": [
-        "a. فَلَا تَضِيعُوهَا",
-        "b. فَلَا تَنْتَهِكُوهَا",
-        "c. فَلَا تَعْتَدُوهَا",
-        "d. فَلَا تَبْحَثُوا عَنْهَا",
-        "e. صَدَقَةٌ"
+        "a. فَاجْتَنِبُوهُ",
+        "b. فَاتْرُكُوهُ",
+        "c. فَأْتُوا مِنْهُ مَا اسْتَطَعْتُمْ",
+        "d. فَاسْتَغْفِرُوا",
+        "e. فَاصْبِرُوا"
       ],
       "kunci_jawaban": "C"
     },
     {
       "id_soal": 13,
-      "teks_pertanyaan": "<div dir=\"ltr\" style=\"text-align: left;\">Lengkapilah potongan hadits berikut!</div><div dir=\"rtl\" style=\"text-align: right;\">وَحَرَّمَ أَشْيَاءَ ...</div>",
+      "teks_pertanyaan": "<bdi>فَإِنَّمَا أَهْلَكَ الَّذِينَ مِنْ قَبْلِكُمْ</bdi>\n<span dir=\"ltr\">Lanjutan hadits tersebut adalah ....</span>",
       "pilihan_jawaban": [
-        "a. فَلَا تَضِيعُوهَا",
-        "b. فَلَا تَعْتَدُوهَا",
-        "c. فَلَا تَنْتَهِكُوهَا",
-        "d. فَلَا تَبْحَثُوا عَنْهَا",
-        "e. وَالْبِرُّ حُسْنُ الْخُلُقِ"
+        "a. كَثْرَةُ مَسَائِلِهِمْ",
+        "b. قِلَّةُ عِبَادَتِهِمْ",
+        "c. كَثْرَةُ أَمْوَالِهِمْ",
+        "d. قِلَّةُ صَلَاتِهِمْ",
+        "e. كَثْرَةُ أَوْلَادِهِمْ"
       ],
-      "kunci_jawaban": "C"
+      "kunci_jawaban": "A"
     },
     {
       "id_soal": 14,
-      "teks_pertanyaan": "<div dir=\"ltr\" style=\"text-align: left;\">Lanjutan yang tepat dari potongan berikut adalah:</div><div dir=\"rtl\" style=\"text-align: right;\">وَسَكَتَ عَنْ أَشْيَاءَ رَحْمَةً لَكُمْ ...</div>",
+      "teks_pertanyaan": "<bdi>كَثْرَةُ مَسَائِلِهِمْ</bdi>\n<span dir=\"ltr\">Lanjutan yang benar adalah ....</span>",
       "pilihan_jawaban": [
-        "a. غَيْرَ نِسْيَانٍ",
-        "b. فَلَا تَضِيعُوهَا",
-        "c. حُسْنُ الْخُلُقِ",
-        "d. صَدَقَةٌ",
-        "e. فَلَا تَعْتَدُوهَا"
+        "a. وَكَثْرَةُ أَمْوَالِهِمْ",
+        "b. وَاخْتِلَافُهُمْ عَلَى أَنْبِيَائِهِمْ",
+        "c. وَقِلَّةُ عِبَادَتِهِمْ",
+        "d. وَتَرْكُهُمُ الصَّلَاةَ",
+        "e. وَبُعْدُهُمْ عَنِ اللَّهِ"
       ],
-      "kunci_jawaban": "A"
+      "kunci_jawaban": "B"
     },
     {
       "id_soal": 15,
-      "teks_pertanyaan": "<div dir=\"ltr\" style=\"text-align: left;\">Lengkapilah bagian akhir hadits berikut!</div><div dir=\"rtl\" style=\"text-align: right;\">فَلَا تَبْحَثُوا ...</div>",
+      "teks_pertanyaan": "<bdi>وَمَا أَمَرْتُكُمْ بِهِ فَأْتُوا مِنْهُ</bdi>\n<span dir=\"ltr\">Lanjutan yang benar adalah ....</span>",
       "pilihan_jawaban": [
-        "a. عَنْهَا",
-        "b. فَلَا تَضِيعُوهَا",
-        "c. فِي نَفْسِكَ",
-        "d. عَنِ الطَّرِيقِ",
-        "e. عَلَيْهِ النَّاسُ"
+        "a. مَا نَهَيْتُكُمْ عَنْهُ",
+        "b. مَا اسْتَطَعْتُمْ",
+        "c. كَثْرَةُ مَسَائِلِهِمْ",
+        "d. وَاخْتِلَافُهُمْ",
+        "e. عَلَى أَنْبِيَائِهِمْ"
       ],
-      "kunci_jawaban": "A"
+      "kunci_jawaban": "B"
     },
     {
       "id_soal": 16,
-      "teks_pertanyaan": "<div dir=\"ltr\" style=\"text-align: left;\">Apa yang dimaksud dengan kalimat <bdi dir=\"rtl\">كُلُّ سُلَامَى مِنَ النَّاسِ عَلَيْهِ صَدَقَةٌ</bdi> dalam hadits ke-26?</div>",
+      "teks_pertanyaan": "<bdi>إِنَّ اللَّهَ تَعَالَى طَيِّبٌ</bdi>\n<span dir=\"ltr\">Lanjutan hadits tersebut adalah ....</span>",
       "pilihan_jawaban": [
-        "a. Setiap manusia wajib mengeluarkan zakat setiap hari.",
-        "b. Setiap persendian manusia memiliki kewajiban sedekah setiap hari.",
-        "c. Setiap orang wajib memberikan makanan kepada orang miskin.",
-        "d. Setiap manusia harus bersedekah hanya ketika memiliki harta.",
-        "e. Setiap orang harus memberikan sedekah dalam jumlah yang sama."
+        "a. وَاللَّهُ غَفُورٌ رَحِيمٌ",
+        "b. لَا يَقْبَلُ إِلَّا طَيِّبًا",
+        "c. وَهُوَ عَلَى كُلِّ شَيْءٍ قَدِيرٌ",
+        "d. وَهُوَ السَّمِيعُ الْبَصِيرُ",
+        "e. إِنَّ اللَّهَ عَلِيمٌ"
       ],
       "kunci_jawaban": "B"
     },
     {
       "id_soal": 17,
-      "teks_pertanyaan": "Berdasarkan hadits ke-26, tindakan mendamaikan dua orang yang berselisih termasuk ....",
+      "teks_pertanyaan": "<bdi>وَإِنَّ اللَّهَ أَمَرَ الْمُؤْمِنِينَ</bdi>\n<span dir=\"ltr\">Lanjutan yang benar adalah ....</span>",
       "pilihan_jawaban": [
-        "a. Perbuatan yang tidak memiliki nilai ibadah.",
-        "b. Kewajiban yang hanya dilakukan oleh pemimpin.",
-        "c. Sedekah yang bernilai kebaikan.",
-        "d. Perbuatan yang hanya bermanfaat bagi orang kaya.",
-        "e. Perbuatan yang harus dihindari."
+        "a. بِالصَّلَاةِ وَالزَّكَاةِ",
+        "b. بِمَا أَمَرَ بِهِ الْمُرْسَلِينَ",
+        "c. بِالصَّبْرِ وَالشُّكْرِ",
+        "d. بِالْعِلْمِ وَالْعَمَلِ",
+        "e. بِالْإِيمَانِ وَالتَّقْوَى"
       ],
-      "kunci_jawaban": "C"
+      "kunci_jawaban": "B"
     },
     {
       "id_soal": 18,
-      "teks_pertanyaan": "Mengapa membantu seseorang menaikkan barang bawaannya ke atas kendaraannya termasuk sedekah?",
+      "teks_pertanyaan": "<bdi>يَا أَيُّهَا الرُّسُلُ كُلُوا مِنَ الطَّيِّبَاتِ</bdi>\n<span dir=\"ltr\">Lanjutan ayat tersebut adalah ....</span>",
       "pilihan_jawaban": [
-        "a. Karena dapat memperoleh keuntungan materi.",
-        "b. Karena merupakan bentuk bantuan dan kepedulian kepada sesama.",
-        "c. Karena hanya dilakukan kepada keluarga sendiri.",
-        "d. Karena dapat menggantikan kewajiban shalat.",
-        "e. Karena merupakan kewajiban membayar zakat."
+        "a. وَاشْكُرُوا لِلَّهِ",
+        "b. وَاعْمَلُوا صَالِحًا",
+        "c. وَأَقِيمُوا الصَّلَاةَ",
+        "d. وَآتُوا الزَّكَاةَ",
+        "e. وَاسْتَغْفِرُوا اللَّهَ"
       ],
       "kunci_jawaban": "B"
     },
     {
       "id_soal": 19,
-      "teks_pertanyaan": "Dalam hadits ke-26 disebutkan bahwa kalimat yang baik merupakan sedekah. Contoh perilaku yang sesuai dengan pernyataan tersebut adalah ....",
+      "teks_pertanyaan": "<bdi>يَا أَيُّهَا الَّذِينَ آمَنُوا كُلُوا مِنْ طَيِّبَاتِ</bdi>\n<span dir=\"ltr\">Lanjutan yang benar adalah ....</span>",
       "pilihan_jawaban": [
-        "a. Mengucapkan kata-kata yang menyakiti hati orang lain.",
-        "b. Menyebarkan berita yang belum jelas kebenarannya.",
-        "c. Memberikan nasihat dengan bahasa yang sopan.",
-        "d. Membicarakan keburukan teman.",
-        "e. Menghina orang yang berbeda pendapat."
+        "a. مَا عِنْدَ اللَّهِ",
+        "b. مَا تَعْمَلُونَ",
+        "c. مَا رَزَقْنَاكُمْ",
+        "d. مَا تَشْكُرُونَ",
+        "e. مَا تَسْتَغْفِرُونَ"
       ],
       "kunci_jawaban": "C"
     },
     {
       "id_soal": 20,
-      "teks_pertanyaan": "Makna setiap langkah menuju tempat shalat dalam hadits ke-26 adalah ....",
+      "teks_pertanyaan": "<bdi>ثُمَّ ذَكَرَ الرَّجُلَ يُطِيلُ السَّفَرَ</bdi>\n<span dir=\"ltr\">Lanjutan hadits tersebut adalah ....</span>",
       "pilihan_jawaban": [
-        "a. Setiap langkah menuju shalat bernilai sedekah.",
-        "b. Setiap langkah hanya bernilai ibadah jika dilakukan pada malam hari.",
-        "c. Setiap langkah harus disertai dengan pemberian uang.",
-        "d. Setiap langkah menuju masjid menggugurkan seluruh kewajiban.",
-        "e. Setiap langkah hanya bernilai sedekah bagi orang tertentu."
+        "a. يَأْكُلُ مِنَ الطَّيِّبَاتِ",
+        "b. أَشْعَثَ أَغْبَرَ",
+        "c. يُصَلِّي فِي اللَّيْلِ",
+        "d. يَذْكُرُ اللَّهَ كَثِيرًا",
+        "e. يَصُومُ النَّهَارَ"
       ],
-      "kunci_jawaban": "A"
+      "kunci_jawaban": "B"
     },
     {
       "id_soal": 21,
-      "teks_pertanyaan": "Perbuatan menyingkirkan gangguan dari jalan termasuk sedekah karena ....",
+      "teks_pertanyaan": "<span dir=\"ltr\">Apa arti dari kalimat <bdi>الدِّينُ النَّصِيحَةُ</bdi>?</span>",
       "pilihan_jawaban": [
-        "a. Menunjukkan keinginan untuk mendapatkan pujian.",
-        "b. Merupakan bentuk kepedulian terhadap keselamatan dan kenyamanan orang lain.",
-        "c. Hanya menguntungkan orang yang melakukannya.",
-        "d. Tidak membutuhkan niat yang baik.",
-        "e. Merupakan pengganti seluruh ibadah wajib."
+        "a. Agama itu adalah kesabaran.",
+        "b. Agama itu adalah nasihat.",
+        "c. Agama itu adalah kejujuran.",
+        "d. Agama itu adalah keikhlasan.",
+        "e. Agama itu adalah ibadah."
       ],
       "kunci_jawaban": "B"
     },
     {
       "id_soal": 22,
-      "teks_pertanyaan": "Kesimpulan utama dari hadits ke-26 adalah ....",
+      "teks_pertanyaan": "Kepada siapa nasihat dalam hadits ke-7 ditujukan?",
       "pilihan_jawaban": [
-        "a. Sedekah hanya dapat dilakukan melalui harta.",
-        "b. Sedekah hanya diwajibkan kepada orang kaya.",
-        "c. Kebaikan dapat diwujudkan melalui berbagai tindakan sederhana.",
-        "d. Sedekah harus dilakukan di masjid.",
-        "e. Sedekah hanya berupa makanan dan uang."
+        "a. Kepada Allah, Kitab-Nya, Rasul-Nya, para pemimpin kaum muslimin, dan kaum muslimin secara umum.",
+        "b. Kepada keluarga dan saudara saja.",
+        "c. Kepada para pemimpin saja.",
+        "d. Kepada orang-orang kaya saja.",
+        "e. Kepada orang-orang yang berilmu saja."
       ],
-      "kunci_jawaban": "C"
+      "kunci_jawaban": "A"
     },
     {
       "id_soal": 23,
-      "teks_pertanyaan": "Jika seseorang tidak memiliki harta untuk bersedekah, berdasarkan hadits ke-26 ia dapat ....",
+      "teks_pertanyaan": "Siapakah sahabat yang meriwayatkan hadits ke-7?",
       "pilihan_jawaban": [
-        "a. Tidak melakukan kebaikan apa pun.",
-        "b. Menunggu sampai memiliki banyak harta.",
-        "c. Melakukan kebaikan melalui ucapan dan perbuatan.",
-        "d. Menghindari kegiatan sosial.",
-        "e. Mengutamakan sedekah berupa uang saja."
+        "a. Abu Hurairah.",
+        "b. Ibnu Umar.",
+        "c. Abu Ruqayyah Tamim bin Aus ad-Daari.",
+        "d. Umar bin Khattab.",
+        "e. Abu Bakar Ash-Shiddiq."
       ],
       "kunci_jawaban": "C"
     },
     {
       "id_soal": 24,
-      "teks_pertanyaan": "Hadits ke-26 menjelaskan bahwa berlaku adil antara dua orang merupakan sedekah. Perilaku yang sesuai adalah ....",
+      "teks_pertanyaan": "Apa judul hadits ke-7 dalam buku tersebut?",
       "pilihan_jawaban": [
-        "a. Membela teman dekat meskipun bersalah.",
-        "b. Memutuskan perkara berdasarkan hubungan keluarga.",
-        "c. Mendengarkan kedua pihak sebelum memberikan keputusan.",
-        "d. Mengikuti pendapat orang yang paling kuat.",
-        "e. Mengabaikan perselisihan yang terjadi."
+        "a. Larangan Banyak Bertanya.",
+        "b. Sebab Terkabulnya Do'a.",
+        "c. Haramnya Darah dan Harta Seorang Muslim.",
+        "d. Nasihat Adalah Tiang Agama.",
+        "e. Keutamaan Menuntut Ilmu."
       ],
-      "kunci_jawaban": "C"
+      "kunci_jawaban": "D"
     },
     {
       "id_soal": 25,
-      "teks_pertanyaan": "Pesan pendidikan yang paling tepat dari hadits ke-26 adalah ....",
+      "teks_pertanyaan": "Menurut hadits ke-7, selain kepada Allah, Kitab-Nya, dan Rasul-Nya, nasihat juga ditujukan kepada ....",
       "pilihan_jawaban": [
-        "a. Membatasi kebaikan hanya pada ibadah ritual.",
-        "b. Menjadikan seluruh aktivitas kehidupan sebagai kesempatan berbuat baik.",
-        "c. Mengutamakan kepentingan diri sendiri.",
-        "d. Menghindari interaksi dengan masyarakat.",
-        "e. Melakukan kebaikan hanya ketika mendapatkan imbalan."
+        "a. Para pemimpin kaum muslimin dan kaum muslimin secara umum.",
+        "b. Para pedagang dan petani saja.",
+        "c. Orang-orang kaya saja.",
+        "d. Para pemimpin negara saja.",
+        "e. Keluarga sendiri saja."
       ],
-      "kunci_jawaban": "B"
+      "kunci_jawaban": "A"
     },
     {
       "id_soal": 26,
-      "teks_pertanyaan": "<div dir=\"ltr\" style=\"text-align: left;\">Dalam hadits ke-27, Rasulullah SAW menjelaskan bahwa <bdi dir=\"rtl\">البر</bdi> adalah ....</div>",
+      "teks_pertanyaan": "Apa judul hadits ke-8?",
       "pilihan_jawaban": [
-        "a. Kekayaan yang melimpah.",
-        "b. Kedudukan yang tinggi.",
-        "c. Akhlak yang baik.",
-        "d. Banyaknya pengikut.",
-        "e. Kekuatan fisik."
-      ],
-      "kunci_jawaban": "C"
-    },
-    {
-      "id_soal": 27,
-      "teks_pertanyaan": "<div dir=\"ltr\" style=\"text-align: left;\">Berdasarkan hadits ke-27, yang dimaksud dengan <bdi dir=\"rtl\">الإثم</bdi> (dosa) adalah ....</div>",
-      "pilihan_jawaban": [
-        "a. Segala sesuatu yang disenangi oleh manusia.",
-        "b. Sesuatu yang membuat hati merasa gelisah dan tidak tenang.",
-        "c. Perbuatan yang selalu mendapatkan pujian.",
-        "d. Semua kegiatan yang dilakukan bersama orang lain.",
-        "e. Perbuatan yang menghasilkan keuntungan."
+        "a. Nasihat Adalah Tiang Agama.",
+        "b. Haramnya Darah dan Harta Seorang Muslim.",
+        "c. Larangan Banyak Bertanya.",
+        "d. Sebab Terkabulnya Do'a.",
+        "e. Keutamaan Sedekah."
       ],
       "kunci_jawaban": "B"
     },
     {
-      "id_soal": 28,
-      "teks_pertanyaan": "<div dir=\"ltr\" style=\"text-align: left;\">Maksud kalimat <bdi dir=\"rtl\">وَكَرِهْتَ أَنْ يَطَّلِعَ عَلَيْهِ النَّاسُ</bdi> adalah ....</div>",
+      "id_soal": 27,
+      "teks_pertanyaan": "Apa kesaksian pertama yang disebutkan dalam hadits ke-8?",
       "pilihan_jawaban": [
-        "a. Engkau senang jika semua orang mengetahui perbuatanmu.",
-        "b. Engkau ingin memperlihatkan seluruh amal kepada orang lain.",
-        "c. Engkau tidak ingin orang lain mengetahui perbuatan tersebut.",
-        "d. Engkau ingin mendapatkan pujian dari masyarakat.",
-        "e. Engkau ingin menyembunyikan seluruh kebaikan."
+        "a. Bersaksi bahwa Allah Maha Pengasih.",
+        "b. Bersaksi bahwa Nabi Muhammad adalah seorang nabi.",
+        "c. Bersaksi bahwa tidak ada ilah yang berhak disembah selain Allah.",
+        "d. Bersaksi bahwa semua manusia adalah saudara.",
+        "e. Bersaksi bahwa malaikat adalah makhluk Allah."
       ],
       "kunci_jawaban": "C"
     },
     {
-      "id_soal": 29,
-      "teks_pertanyaan": "Seseorang merasa tidak tenang setelah melakukan suatu perbuatan dan tidak ingin perbuatannya diketahui orang lain. Berdasarkan hadits ke-27, hal tersebut dapat menjadi ....",
+      "id_soal": 28,
+      "teks_pertanyaan": "Selain bersaksi bahwa Nabi Muhammad adalah utusan Allah, dua kewajiban yang disebutkan dalam hadits ke-8 adalah ....",
       "pilihan_jawaban": [
-        "a. Tanda bahwa perbuatan tersebut perlu direnungkan karena mengandung unsur dosa.",
-        "b. Bukti bahwa perbuatan tersebut pasti benar.",
-        "c. Tanda bahwa orang tersebut memiliki kedudukan tinggi.",
-        "d. Bukti bahwa orang tersebut selalu berbuat baik.",
-        "e. Alasan untuk mengulangi perbuatan tersebut."
+        "a. Puasa dan haji.",
+        "b. Zikir dan sedekah.",
+        "c. Membaca Al-Qur'an dan berdo'a.",
+        "d. Mendirikan shalat dan menunaikan zakat.",
+        "e. Berpuasa dan membaca Al-Qur'an."
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 29,
+      "teks_pertanyaan": "Apa yang terlindungi setelah seseorang melaksanakan kewajiban yang disebutkan dalam hadits ke-8?",
+      "pilihan_jawaban": [
+        "a. Darah dan hartanya.",
+        "b. Rumah dan kendaraannya.",
+        "c. Keluarga dan saudaranya.",
+        "d. Pekerjaan dan jabatannya.",
+        "e. Ilmu dan amalnya."
       ],
       "kunci_jawaban": "A"
     },
     {
       "id_soal": 30,
-      "teks_pertanyaan": "Hubungan antara kebajikan dan akhlak dalam hadits ke-27 adalah ....",
+      "teks_pertanyaan": "Kepada siapa perhitungan amal manusia diserahkan menurut hadits ke-8?",
       "pilihan_jawaban": [
-        "a. Kebajikan hanya berkaitan dengan kekayaan.",
-        "b. Kebajikan tidak berhubungan dengan perilaku manusia.",
-        "c. Akhlak yang baik merupakan bagian penting dari kebajikan.",
-        "d. Kebajikan hanya dapat dilakukan oleh orang berilmu.",
-        "e. Akhlak tidak berpengaruh terhadap kehidupan seseorang."
+        "a. Kepada para malaikat.",
+        "b. Kepada para nabi.",
+        "c. Kepada para pemimpin.",
+        "d. Kepada sesama manusia.",
+        "e. Kepada Allah Ta'ala."
       ],
-      "kunci_jawaban": "C"
+      "kunci_jawaban": "E"
     },
     {
       "id_soal": 31,
-      "teks_pertanyaan": "Apabila seseorang ingin mengetahui apakah suatu perbuatan termasuk kebaikan atau dosa, salah satu pesan yang dapat diambil dari hadits ke-27 adalah ....",
+      "teks_pertanyaan": "Apa yang harus dilakukan terhadap sesuatu yang dilarang oleh Rasulullah SAW?",
       "pilihan_jawaban": [
-        "a. Mengikuti semua pendapat teman.",
-        "b. Mempertimbangkan ketenangan hati dan tidak mengabaikan hati nurani.",
-        "c. Melihat keuntungan materi yang diperoleh.",
-        "d. Melakukan perbuatan yang paling banyak disukai orang.",
-        "e. Mengutamakan pujian masyarakat."
+        "a. Mengerjakannya sedikit demi sedikit.",
+        "b. Meninggalkannya atau menjauhinya.",
+        "c. Mencobanya terlebih dahulu.",
+        "d. Menanyakannya kepada teman.",
+        "e. Melakukannya jika memungkinkan."
       ],
       "kunci_jawaban": "B"
     },
     {
       "id_soal": 32,
-      "teks_pertanyaan": "<div dir=\"ltr\" style=\"text-align: left;\">Apa yang diperintahkan Allah dalam hadits ke-30 melalui kalimat <bdi dir=\"rtl\">إِنَّ اللهَ تَعَالَى فَرَضَ فَرَائِضَ فَلَا تُضَيِّعُوهَا</bdi>?</div>",
+      "teks_pertanyaan": "Bagaimana sikap kita terhadap perintah Rasulullah SAW?",
       "pilihan_jawaban": [
-        "a. Melaksanakan kewajiban yang telah ditetapkan dan tidak menyia-nyiakannya.",
-        "b. Meninggalkan kewajiban ketika merasa kesulitan.",
-        "c. Melakukan ibadah hanya ketika ada waktu luang.",
-        "d. Mengutamakan perkara sunnah daripada kewajiban.",
-        "e. Menghindari seluruh kegiatan duniawi."
+        "a. Meninggalkannya jika sulit.",
+        "b. Mengabaikannya.",
+        "c. Melaksanakannya sesuai kemampuan.",
+        "d. Melaksanakannya hanya jika diperintah orang lain.",
+        "e. Menundanya tanpa alasan."
       ],
-      "kunci_jawaban": "A"
+      "kunci_jawaban": "C"
     },
     {
       "id_soal": 33,
-      "teks_pertanyaan": "<div dir=\"ltr\" style=\"text-align: left;\">Makna kalimat <bdi dir=\"rtl\">وَحَدَّ حُدُودًا فَلَا تَعْتَدُوهَا</bdi> adalah ....</div>",
+      "teks_pertanyaan": "Apa yang menyebabkan umat-umat terdahulu binasa menurut hadits ke-9?",
       "pilihan_jawaban": [
-        "a. Allah menetapkan batasan, maka janganlah melampauinya.",
-        "b. Allah memberikan kebebasan tanpa batas.",
-        "c. Manusia boleh mengubah seluruh hukum agama.",
-        "d. Setiap orang bebas menentukan hukum sendiri.",
-        "e. Batasan agama hanya berlaku bagi orang tertentu."
+        "a. Karena terlalu banyak harta.",
+        "b. Karena terlalu banyak bepergian.",
+        "c. Karena kurang bekerja.",
+        "d. Karena banyak bertanya dan berselisih terhadap nabi-nabi mereka.",
+        "e. Karena kurang makan."
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 34,
+      "teks_pertanyaan": "Siapakah sahabat yang meriwayatkan hadits ke-9?",
+      "pilihan_jawaban": [
+        "a. Abu Hurairah Abdurrahman bin Shakhr.",
+        "b. Abu Ruqayyah Tamim bin Aus.",
+        "c. Ibnu Umar.",
+        "d. Ali bin Abi Thalib.",
+        "e. Utsman bin Affan."
       ],
       "kunci_jawaban": "A"
     },
     {
-      "id_soal": 34,
-      "teks_pertanyaan": "Dalam hadits ke-30, Allah mengharamkan beberapa perkara. Sikap seorang muslim terhadap perkara yang diharamkan adalah ....",
-      "pilihan_jawaban": [
-        "a. Melakukannya jika tidak diketahui orang lain.",
-        "b. Menghindarinya dan tidak melanggarnya.",
-        "c. Melakukannya ketika dalam keadaan senang.",
-        "d. Menganggapnya boleh jika menguntungkan.",
-        "e. Mengabaikannya jika tidak ada hukuman manusia."
-      ],
-      "kunci_jawaban": "B"
-    },
-    {
       "id_soal": 35,
-      "teks_pertanyaan": "<div dir=\"ltr\" style=\"text-align: left;\">Maksud kalimat <bdi dir=\"rtl\">وَحَرَّمَ أَشْيَاءَ فَلَا تَنْتَهِكُوهَا</bdi> adalah ....</div>",
+      "teks_pertanyaan": "Apa judul hadits ke-9?",
       "pilihan_jawaban": [
-        "a. Allah menetapkan beberapa perkara yang dianjurkan.",
-        "b. Allah menetapkan beberapa perkara yang diharamkan, maka jangan dilanggar.",
-        "c. Allah memerintahkan manusia mencari perkara yang haram.",
-        "d. Allah membebaskan manusia melakukan apa saja.",
-        "e. Allah menghapus seluruh ketentuan agama."
+        "a. Sebab Terkabulnya Do'a.",
+        "b. Nasihat Adalah Tiang Agama.",
+        "c. Haramnya Darah dan Harta Seorang Muslim.",
+        "d. Larangan Banyak Bertanya.",
+        "e. Keutamaan Bersedekah."
       ],
-      "kunci_jawaban": "B"
+      "kunci_jawaban": "D"
     },
     {
       "id_soal": 36,
-      "teks_pertanyaan": "Mengapa Allah tidak menjelaskan beberapa perkara dalam hadits ke-30?",
+      "teks_pertanyaan": "<span dir=\"ltr\">Apa arti dari kalimat <bdi>إِنَّ اللَّهَ تَعَالَى طَيِّبٌ لَا يَقْبَلُ إِلَّا طَيِّبًا</bdi>?</span>",
       "pilihan_jawaban": [
-        "a. Karena Allah tidak mengetahui perkara tersebut.",
-        "b. Karena Allah melupakan perkara tersebut.",
-        "c. Sebagai rahmat dan kasih sayang kepada manusia, bukan karena lupa.",
-        "d. Karena perkara tersebut tidak memiliki manfaat.",
-        "e. Karena manusia tidak membutuhkan aturan agama."
+        "a. Sesungguhnya Allah Maha Pengampun.",
+        "b. Sesungguhnya Allah Maha Mengetahui.",
+        "c. Sesungguhnya Allah Mahabaik dan tidak menerima kecuali yang baik.",
+        "d. Sesungguhnya Allah Maha Mendengar.",
+        "e. Sesungguhnya Allah Maha Penyayang."
       ],
       "kunci_jawaban": "C"
     },
     {
       "id_soal": 37,
-      "teks_pertanyaan": "<div dir=\"ltr\" style=\"text-align: left;\">Apa makna kalimat <bdi dir=\"rtl\">فَلَا تَبْحَثُوا عَنْهَا</bdi> dalam hadits ke-30?</div>",
+      "teks_pertanyaan": "Apa yang diperintahkan Allah kepada para rasul dan orang-orang beriman dalam hadits ke-10?",
       "pilihan_jawaban": [
-        "a. Jangan mencari-cari atau mempertanyakan secara berlebihan perkara yang didiamkan tersebut.",
-        "b. Carilah semua perkara yang belum dijelaskan.",
-        "c. Tinggalkan semua ketentuan agama.",
-        "d. Pertanyakan setiap hukum yang telah ditetapkan.",
-        "e. Abaikan semua perkara yang diperintahkan."
-      ],
-      "kunci_jawaban": "A"
-    },
-    {
-      "id_soal": 38,
-      "teks_pertanyaan": "Seorang siswa mengetahui bahwa menyontek merupakan perbuatan yang dilarang. Sikap yang sesuai dengan hadits ke-30 adalah ....",
-      "pilihan_jawaban": [
-        "a. Menyontek ketika guru tidak melihat.",
-        "b. Menyontek jika teman mengajak.",
-        "c. Meninggalkan perbuatan tersebut karena menaati batasan syariat.",
-        "d. Menganggap menyontek sebagai kebiasaan biasa.",
-        "e. Melakukan perbuatan tersebut jika tidak ketahuan."
-      ],
-      "kunci_jawaban": "C"
-    },
-    {
-      "id_soal": 39,
-      "teks_pertanyaan": "Kandungan utama hadits ke-30 mengajarkan umat Islam untuk ....",
-      "pilihan_jawaban": [
-        "a. Memperbanyak perdebatan tentang semua perkara.",
-        "b. Menjalankan kewajiban, menjaga larangan, dan tidak melampaui batas syariat.",
-        "c. Meninggalkan seluruh perkara yang belum diketahui.",
-        "d. Mengutamakan keinginan pribadi daripada aturan agama.",
-        "e. Membuat hukum sendiri sesuai kepentingan."
+        "a. Memperbanyak harta.",
+        "b. Makan dari makanan yang baik dan mengerjakan amal saleh.",
+        "c. Bepergian ke tempat yang jauh.",
+        "d. Mengumpulkan kekayaan.",
+        "e. Memperbanyak tidur."
       ],
       "kunci_jawaban": "B"
     },
     {
-      "id_soal": 40,
-      "teks_pertanyaan": "Kesimpulan yang paling tepat dari ketiga hadits tersebut adalah ....",
+      "id_soal": 38,
+      "teks_pertanyaan": "Bagaimana keadaan seorang laki-laki yang disebutkan dalam hadits ke-10 ketika berdo'a?",
       "pilihan_jawaban": [
-        "a. Islam hanya mengajarkan ibadah yang berkaitan dengan harta.",
-        "b. Kebaikan hanya dapat dilakukan melalui kegiatan di masjid.",
-        "c. Islam mengajarkan berbuat baik, menjaga akhlak, serta menaati batasan syariat.",
-        "d. Setiap manusia bebas melakukan apa saja selama tidak diketahui orang lain.",
-        "e. Kebaikan hanya dinilai dari banyaknya amal yang dilakukan."
+        "a. Berpakaian bagus dan memiliki banyak harta.",
+        "b. Sedang duduk di rumah.",
+        "c. Sedang makan bersama keluarganya.",
+        "d. Melakukan perjalanan jauh, kusut, dan berdebu.",
+        "e. Sedang bekerja di kebun."
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 39,
+      "teks_pertanyaan": "Mengapa do'a laki-laki tersebut sulit dikabulkan?",
+      "pilihan_jawaban": [
+        "a. Karena dia melakukan perjalanan jauh.",
+        "b. Karena dia berdo'a dengan suara keras.",
+        "c. Karena makanan, minuman, pakaian, dan sumber gizinya berasal dari yang haram.",
+        "d. Karena dia berdo'a pada siang hari.",
+        "e. Karena dia berdo'a terlalu lama."
       ],
       "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 40,
+      "teks_pertanyaan": "Apa pelajaran utama dari hadits ke-10?",
+      "pilihan_jawaban": [
+        "a. Kita boleh memakan apa saja.",
+        "b. Harta yang banyak membuat do'a terkabul.",
+        "c. Bepergian jauh merupakan syarat terkabulnya do'a.",
+        "d. Berdo'a harus dilakukan dengan suara keras.",
+        "e. Mengonsumsi yang halal dan baik merupakan hal penting dalam kehidupan seorang muslim."
+      ],
+      "kunci_jawaban": "E"
     }
   ]
 }
