@@ -1,0 +1,610 @@
+{
+  "metadata": {
+    "mata_pelajaran": "Bahasa Inggris",
+    "jenis_ujian": "SAS_1",
+    "jumlah_soal": 50,
+    "durasi_menit": 90
+  },
+  "bank_soal": [
+    {
+      "id_soal": 1,
+      "teks_pertanyaan": "Your friend tells you, “The school will hold an international competition next month.” You want to know more about the competition. Which expression is the most appropriate?",
+      "pilihan_jawaban": [
+        "A. Are you sure that’s true?",
+        "B. Who told you about it?",
+        "C. Did you read that somewhere?",
+        "D. Where did you hear that?",
+        "E. Could you explain it in more detail?"
+      ],
+      "kunci_jawaban": "E"
+    },
+    {
+      "id_soal": 2,
+      "teks_pertanyaan": "Read the dialogue below.<br>Rina: I heard that our school is going to change the learning system next semester.<br>Dina: Really? __________<br>Rina: My teacher mentioned it during the class meeting.<br>Which expression best completes the dialogue?",
+      "pilihan_jawaban": [
+        "A. What exactly happened?",
+        "B. Do you have any examples?",
+        "C. Where did you hear that?",
+        "D. What else do you know about it?",
+        "E. Could you explain it in more detail?"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 3,
+      "teks_pertanyaan": "A student says, “Drinking enough water is important for our health.” Another student wants to ask for further information. Which response is the most appropriate?",
+      "pilihan_jawaban": [
+        "A. Who told you about it?",
+        "B. Is that from a reliable source?",
+        "C. What exactly happened?",
+        "D. Can you tell me more about that?",
+        "E. Are you sure that’s true?"
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 4,
+      "teks_pertanyaan": "Read the situation:<br>Andi receives information from social media claiming that a certain school program has been cancelled. Before believing the information, he wants to check its credibility.<br>Which question should Andi ask?",
+      "pilihan_jawaban": [
+        "A. Do you have any examples?",
+        "B. What else do you know about it?",
+        "C. Is that from a reliable source?",
+        "D. Could you explain it in more detail?",
+        "E. What exactly happened?"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 5,
+      "teks_pertanyaan": "Read the dialogue.<br>Teacher: The school will organize a charity event this Friday.<br>Student: __________<br>Teacher: Students will collect donations and distribute them to people in need.<br>Which expression is the most suitable?",
+      "pilihan_jawaban": [
+        "A. Who told you about it?",
+        "B. What exactly will happen at the event?",
+        "C. Where did you hear that?",
+        "D. Are you sure that’s true?",
+        "E. Is that from a reliable source?"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 6,
+      "teks_pertanyaan": "Your friend tells you an interesting story about an accident, but you do not know the exact details. You want your friend to give you more specific information. What would you say?",
+      "pilihan_jawaban": [
+        "A. Did you read that somewhere?",
+        "B. Who told you about it?",
+        "C. Could you explain it in more detail?",
+        "D. Is that from a reliable source?",
+        "E. Are you sure that’s true?"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 7,
+      "teks_pertanyaan": "Read the conversation.<br>Fahmi: I read an article saying that teenagers should reduce their screen time.<br>Rafi: That sounds interesting. __________<br>Fahmi: Yes. I found it on a health organization’s official website.<br>Which question best completes the conversation?",
+      "pilihan_jawaban": [
+        "A. What exactly happened?",
+        "B. Do you have any examples?",
+        "C. Where did you hear that?",
+        "D. Is that from a reliable source?",
+        "E. What else do you know about it?"
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 8,
+      "teks_pertanyaan": "Read the dialogue below.<br>Raka: I heard that our school will hold a science competition next month.<br>Dimas: Yes, that’s right. I received the announcement from our science teacher.<br>Raka: So, the competition will really be held next month?<br>Dimas: “__________.”<br>Which expression best completes the dialogue?",
+      "pilihan_jawaban": [
+        "A. I’m afraid that’s wrong.",
+        "B. That information isn’t accurate.",
+        "C. Actually, that’s a misunderstanding.",
+        "D. I don’t think that’s correct.",
+        "E. I can confirm that."
+      ],
+      "kunci_jawaban": "E"
+    },
+    {
+      "id_soal": 9,
+      "teks_pertanyaan": "Read the dialogue below.<br>Sinta: Someone told me that the English exam has been cancelled.<br>Nadia: No, that’s not true. Our teacher announced yesterday that the exam will take place as scheduled.<br>Sinta: Oh, I see. So the information I received was incorrect.<br>Nadia: Yes. __________<br>Which expression is the most appropriate?",
+      "pilihan_jawaban": [
+        "A. Yes, it’s true.",
+        "B. I heard the same thing.",
+        "C. That’s not true.",
+        "D. You’re absolutely correct.",
+        "E. I can confirm that."
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 10,
+      "teks_pertanyaan": "Arman says that the school library is closed every Friday. However, Budi knows that the library is actually open on Friday because he visited it last week. Budi wants to correct Arman politely.<br>What should Budi say?",
+      "pilihan_jawaban": [
+        "A. “Actually, that’s a misunderstanding.”",
+        "B. “I heard the same thing.”",
+        "C. “Yes, it’s true.”",
+        "D. “You’re absolutely correct.”",
+        "E. “I can confirm that.”"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 11,
+      "teks_pertanyaan": "Read the text to answer questions 11–20.<br><b>The Golden Cucumber</b><br>(1) Once upon a time, there lived an old farmer and his wife in a small village. They had no children and always wished to have a child who could accompany them in their old age.<br>(2) One evening, a giant came to their house. He offered them a magical cucumber seed. “Plant this seed,” said the giant. “You will have a child, but when the child turns seventeen, you must give her to me.”<br>(3) The farmer and his wife agreed because they desperately wanted a child. They planted the seed, and a few weeks later, a huge golden cucumber grew in their garden. When they opened it, they found a beautiful baby girl inside. They named her Timun Mas, which means “Golden Cucumber.”<br>(4) Timun Mas grew into a kind and brave girl. When she was seventeen, the giant returned to take her. However, the farmer and his wife did not want to lose their beloved daughter. Before the giant arrived, they asked a wise hermit for help.<br>(5) The hermit gave Timun Mas four small bags containing cucumber seeds, needles, salt, and shrimp paste. He told her to throw them one by one if the giant chased her.<br>(6) The giant came and chased Timun Mas through the forest. She threw the cucumber seeds, and suddenly a vast cucumber field appeared. The giant destroyed it and continued chasing her. Then, Timun Mas threw the needles. They turned into a thick bamboo forest, but the giant managed to pass through it.<br>(7) Next, she threw the salt, which became a large sea. The giant crossed the sea and continued chasing her. Finally, Timun Mas threw the shrimp paste. It turned into a deep muddy swamp. The giant became trapped in the mud and eventually disappeared.<br>(8) Timun Mas returned home safely. Her parents were very happy to see her. From that day on, they lived peacefully together.<br><br>What is the main idea of the text?",
+      "pilihan_jawaban": [
+        "A. A farmer discovers a magical cucumber in his garden.",
+        "B. A giant helps a farmer and his wife have a child.",
+        "C. Timun Mas uses magical objects to escape from a giant.",
+        "D. A hermit teaches Timun Mas how to become a brave girl.",
+        "E. A farmer and his wife move to another village to escape a giant."
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 12,
+      "teks_pertanyaan": "Read the text to answer questions 11–20.<br><b>The Golden Cucumber</b><br>(1) Once upon a time, there lived an old farmer and his wife in a small village. They had no children and always wished to have a child who could accompany them in their old age.<br>(2) One evening, a giant came to their house. He offered them a magical cucumber seed. “Plant this seed,” said the giant. “You will have a child, but when the child turns seventeen, you must give her to me.”<br>(3) The farmer and his wife agreed because they desperately wanted a child. They planted the seed, and a few weeks later, a huge golden cucumber grew in their garden. When they opened it, they found a beautiful baby girl inside. They named her Timun Mas, which means “Golden Cucumber.”<br>(4) Timun Mas grew into a kind and brave girl. When she was seventeen, the giant returned to take her. However, the farmer and his wife did not want to lose their beloved daughter. Before the giant arrived, they asked a wise hermit for help.<br>(5) The hermit gave Timun Mas four small bags containing cucumber seeds, needles, salt, and shrimp paste. He told her to throw them one by one if the giant chased her.<br>(6) The giant came and chased Timun Mas through the forest. She threw the cucumber seeds, and suddenly a vast cucumber field appeared. The giant destroyed it and continued chasing her. Then, Timun Mas threw the needles. They turned into a thick bamboo forest, but the giant managed to pass through it.<br>(7) Next, she threw the salt, which became a large sea. The giant crossed the sea and continued chasing her. Finally, Timun Mas threw the shrimp paste. It turned into a deep muddy swamp. The giant became trapped in the mud and eventually disappeared.<br>(8) Timun Mas returned home safely. Her parents were very happy to see her. From that day on, they lived peacefully together.<br><br>What is the main purpose of the text?",
+      "pilihan_jawaban": [
+        "A. To describe the life of farmers in a village.",
+        "B. To explain how magical cucumbers are grown.",
+        "C. To entertain readers with a traditional story.",
+        "D. To persuade readers to believe in giants.",
+        "E. To inform readers about Indonesian agriculture."
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 13,
+      "teks_pertanyaan": "Read the text to answer questions 11–20.<br><b>The Golden Cucumber</b><br>(1) Once upon a time, there lived an old farmer and his wife in a small village. They had no children and always wished to have a child who could accompany them in their old age.<br>(2) One evening, a giant came to their house. He offered them a magical cucumber seed. “Plant this seed,” said the giant. “You will have a child, but when the child turns seventeen, you must give her to me.”<br>(3) The farmer and his wife agreed because they desperately wanted a child. They planted the seed, and a few weeks later, a huge golden cucumber grew in their garden. When they opened it, they found a beautiful baby girl inside. They named her Timun Mas, which means “Golden Cucumber.”<br>(4) Timun Mas grew into a kind and brave girl. When she was seventeen, the giant returned to take her. However, the farmer and his wife did not want to lose their beloved daughter. Before the giant arrived, they asked a wise hermit for help.<br>(5) The hermit gave Timun Mas four small bags containing cucumber seeds, needles, salt, and shrimp paste. He told her to throw them one by one if the giant chased her.<br>(6) The giant came and chased Timun Mas through the forest. She threw the cucumber seeds, and suddenly a vast cucumber field appeared. The giant destroyed it and continued chasing her. Then, Timun Mas threw the needles. They turned into a thick bamboo forest, but the giant managed to pass through it.<br>(7) Next, she threw the salt, which became a large sea. The giant crossed the sea and continued chasing her. Finally, Timun Mas threw the shrimp paste. It turned into a deep muddy swamp. The giant became trapped in the mud and eventually disappeared.<br>(8) Timun Mas returned home safely. Her parents were very happy to see her. From that day on, they lived peacefully together.<br><br>Which paragraph introduces the characters and the situation?",
+      "pilihan_jawaban": [
+        "A. Paragraph 1",
+        "B. Paragraph 2",
+        "C. Paragraph 3",
+        "D. Paragraph 5",
+        "E. Paragraph 7"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 14,
+      "teks_pertanyaan": "Read the text to answer questions 11–20.<br><b>The Golden Cucumber</b><br>(1) Once upon a time, there lived an old farmer and his wife in a small village. They had no children and always wished to have a child who could accompany them in their old age.<br>(2) One evening, a giant came to their house. He offered them a magical cucumber seed. “Plant this seed,” said the giant. “You will have a child, but when the child turns seventeen, you must give her to me.”<br>(3) The farmer and his wife agreed because they desperately wanted a child. They planted the seed, and a few weeks later, a huge golden cucumber grew in their garden. When they opened it, they found a beautiful baby girl inside. They named her Timun Mas, which means “Golden Cucumber.”<br>(4) Timun Mas grew into a kind and brave girl. When she was seventeen, the giant returned to take her. However, the farmer and his wife did not want to lose their beloved daughter. Before the giant arrived, they asked a wise hermit for help.<br>(5) The hermit gave Timun Mas four small bags containing cucumber seeds, needles, salt, and shrimp paste. He told her to throw them one by one if the giant chased her.<br>(6) The giant came and chased Timun Mas through the forest. She threw the cucumber seeds, and suddenly a vast cucumber field appeared. The giant destroyed it and continued chasing her. Then, Timun Mas threw the needles. They turned into a thick bamboo forest, but the giant managed to pass through it.<br>(7) Next, she threw the salt, which became a large sea. The giant crossed the sea and continued chasing her. Finally, Timun Mas threw the shrimp paste. It turned into a deep muddy swamp. The giant became trapped in the mud and eventually disappeared.<br>(8) Timun Mas returned home safely. Her parents were very happy to see her. From that day on, they lived peacefully together.<br><br>What is the complication in the story?",
+      "pilihan_jawaban": [
+        "A. Timun Mas was born from a golden cucumber.",
+        "B. The farmer and his wife wanted to have a child.",
+        "C. The hermit gave Timun Mas four magical bags.",
+        "D. The giant came to take Timun Mas when she was seventeen.",
+        "E. Timun Mas returned home safely with her parents."
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 15,
+      "teks_pertanyaan": "Read the text to answer questions 11–20.<br><b>The Golden Cucumber</b><br>(1) Once upon a time, there lived an old farmer and his wife in a small village. They had no children and always wished to have a child who could accompany them in their old age.<br>(2) One evening, a giant came to their house. He offered them a magical cucumber seed. “Plant this seed,” said the giant. “You will have a child, but when the child turns seventeen, you must give her to me.”<br>(3) The farmer and his wife agreed because they desperately wanted a child. They planted the seed, and a few weeks later, a huge golden cucumber grew in their garden. When they opened it, they found a beautiful baby girl inside. They named her Timun Mas, which means “Golden Cucumber.”<br>(4) Timun Mas grew into a kind and brave girl. When she was seventeen, the giant returned to take her. However, the farmer and his wife did not want to lose their beloved daughter. Before the giant arrived, they asked a wise hermit for help.<br>(5) The hermit gave Timun Mas four small bags containing cucumber seeds, needles, salt, and shrimp paste. He told her to throw them one by one if the giant chased her.<br>(6) The giant came and chased Timun Mas through the forest. She threw the cucumber seeds, and suddenly a vast cucumber field appeared. The giant destroyed it and continued chasing her. Then, Timun Mas threw the needles. They turned into a thick bamboo forest, but the giant managed to pass through it.<br>(7) Next, she threw the salt, which became a large sea. The giant crossed the sea and continued chasing her. Finally, Timun Mas threw the shrimp paste. It turned into a deep muddy swamp. The giant became trapped in the mud and eventually disappeared.<br>(8) Timun Mas returned home safely. Her parents were very happy to see her. From that day on, they lived peacefully together.<br><br>What did the needles become when Timun Mas threw them?",
+      "pilihan_jawaban": [
+        "A. A large sea",
+        "B. A cucumber field",
+        "C. A muddy swamp",
+        "D. A bamboo forest",
+        "E. A mountain"
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 16,
+      "teks_pertanyaan": "Read the text to answer questions 11–20.<br><b>The Golden Cucumber</b><br>(1) Once upon a time, there lived an old farmer and his wife in a small village. They had no children and always wished to have a child who could accompany them in their old age.<br>(2) One evening, a giant came to their house. He offered them a magical cucumber seed. “Plant this seed,” said the giant. “You will have a child, but when the child turns seventeen, you must give her to me.”<br>(3) The farmer and his wife agreed because they desperately wanted a child. They planted the seed, and a few weeks later, a huge golden cucumber grew in their garden. When they opened it, they found a beautiful baby girl inside. They named her Timun Mas, which means “Golden Cucumber.”<br>(4) Timun Mas grew into a kind and brave girl. When she was seventeen, the giant returned to take her. However, the farmer and his wife did not want to lose their beloved daughter. Before the giant arrived, they asked a wise hermit for help.<br>(5) The hermit gave Timun Mas four small bags containing cucumber seeds, needles, salt, and shrimp paste. He told her to throw them one by one if the giant chased her.<br>(6) The giant came and chased Timun Mas through the forest. She threw the cucumber seeds, and suddenly a vast cucumber field appeared. The giant destroyed it and continued chasing her. Then, Timun Mas threw the needles. They turned into a thick bamboo forest, but the giant managed to pass through it.<br>(7) Next, she threw the salt, which became a large sea. The giant crossed the sea and continued chasing her. Finally, Timun Mas threw the shrimp paste. It turned into a deep muddy swamp. The giant became trapped in the mud and eventually disappeared.<br>(8) Timun Mas returned home safely. Her parents were very happy to see her. From that day on, they lived peacefully together.<br><br>The word “desperately” in paragraph 3 is closest in meaning to ...",
+      "pilihan_jawaban": [
+        "A. calmly",
+        "B. urgently",
+        "C. slowly",
+        "D. proudly",
+        "E. carelessly"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 17,
+      "teks_pertanyaan": "Read the text to answer questions 11–20.<br><b>The Golden Cucumber</b><br>(1) Once upon a time, there lived an old farmer and his wife in a small village. They had no children and always wished to have a child who could accompany them in their old age.<br>(2) One evening, a giant came to their house. He offered them a magical cucumber seed. “Plant this seed,” said the giant. “You will have a child, but when the child turns seventeen, you must give her to me.”<br>(3) The farmer and his wife agreed because they desperately wanted a child. They planted the seed, and a few weeks later, a huge golden cucumber grew in their garden. When they opened it, they found a beautiful baby girl inside. They named her Timun Mas, which means “Golden Cucumber.”<br>(4) Timun Mas grew into a kind and brave girl. When she was seventeen, the giant returned to take her. However, the farmer and his wife did not want to lose their beloved daughter. Before the giant arrived, they asked a wise hermit for help.<br>(5) The hermit gave Timun Mas four small bags containing cucumber seeds, needles, salt, and shrimp paste. He told her to throw them one by one if the giant chased her.<br>(6) The giant came and chased Timun Mas through the forest. She threw the cucumber seeds, and suddenly a vast cucumber field appeared. The giant destroyed it and continued chasing her. Then, Timun Mas threw the needles. They turned into a thick bamboo forest, but the giant managed to pass through it.<br>(7) Next, she threw the salt, which became a large sea. The giant crossed the sea and continued chasing her. Finally, Timun Mas threw the shrimp paste. It turned into a deep muddy swamp. The giant became trapped in the mud and eventually disappeared.<br>(8) Timun Mas returned home safely. Her parents were very happy to see her. From that day on, they lived peacefully together.<br><br>The word “her” in the sentence “He told her to throw them one by one ...” refers to ...",
+      "pilihan_jawaban": [
+        "A. the giant",
+        "B. the farmer’s wife",
+        "C. Timun Mas",
+        "D. the hermit",
+        "E. the baby girl"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 18,
+      "teks_pertanyaan": "Read the text to answer questions 11–20.<br><b>The Golden Cucumber</b><br>(1) Once upon a time, there lived an old farmer and his wife in a small village. They had no children and always wished to have a child who could accompany them in their old age.<br>(2) One evening, a giant came to their house. He offered them a magical cucumber seed. “Plant this seed,” said the giant. “You will have a child, but when the child turns seventeen, you must give her to me.”<br>(3) The farmer and his wife agreed because they desperately wanted a child. They planted the seed, and a few weeks later, a huge golden cucumber grew in their garden. When they opened it, they found a beautiful baby girl inside. They named her Timun Mas, which means “Golden Cucumber.”<br>(4) Timun Mas grew into a kind and brave girl. When she was seventeen, the giant returned to take her. However, the farmer and his wife did not want to lose their beloved daughter. Before the giant arrived, they asked a wise hermit for help.<br>(5) The hermit gave Timun Mas four small bags containing cucumber seeds, needles, salt, and shrimp paste. He told her to throw them one by one if the giant chased her.<br>(6) The giant came and chased Timun Mas through the forest. She threw the cucumber seeds, and suddenly a vast cucumber field appeared. The giant destroyed it and continued chasing her. Then, Timun Mas threw the needles. They turned into a thick bamboo forest, but the giant managed to pass through it.<br>(7) Next, she threw the salt, which became a large sea. The giant crossed the sea and continued chasing her. Finally, Timun Mas threw the shrimp paste. It turned into a deep muddy swamp. The giant became trapped in the mud and eventually disappeared.<br>(8) Timun Mas returned home safely. Her parents were very happy to see her. From that day on, they lived peacefully together.<br><br>Which statement is TRUE according to the text?",
+      "pilihan_jawaban": [
+        "A. The giant gave Timun Mas four magical bags.",
+        "B. Timun Mas defeated the giant by fighting him directly.",
+        "C. The farmer and his wife refused the giant’s offer from the beginning.",
+        "D. The shrimp paste turned into a deep muddy swamp.",
+        "E. The needles turned into a large sea."
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 19,
+      "teks_pertanyaan": "Read the text to answer questions 11–20.<br><b>The Golden Cucumber</b><br>(1) Once upon a time, there lived an old farmer and his wife in a small village. They had no children and always wished to have a child who could accompany them in their old age.<br>(2) One evening, a giant came to their house. He offered them a magical cucumber seed. “Plant this seed,” said the giant. “You will have a child, but when the child turns seventeen, you must give her to me.”<br>(3) The farmer and his wife agreed because they desperately wanted a child. They planted the seed, and a few weeks later, a huge golden cucumber grew in their garden. When they opened it, they found a beautiful baby girl inside. They named her Timun Mas, which means “Golden Cucumber.”<br>(4) Timun Mas grew into a kind and brave girl. When she was seventeen, the giant returned to take her. However, the farmer and his wife did not want to lose their beloved daughter. Before the giant arrived, they asked a wise hermit for help.<br>(5) The hermit gave Timun Mas four small bags containing cucumber seeds, needles, salt, and shrimp paste. He told her to throw them one by one if the giant chased her.<br>(6) The giant came and chased Timun Mas through the forest. She threw the cucumber seeds, and suddenly a vast cucumber field appeared. The giant destroyed it and continued chasing her. Then, Timun Mas threw the needles. They turned into a thick bamboo forest, but the giant managed to pass through it.<br>(7) Next, she threw the salt, which became a large sea. The giant crossed the sea and continued chasing her. Finally, Timun Mas threw the shrimp paste. It turned into a deep muddy swamp. The giant became trapped in the mud and eventually disappeared.<br>(8) Timun Mas returned home safely. Her parents were very happy to see her. From that day on, they lived peacefully together.<br><br>What can we infer about Timun Mas from the story?",
+      "pilihan_jawaban": [
+        "A. She was brave and resourceful.",
+        "B. She was selfish and careless.",
+        "C. She was afraid to leave her parents.",
+        "D. She depended completely on the giant.",
+        "E. She disliked living with her parents."
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 20,
+      "teks_pertanyaan": "Read the text to answer questions 11–20.<br><b>The Golden Cucumber</b><br>(1) Once upon a time, there lived an old farmer and his wife in a small village. They had no children and always wished to have a child who could accompany them in their old age.<br>(2) One evening, a giant came to their house. He offered them a magical cucumber seed. “Plant this seed,” said the giant. “You will have a child, but when the child turns seventeen, you must give her to me.”<br>(3) The farmer and his wife agreed because they desperately wanted a child. They planted the seed, and a few weeks later, a huge golden cucumber grew in their garden. When they opened it, they found a beautiful baby girl inside. They named her Timun Mas, which means “Golden Cucumber.”<br>(4) Timun Mas grew into a kind and brave girl. When she was seventeen, the giant returned to take her. However, the farmer and his wife did not want to lose their beloved daughter. Before the giant arrived, they asked a wise hermit for help.<br>(5) The hermit gave Timun Mas four small bags containing cucumber seeds, needles, salt, and shrimp paste. He told her to throw them one by one if the giant chased her.<br>(6) The giant came and chased Timun Mas through the forest. She threw the cucumber seeds, and suddenly a vast cucumber field appeared. The giant destroyed it and continued chasing her. Then, Timun Mas threw the needles. They turned into a thick bamboo forest, but the giant managed to pass through it.<br>(7) Next, she threw the salt, which became a large sea. The giant crossed the sea and continued chasing her. Finally, Timun Mas threw the shrimp paste. It turned into a deep muddy swamp. The giant became trapped in the mud and eventually disappeared.<br>(8) Timun Mas returned home safely. Her parents were very happy to see her. From that day on, they lived peacefully together.<br><br>What is the moral value of the story?",
+      "pilihan_jawaban": [
+        "A. We should always make promises to strangers.",
+        "B. Wealth is the most important thing in life.",
+        "C. Courage and cleverness can help us overcome difficulties.",
+        "D. We should never ask other people for help.",
+        "E. Parents should avoid having children when they are old."
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 21,
+      "teks_pertanyaan": "Teacher: “The assignment must be submitted by Friday afternoon.”<br>Student: “__________. Could you say that again?”",
+      "pilihan_jawaban": [
+        "A. I completely agree",
+        "B. That’s a good idea",
+        "C. That sounds interesting",
+        "D. I don’t think so",
+        "E. I beg your pardon"
+      ],
+      "kunci_jawaban": "E"
+    },
+    {
+      "id_soal": 22,
+      "teks_pertanyaan": "A: “Our meeting has been moved to Room 204.”<br>B: “Sorry, __________?”",
+      "pilihan_jawaban": [
+        "A. what do you mean",
+        "B. why did you move it",
+        "C. could you repeat that, please",
+        "D. are you sure about that",
+        "E. what should I do"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 23,
+      "teks_pertanyaan": "Teacher: “Please remember to bring your research proposal tomorrow.”<br>Student: “I’m sorry, I didn’t catch that. __________?”",
+      "pilihan_jawaban": [
+        "A. Could you give me another assignment?",
+        "B. Could you explain the research?",
+        "C. Could you help me write it?",
+        "D. Could you check my proposal?",
+        "E. Could you repeat what you said?"
+      ],
+      "kunci_jawaban": "E"
+    },
+    {
+      "id_soal": 24,
+      "teks_pertanyaan": "A: “The presentation will start at 8:30 sharp.”<br>B: “Pardon me? Did you say __________?”",
+      "pilihan_jawaban": [
+        "A. the presentation has been canceled",
+        "B. the presentation should be prepared",
+        "C. the presentation was successful",
+        "D. the presentation starts at 8:30",
+        "E. the presentation is tomorrow"
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 25,
+      "teks_pertanyaan": "During a discussion, Rina says, “According to the survey, 65% of students prefer online learning.”<br>Dimas: “Sorry, I couldn’t hear you clearly. __________?”",
+      "pilihan_jawaban": [
+        "A. Would you mind answering the survey?",
+        "B. Would you mind changing the topic?",
+        "C. Would you mind conducting another survey?",
+        "D. Would you mind explaining online learning?",
+        "E. Would you mind repeating the percentage?"
+      ],
+      "kunci_jawaban": "E"
+    },
+    {
+      "id_soal": 26,
+      "teks_pertanyaan": "A: “The deadline for registering is November 17th.”<br>B: “__________. Did you say November 70th?”",
+      "pilihan_jawaban": [
+        "A. completely understand",
+        "B. Sorry, could you repeat the date?",
+        "C. That’s exactly right",
+        "D. I couldn’t agree more",
+        "E. That is very interesting"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 27,
+      "teks_pertanyaan": "Teacher: “Your group should analyze the article before presenting your findings.”<br>Student: “Excuse me, Ma’am. __________?”<br>Teacher: “I said that your group should analyze the article first.”",
+      "pilihan_jawaban": [
+        "A. Could you explain the meaning of the article?",
+        "B. Could you repeat the instruction?",
+        "C. Could you give us another article?",
+        "D. Could you present the article for us?",
+        "E. Could you postpone the presentation?"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 28,
+      "teks_pertanyaan": "A: “I think the main problem is the lack of effective communication.”<br>B: “I’m sorry, __________. The noise is quite loud here.”",
+      "pilihan_jawaban": [
+        "A. I didn’t catch what you said",
+        "B. I don’t understand your opinion",
+        "C. I disagree with your argument",
+        "D. I completely understand",
+        "E. I have the same opinion"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 29,
+      "teks_pertanyaan": "Which expression is the most appropriate and polite way to ask someone to repeat what they have said in a formal situation?",
+      "pilihan_jawaban": [
+        "A. What?",
+        "B. Huh?",
+        "C. Say it again!",
+        "D. Could you please repeat what you just said?",
+        "E. What are you talking about?"
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 30,
+      "teks_pertanyaan": "A: “The principal announced that the school will implement a new digital learning system next semester.”<br>B: “I’m sorry, I missed the last part. __________?”",
+      "pilihan_jawaban": [
+        "A. Could you repeat the last part, please?",
+        "B. Could you cancel the new system?",
+        "C. Could you explain why you dislike it?",
+        "D. Could you tell me about your school?",
+        "E. Could you implement the system yourself?"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 31,
+      "teks_pertanyaan": "Rina: “Can you add more information about Étienne Lenoir?”<br>Dina: “__________”",
+      "pilihan_jawaban": [
+        "A. I’m a hundred percent certain about it.",
+        "B. Sure. He was the inventor of the first silicon solar cells.",
+        "C. I don’t think that’s correct.",
+        "D. That information isn’t accurate.",
+        "E. I’m afraid that’s wrong."
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 32,
+      "teks_pertanyaan": "Andi: “Are you sure that solar cells had their beginnings more than a hundred years ago?”<br>Budi: “__________ We should double-check the information.”",
+      "pilihan_jawaban": [
+        "A. I’m a hundred percent certain.",
+        "B. Sure, that’s absolutely true.",
+        "C. I’m not sure either.",
+        "D. That’s definitely correct.",
+        "E. I completely agree."
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 33,
+      "teks_pertanyaan": "“I heard that the government made a decision to reduce the gap between petroleum prices and high production costs.”<br>Which expression is appropriate to confirm the information?",
+      "pilihan_jawaban": [
+        "A. I’m afraid that’s wrong.",
+        "B. That information isn’t accurate.",
+        "C. Actually, that’s a misunderstanding.",
+        "D. I can confirm that.",
+        "E. I don’t think that’s correct."
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 34,
+      "teks_pertanyaan": "Sinta: “I found this information on an unknown website. Do you think it is reliable?”<br>Rani: “__________ We should check information from credible sources first.”",
+      "pilihan_jawaban": [
+        "A. I’m a hundred percent certain about it.",
+        "B. I’m not sure.",
+        "C. Sure, it is definitely true.",
+        "D. I can confirm that.",
+        "E. That’s absolutely correct."
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 35,
+      "teks_pertanyaan": "Teacher: “Would you like to know more about converting sunlight into electricity?”<br>Student: “__________”",
+      "pilihan_jawaban": [
+        "A. Go ahead. What exactly would you like to know more about?",
+        "B. That information isn’t accurate.",
+        "C. I’m afraid that’s wrong.",
+        "D. I’m a hundred percent certain.",
+        "E. I don’t think that’s correct."
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 36,
+      "teks_pertanyaan": "Read the text to answer questions 36–37.<br>Schools should start later in the morning. First, teenagers need about eight to ten hours of sleep, according to health experts. Therefore, early classes make many students tired and less focused. In addition, students who sleep enough are likely to achieve better grades. However, some parents worry that later schedules will disturb family routines. This concern is understandable; nevertheless, schools can adjust the timetable gradually. In conclusion, school hours should start later. Isn’t student well-being more important than an early bell?<br><br>Which sentence is the thesis statement?",
+      "pilihan_jawaban": [
+        "A. First, teenagers need about eight to ten hours of sleep.",
+        "B. In addition, students who sleep enough are likely to achieve better grades.",
+        "C. However, some parents worry that later schedules will disturb family routines.",
+        "D. Schools should start later in the morning.",
+        "E. In conclusion, school hours should start later."
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 37,
+      "teks_pertanyaan": "Read the text to answer questions 36–37.<br>Schools should start later in the morning. First, teenagers need about eight to ten hours of sleep, according to health experts. Therefore, early classes make many students tired and less focused. In addition, students who sleep enough are likely to achieve better grades. However, some parents worry that later schedules will disturb family routines. This concern is understandable; nevertheless, schools can adjust the timetable gradually. In conclusion, school hours should start later. Isn’t student well-being more important than an early bell?<br><br>The phrase “according to health experts” is used to give ...",
+      "pilihan_jawaban": [
+        "A. a rhetorical question",
+        "B. a counterargument",
+        "C. evidence from experts",
+        "D. a thesis",
+        "E. a conclusion"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 38,
+      "teks_pertanyaan": "Which statement best describes an argumentative text?",
+      "pilihan_jawaban": [
+        "A. It tells a sequence of past events.",
+        "B. It describes the features of an object.",
+        "C. It gives instructions to do something.",
+        "D. It convinces readers of the writer’s viewpoint using facts and reasoning.",
+        "E. It entertains readers with imaginary characters."
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 39,
+      "teks_pertanyaan": "What is the correct generic structure of an argumentative text?",
+      "pilihan_jawaban": [
+        "A. Arguments – Thesis – Conclusion",
+        "B. Thesis – Conclusion – Arguments",
+        "C. Thesis – Arguments – Reiteration/Conclusion",
+        "D. Conclusion – Arguments – Thesis",
+        "E. Arguments – Conclusion – Thesis"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 40,
+      "teks_pertanyaan": "“Some people argue that online learning is less effective. However, with good internet access and clear guidance, it can be just as useful.” This sentence is an example of ...",
+      "pilihan_jawaban": [
+        "A. counterargument and rebuttal",
+        "B. thesis statement and conclusion",
+        "C. conclusion and title",
+        "D. reiteration",
+        "E. title"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 41,
+      "teks_pertanyaan": "Which sentence supports an argument with expert opinion?",
+      "pilihan_jawaban": [
+        "A. My friend thinks breakfast is boring and unnecessary.",
+        "B. According to Dr. Rina, breakfast improves students’ focus.",
+        "C. Many people believe breakfast is important for health.",
+        "D. It is clear that breakfast plays an important role.",
+        "E. Perhaps breakfast gives people a little extra energy."
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 42,
+      "teks_pertanyaan": "Choose the correct connectives for blanks (1) and (2).<br>“Electric cars cause less pollution. (1) ______, their high price makes them unaffordable for most families. (2) ______, governments should offer subsidies.”",
+      "pilihan_jawaban": [
+        "A. However – Therefore",
+        "B. Therefore – However",
+        "C. In addition – On the other hand",
+        "D. For example – In addition",
+        "E. Besides – Nevertheless"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 43,
+      "teks_pertanyaan": "The first part of an argumentative text, which states the writer’s opinion, is called ...",
+      "pilihan_jawaban": [
+        "A. thesis",
+        "B. conclusion",
+        "C. title",
+        "D. glossary",
+        "E. rebuttal"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 44,
+      "teks_pertanyaan": "Which of the following is a modal?",
+      "pilihan_jawaban": [
+        "A. book",
+        "B. school",
+        "C. must",
+        "D. green",
+        "E. quickly"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 45,
+      "teks_pertanyaan": "Read the riddle below.<br>It is a place.<br>Children learn here.<br>Teachers teach here.<br>It has classrooms and a library.<br>What is it?<br>The answer is a ...",
+      "pilihan_jawaban": [
+        "A. hospital",
+        "B. market",
+        "C. park",
+        "D. station",
+        "E. school"
+      ],
+      "kunci_jawaban": "E"
+    },
+    {
+      "id_soal": 46,
+      "teks_pertanyaan": "Read the riddle below.<br>I have keys but no locks.<br>I have a space but no room.<br>You can enter, but you can’t go outside.<br>What am I?<br>Which answer fits the clues best?",
+      "pilihan_jawaban": [
+        "A. A keyboard",
+        "B. A house",
+        "C. A car",
+        "D. A piano",
+        "E. A door"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 47,
+      "teks_pertanyaan": "Which statement about riddles is TRUE?",
+      "pilihan_jawaban": [
+        "A. A riddle must always have ten lines.",
+        "B. A riddle must always be serious.",
+        "C. A riddle must always say the answer in the first line.",
+        "D. A riddle must always be written by a teacher.",
+        "E. There are no strict rules on how a riddle is written."
+      ],
+      "kunci_jawaban": "E"
+    },
+    {
+      "id_soal": 48,
+      "teks_pertanyaan": "In a riddle, the writer should NOT ...",
+      "pilihan_jawaban": [
+        "A. give clues",
+        "B. say the name of the object",
+        "C. end with a question",
+        "D. choose an animal",
+        "E. describe the color"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 49,
+      "teks_pertanyaan": "Which topics can be used in a riddle?",
+      "pilihan_jawaban": [
+        "A. Various topics, including animals, objects, and places.",
+        "B. Specific topics, especially different kinds of animals.",
+        "C. Common topics, particularly food and traditional dishes.",
+        "D. Popular topics, especially well-known people and celebrities.",
+        "E. Academic topics, including school subjects and lessons."
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 50,
+      "teks_pertanyaan": "What is the first step in writing a riddle?",
+      "pilihan_jawaban": [
+        "A. Choose an object or animal",
+        "B. End with a question",
+        "C. Say the name of the object",
+        "D. Write a title",
+        "E. Ask a friend to guess"
+      ],
+      "kunci_jawaban": "A"
+    }
+  ]
+}
