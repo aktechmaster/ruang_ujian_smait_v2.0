@@ -1,0 +1,610 @@
+{
+  "metadata": {
+    "mata_pelajaran": "Bahasa Inggris",
+    "jenis_ujian": "SAS_1",
+    "jumlah_soal": 50,
+    "durasi_menit": 90
+  },
+  "bank_soal": [
+    {
+      "id_soal": 1,
+      "teks_pertanyaan": "Let's go to the library together, ______?",
+      "pilihan_jawaban": [
+        "A. shall we",
+        "B. will we",
+        "C. do we",
+        "D. don't we",
+        "E. aren't we"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 2,
+      "teks_pertanyaan": "Read the following dialogue carefully.<br>Rina: \"You didn't submit your assignment on time, did you?\"<br>Dito: \"No, I didn't. But I had a very good reason.\"<br>Rina: \"You should have informed the teacher beforehand, ______?\"<br>What is the most appropriate question tag to complete the dialogue?",
+      "pilihan_jawaban": [
+        "A. should you",
+        "B. shouldn't you",
+        "C. didn't you",
+        "D. did you",
+        "E. wouldn't you"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 3,
+      "teks_pertanyaan": "She is a very diligent student, ______?",
+      "pilihan_jawaban": [
+        "A. is she",
+        "B. isn't she",
+        "C. does she",
+        "D. doesn't she",
+        "E. has she"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 4,
+      "teks_pertanyaan": "You are a student, ______?",
+      "pilihan_jawaban": [
+        "A. are you",
+        "B. aren't you",
+        "C. do you",
+        "D. don't you",
+        "E. is you"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 5,
+      "teks_pertanyaan": "They are playing football, ______?",
+      "pilihan_jawaban": [
+        "A. are they",
+        "B. aren't they",
+        "C. do they",
+        "D. don't they",
+        "E. will they"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 6,
+      "teks_pertanyaan": "He goes to school every day, ______?",
+      "pilihan_jawaban": [
+        "A. does he",
+        "B. doesn't he",
+        "C. is he",
+        "D. isn't he",
+        "E. did he"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 7,
+      "teks_pertanyaan": "You can swim, ______?",
+      "pilihan_jawaban": [
+        "A. can you",
+        "B. can't you",
+        "C. do you",
+        "D. don't you",
+        "E. are you"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 8,
+      "teks_pertanyaan": "Read the following dialogue.<br>Dina: \"What do you think about watching Korean dramas?\"<br>Rina: \"I can't stand them. They are too long and predictable.\"<br>Dina: \"Really? I'm a big fan of them. I watch at least two episodes every night.\"<br>What can we conclude about Rina's and Dina's opinions?",
+      "pilihan_jawaban": [
+        "A. Both of them enjoy watching Korean dramas.",
+        "B. Rina dislikes Korean dramas, but Dina really likes them.",
+        "C. Dina hates Korean dramas, but Rina loves them.",
+        "D. Neither Rina nor Dina likes Korean dramas.",
+        "E. Rina doesn't mind watching Korean dramas, but Dina does."
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 9,
+      "teks_pertanyaan": "Rudi: \"What do you think about spicy food?\"<br>Tono: \"I ______ it. I eat spicy food almost every day.\"",
+      "pilihan_jawaban": [
+        "A. hate",
+        "B. dislike",
+        "C. can't stand",
+        "D. really like",
+        "E. don't enjoy"
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 10,
+      "teks_pertanyaan": "Sinta: \"Do you like watching horror movies?\"<br>Dewi: \"No, I don't. I can't stand them. They make me scared.\"<br>What is the closest meaning of the expression \"can't stand\" in Indonesian?",
+      "pilihan_jawaban": [
+        "A. Saya sangat menyukainya",
+        "B. Saya tidak tahan terhadapnya",
+        "C. Saya tertarik menontonnya",
+        "D. Saya tidak peduli terhadapnya",
+        "E. Saya sedang menontonnya"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 11,
+      "teks_pertanyaan": "Sinta: \"Do you like watching horror movies?\"<br>Dewi: \"No, I don't. I ______ them. They make me scared.\"",
+      "pilihan_jawaban": [
+        "A. love",
+        "B. enjoy",
+        "C. can't stand",
+        "D. am fond of",
+        "E. am interested in"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 12,
+      "teks_pertanyaan": "Which sentence expresses a like?",
+      "pilihan_jawaban": [
+        "A. I hate watching football.",
+        "B. I love playing badminton.",
+        "C. I can't stand the noise.",
+        "D. I don't like this food.",
+        "E. I dislike her attitude."
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 13,
+      "teks_pertanyaan": "Which sentence expresses a dislike?",
+      "pilihan_jawaban": [
+        "A. I enjoy reading books.",
+        "B. I am fond of cats.",
+        "C. I adore this song.",
+        "D. I don't like spicy food.",
+        "E. I love swimming."
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 14,
+      "teks_pertanyaan": "\"I like watching motocross races a lot.\" The word \"like\" shows...",
+      "pilihan_jawaban": [
+        "A. Dislike",
+        "B. Like",
+        "C. Refusal",
+        "D. Prohibition",
+        "E. Invitation"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 15,
+      "teks_pertanyaan": "Which of the following is NOT a time connective?",
+      "pilihan_jawaban": [
+        "A. First of all",
+        "B. After that",
+        "C. Suddenly",
+        "D. Beautiful",
+        "E. Finally"
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 16,
+      "teks_pertanyaan": "\"______, I woke up late. ______, I missed the bus.\"<br>The best time connectives to complete the sentence are...",
+      "pilihan_jawaban": [
+        "A. Finally; Suddenly",
+        "B. First of all; Then",
+        "C. In the end; At last",
+        "D. Suddenly; Without warning",
+        "E. Later on; Eventually"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 17,
+      "teks_pertanyaan": "Arrange these sentences into a good sequence!<br>1. Finally, we arrived at the top of the mountain.<br>2. First of all, we prepared our equipment.<br>3. After that, we started climbing the trail.<br>4. Then, we rested for a while.<br>5. Suddenly, it started to rain.",
+      "pilihan_jawaban": [
+        "A. 2 – 3 – 4 – 5 – 1",
+        "B. 2 – 5 – 3 – 4 – 1",
+        "C. 1 – 2 – 3 – 4 – 5",
+        "D. 3 – 2 – 4 – 5 – 1",
+        "E. 5 – 4 – 3 – 2 – 1"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 18,
+      "teks_pertanyaan": "What is the Indonesian meaning of \"eventually\"?",
+      "pilihan_jawaban": [
+        "A. Secara tiba-tiba",
+        "B. Pada akhirnya",
+        "C. Pada awalnya",
+        "D. Sementara itu",
+        "E. Setelah itu"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 19,
+      "teks_pertanyaan": "Which group of words is used to start a sequence of events?",
+      "pilihan_jawaban": [
+        "A. After that, Then, Secondly",
+        "B. First of all, Firstly, Initially",
+        "C. Later on, Afterwards, Ultimately",
+        "D. Suddenly, Without warning, All of a sudden",
+        "E. In the end, Finally, Lastly"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 20,
+      "teks_pertanyaan": "Which time connective is used to show a surprising interruption in a sequence of events?",
+      "pilihan_jawaban": [
+        "A. After a while",
+        "B. Before that",
+        "C. All of a sudden",
+        "D. At the same time",
+        "E. To begin with"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 21,
+      "teks_pertanyaan": "\"We were watching a movie. ______, the electricity went out.\"",
+      "pilihan_jawaban": [
+        "A. Finally",
+        "B. Suddenly",
+        "C. Initially",
+        "D. Afterwards",
+        "E. Firstly"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 22,
+      "teks_pertanyaan": "Which group of words is used to end a sequence of events?",
+      "pilihan_jawaban": [
+        "A. First of all, Firstly, Initially",
+        "B. After that, Then, Secondly",
+        "C. Finally, In the end, Lastly",
+        "D. Suddenly, Without warning, All of a sudden",
+        "E. Before that, Initially, Firstly"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 23,
+      "teks_pertanyaan": "\"It all began when I was in elementary school.\" The underlined phrase is an example of...",
+      "pilihan_jawaban": [
+        "A. Time connectives to start a sequence",
+        "B. Time connectives to continue a sequence",
+        "C. Time connectives to show a surprising event",
+        "D. Time connectives to end a sequence",
+        "E. Time connectives to show cause and effect"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 24,
+      "teks_pertanyaan": "What is the main purpose of a descriptive text?",
+      "pilihan_jawaban": [
+        "A. To tell a sequence of past events",
+        "B. To describe a particular person, place, or thing",
+        "C. To explain how to make something",
+        "D. To persuade the reader to buy a product",
+        "E. To argue about a certain issue"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 25,
+      "teks_pertanyaan": "What is the generic structure of a descriptive text?",
+      "pilihan_jawaban": [
+        "A. Orientation – Complication – Resolution",
+        "B. Goal – Materials – Steps",
+        "C. Identification – Description",
+        "D. Thesis – Argument – Reiteration",
+        "E. General Statement – Explanation"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 26,
+      "teks_pertanyaan": "The part of a descriptive text that introduces the object or person to be described is called...",
+      "pilihan_jawaban": [
+        "A. Description",
+        "B. Identification",
+        "C. Orientation",
+        "D. Resolution",
+        "E. Complication"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 27,
+      "teks_pertanyaan": "The part of a descriptive text that explains the characteristics of the object or person is called...",
+      "pilihan_jawaban": [
+        "A. Identification",
+        "B. Description",
+        "C. Orientation",
+        "D. Argument",
+        "E. Reiteration"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 28,
+      "teks_pertanyaan": "Read the following text carefully!<br><b>My Cat</b><br>I have a pet cat named Milo. Milo is a three-year-old Persian cat with long, fluffy white fur and big, round blue eyes. He is quite small, weighing only about four kilograms, but he is very active and playful.<br>Milo has a very gentle and friendly personality. He loves to cuddle with me on the sofa and often follows me around the house. However, he can also be a bit lazy during the day. He usually spends most of his afternoon sleeping on my bed or in his favorite basket near the window.<br>Milo is very clean and well-behaved. He never scratches the furniture, and he always uses his litter box. He also loves to be brushed, and he purrs loudly whenever I comb his soft fur. Every evening, Milo waits by the door to greet me when I come home from school. He is truly a wonderful companion, and I love him very much.<br><br>What is the main topic of the text?",
+      "pilihan_jawaban": [
+        "A. How to take care of a Persian cat",
+        "B. The description of the writer's cat, Milo",
+        "C. The history of Persian cats",
+        "D. The writer's experience at school",
+        "E. How to train a cat"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 29,
+      "teks_pertanyaan": "Read the following text carefully!<br><b>My Cat</b><br>I have a pet cat named Milo. Milo is a three-year-old Persian cat with long, fluffy white fur and big, round blue eyes. He is quite small, weighing only about four kilograms, but he is very active and playful.<br>Milo has a very gentle and friendly personality. He loves to cuddle with me on the sofa and often follows me around the house. However, he can also be a bit lazy during the day. He usually spends most of his afternoon sleeping on my bed or in his favorite basket near the window.<br>Milo is very clean and well-behaved. He never scratches the furniture, and he always uses his litter box. He also loves to be brushed, and he purrs loudly whenever I comb his soft fur. Every evening, Milo waits by the door to greet me when I come home from school. He is truly a wonderful companion, and I love him very much.<br><br>What is the purpose of the text?",
+      "pilihan_jawaban": [
+        "A. To describe a particular cat named Milo",
+        "B. To tell a story about a cat's adventure",
+        "C. To explain how to feed a cat",
+        "D. To persuade people to buy a cat",
+        "E. To report a lost cat"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 30,
+      "teks_pertanyaan": "Read the following text carefully!<br><b>My Cat</b><br>I have a pet cat named Milo. Milo is a three-year-old Persian cat with long, fluffy white fur and big, round blue eyes. He is quite small, weighing only about four kilograms, but he is very active and playful.<br>Milo has a very gentle and friendly personality. He loves to cuddle with me on the sofa and often follows me around the house. However, he can also be a bit lazy during the day. He usually spends most of his afternoon sleeping on my bed or in his favorite basket near the window.<br>Milo is very clean and well-behaved. He never scratches the furniture, and he always uses his litter box. He also loves to be brushed, and he purrs loudly whenever I comb his soft fur. Every evening, Milo waits by the door to greet me when I come home from school. He is truly a wonderful companion, and I love him very much.<br><br>The text belongs to which type of text?",
+      "pilihan_jawaban": [
+        "A. Narrative text",
+        "B. Procedure text",
+        "C. Descriptive text",
+        "D. Recount text",
+        "E. Report text"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 31,
+      "teks_pertanyaan": "\"The 2018 World Cup was a thrilling football match.\"<br>The statement above is an example of...",
+      "pilihan_jawaban": [
+        "A. Fact",
+        "B. Opinion",
+        "C. Data",
+        "D. Evidence",
+        "E. Report"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 32,
+      "teks_pertanyaan": "\"There were about 45,000 football lovers who thronged into the stadium.\"<br>The statement above is an example of...",
+      "pilihan_jawaban": [
+        "A. Opinion",
+        "B. Fact",
+        "C. Suggestion",
+        "D. Persuasion",
+        "E. Invitation"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 33,
+      "teks_pertanyaan": "\"A wonderful place for a swimming competition.\"<br>The underlined word \"wonderful\" indicates that the statement is...",
+      "pilihan_jawaban": [
+        "A. Fact",
+        "B. Opinion",
+        "C. Data",
+        "D. Evidence",
+        "E. Report"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 34,
+      "teks_pertanyaan": "Which of the following statements is a fact?",
+      "pilihan_jawaban": [
+        "A. The 2018 World Cup was a thrilling football match.",
+        "B. A wonderful place for a swimming competition.",
+        "C. There were about 45,000 football lovers who thronged into the stadium.",
+        "D. The match was very exciting.",
+        "E. Football is the best sport in the world."
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 35,
+      "teks_pertanyaan": "Mahesa painted the France's flag on his cheek.",
+      "pilihan_jawaban": [
+        "A. Fact",
+        "B. Opinion",
+        "C. Data",
+        "D. Evidence",
+        "E. Report"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 36,
+      "teks_pertanyaan": "Which of the following is an opening question for icebreaking?",
+      "pilihan_jawaban": [
+        "A. It looks like a good idea.",
+        "B. Tell me more about it!",
+        "C. Can you guess what I'm going to tell you about?",
+        "D. I'd say it is a great place.",
+        "E. Perhaps it's a new game."
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 37,
+      "teks_pertanyaan": "My brother bought ______ laptop yesterday. ______ laptop is very expensive.",
+      "pilihan_jawaban": [
+        "A. the – A",
+        "B. an – The",
+        "C. a – The",
+        "D. a – A",
+        "E. the – The"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 38,
+      "teks_pertanyaan": "She ate ______ apple and ______ orange for breakfast.",
+      "pilihan_jawaban": [
+        "A. a – a",
+        "B. a – an",
+        "C. an – a",
+        "D. the – the",
+        "E. an – an"
+      ],
+      "kunci_jawaban": "E"
+    },
+    {
+      "id_soal": 39,
+      "teks_pertanyaan": "Glue ______ stick things together.",
+      "pilihan_jawaban": [
+        "A. is used for",
+        "B. are used for",
+        "C. are used to",
+        "D. is used to",
+        "E. used for"
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 40,
+      "teks_pertanyaan": "A nail-cutter is used for ______ nails.",
+      "pilihan_jawaban": [
+        "A. cut",
+        "B. to cut",
+        "C. cuts",
+        "D. cutted",
+        "E. Cutting"
+      ],
+      "kunci_jawaban": "E"
+    },
+    {
+      "id_soal": 41,
+      "teks_pertanyaan": "Scissors ______ cutting paper or cloth.",
+      "pilihan_jawaban": [
+        "A. is used to",
+        "B. is used for",
+        "C. are used to",
+        "D. used for",
+        "E. are used for"
+      ],
+      "kunci_jawaban": "E"
+    },
+    {
+      "id_soal": 42,
+      "teks_pertanyaan": "A juicer ______ fruit and vegetable juice.",
+      "pilihan_jawaban": [
+        "A. is used for make",
+        "B. is used to making",
+        "C. is used to make",
+        "D. are used to make",
+        "E. are used for make"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 43,
+      "teks_pertanyaan": "Which sentence is correct?",
+      "pilihan_jawaban": [
+        "A. A rice cooker is used for cook rice.",
+        "B. A rice cooker is used for cooking rice.",
+        "C. A rice cooker is used to cooking rice.",
+        "D. A rice cooker are used for cooking rice.",
+        "E. A rice cooker is use for cooking rice."
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 44,
+      "teks_pertanyaan": "Which sentence uses \"used to\" correctly?",
+      "pilihan_jawaban": [
+        "A. Knives are used to cutting vegetables.",
+        "B. A key is used for open the door.",
+        "C. Keys is used to open doors.",
+        "D. A key is used to open the door.",
+        "E. A key are used to opening doors."
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 45,
+      "teks_pertanyaan": "Read the following text carefully!<br><b>My Holiday in Bali</b><br>Last holiday, my family and I visited Bali. We left Jakarta early in the morning and arrived at Ngurah Rai Airport at nine o'clock. After that, we went to Kuta Beach and played in the sand. Then, we ate seafood at a small restaurant. Finally, we returned to the hotel and slept. It was an unforgettable holiday.<br><br>Where did the writer's family go last holiday?",
+      "pilihan_jawaban": [
+        "A. Jakarta",
+        "B. Kuta Beach",
+        "C. A small restaurant",
+        "D. Bali",
+        "E. The hotel"
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 46,
+      "teks_pertanyaan": "Read the following text carefully!<br><b>My Holiday in Bali</b><br>Last holiday, my family and I visited Bali. We left Jakarta early in the morning and arrived at Ngurah Rai Airport at nine o'clock. After that, we went to Kuta Beach and played in the sand. Then, we ate seafood at a small restaurant. Finally, we returned to the hotel and slept. It was an unforgettable holiday.<br><br>The sentence \"It was an unforgettable holiday.\" belongs to the part called...",
+      "pilihan_jawaban": [
+        "A. Orientation",
+        "B. Events",
+        "C. Reorientation",
+        "D. Identification",
+        "E. Description"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 47,
+      "teks_pertanyaan": "What is the main purpose of a recount text?",
+      "pilihan_jawaban": [
+        "A. To describe a particular person, place, or thing",
+        "B. To explain how to make something",
+        "C. To persuade the reader to buy a product",
+        "D. To argue about a certain issue",
+        "E. To retell past events or experiences"
+      ],
+      "kunci_jawaban": "E"
+    },
+    {
+      "id_soal": 48,
+      "teks_pertanyaan": "What is the generic structure of a recount text?",
+      "pilihan_jawaban": [
+        "A. Identification – Description",
+        "B. Goal – Materials – Steps",
+        "C. Orientation – Events – Reorientation",
+        "D. Thesis – Argument – Reiteration",
+        "E. Orientation – Complication – Resolution"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 49,
+      "teks_pertanyaan": "The part of a recount text that tells who, what, when, and where is called...",
+      "pilihan_jawaban": [
+        "A. Orientation",
+        "B. Events",
+        "C. Reorientation",
+        "D. Description",
+        "E. Reiteration"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 50,
+      "teks_pertanyaan": "Yesterday, I ______ to the market with my mother.",
+      "pilihan_jawaban": [
+        "A. go",
+        "B. goes",
+        "C. going",
+        "D. gone",
+        "E. Went"
+      ],
+      "kunci_jawaban": "E"
+    }
+  ]
+}
