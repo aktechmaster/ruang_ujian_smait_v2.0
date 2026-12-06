@@ -1,0 +1,610 @@
+{
+  "metadata": {
+    "mata_pelajaran": "Bahasa Inggris",
+    "jenis_ujian": "SAS_1",
+    "jumlah_soal": 50,
+    "durasi_menit": 90
+  },
+  "bank_soal": [
+    {
+      "id_soal": 1,
+      "teks_pertanyaan": "Rina : “I have a terrible headache.”<br>Nina : “You should take some medicine and rest.”<br>The underlined expression is an example of …",
+      "pilihan_jawaban": [
+        "A. offering help",
+        "B. asking for advice",
+        "C. giving advice",
+        "D. asking for suggestion",
+        "E. giving recommendation"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 2,
+      "teks_pertanyaan": "Rina is confused about which extracurricular activity to join. She asks her teacher:<br>“Excuse me, Sir. ... regarding the best extracurricular for me?”",
+      "pilihan_jawaban": [
+        "A. Do you have any advice",
+        "B. What would you advise me to do",
+        "C. Can you give me some advice",
+        "D. What is your advice",
+        "E. Do you have any recommendations"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 3,
+      "teks_pertanyaan": "Dito is looking for a new book to read. He asks his friend:<br>“I’m looking for a good novel. ... something for me to try?”",
+      "pilihan_jawaban": [
+        "A. What do you recommend",
+        "B. Could you recommend",
+        "C. What is your suggestion",
+        "D. Can you give me some suggestions",
+        "E. Do you have any advice"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 4,
+      "teks_pertanyaan": "A: “I have a terrible toothache. What should I do?”<br>B: “You ... see a dentist immediately.”",
+      "pilihan_jawaban": [
+        "A. would rather",
+        "B. had better",
+        "C. should",
+        "D. could have",
+        "E. might have"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 5,
+      "teks_pertanyaan": "Read the following sentence:<br>“I recommend Mr. Barnes to be the director of this company.”<br>The sentence above is an example of ....",
+      "pilihan_jawaban": [
+        "A. asking for a suggestion",
+        "B. giving a recommendation",
+        "C. asking for advice",
+        "D. giving advice",
+        "E. accepting a suggestion"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 6,
+      "teks_pertanyaan": "Read the following sentence:<br>“I don’t know what to wear for the event. Do you have any suggestions?”<br>What is the purpose of the underlined sentence?",
+      "pilihan_jawaban": [
+        "A. To give a suggestion to someone.",
+        "B. To reject someone’s suggestion.",
+        "C. To ask for a suggestion from someone.",
+        "D. To give advice based on experience.",
+        "E. To recommend a specific outfit."
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 7,
+      "teks_pertanyaan": "Nobody came to the meeting last night, ...?",
+      "pilihan_jawaban": [
+        "A. did they",
+        "B. didn’t they",
+        "C. did he",
+        "D. didn’t he",
+        "E. do they"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 8,
+      "teks_pertanyaan": "Let’s go to the cinema, ...?",
+      "pilihan_jawaban": [
+        "A. will we",
+        "B. shall we",
+        "C. do we",
+        "D. don’t we",
+        "E. are we"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 9,
+      "teks_pertanyaan": "I am your best friend, ...?",
+      "pilihan_jawaban": [
+        "A. am I",
+        "B. am not I",
+        "C. aren’t I",
+        "D. don’t I",
+        "E. isn’t I"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 10,
+      "teks_pertanyaan": "She doesn’t like coffee, ...?",
+      "pilihan_jawaban": [
+        "A. does she",
+        "B. doesn’t she",
+        "C. is she",
+        "D. isn’t she",
+        "E. do she"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 11,
+      "teks_pertanyaan": "Rina wants to know whether Andi has heard the latest news about the school festival. She asks:",
+      "pilihan_jawaban": [
+        "A. You must tell me about the festival.",
+        "B. Have you heard about the school festival?",
+        "C. I know everything about the festival.",
+        "D. The festival is very interesting.",
+        "E. Let me tell you about the festival."
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 12,
+      "teks_pertanyaan": "“Do you realize that the deadline is tomorrow?”<br>The sentence above is used to ...",
+      "pilihan_jawaban": [
+        "A. gather information",
+        "B. encourage someone to speak",
+        "C. share surprising information",
+        "D. ask for clarification",
+        "E. express disagreement"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 13,
+      "teks_pertanyaan": "Beni: “I think the new library is amazing.”<br>Sari: “...”<br>The best response to encourage Beni to speak more is:",
+      "pilihan_jawaban": [
+        "A. I don’t care about it.",
+        "B. Why do you think so?",
+        "C. That’s a boring topic.",
+        "D. You are wrong.",
+        "E. I have nothing to say."
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 14,
+      "teks_pertanyaan": "Dina: “Have you heard that our class won the competition?”<br>Rani: “...”<br>The best response to show that Rani wants to know more is:",
+      "pilihan_jawaban": [
+        "A. I don’t want to talk about it.",
+        "B. Really? Tell me more about it.",
+        "C. That’s not important.",
+        "D. I already knew that.",
+        "E. It’s none of my business."
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 15,
+      "teks_pertanyaan": "Which of the following expressions belongs to “Share information you know”?",
+      "pilihan_jawaban": [
+        "A. What do you mean?",
+        "B. Can you tell me more?",
+        "C. I’ve been told that ...",
+        "D. Why do you think so?",
+        "E. Do you realize that ...?"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 16,
+      "teks_pertanyaan": "“Believe it or not, I finished the marathon in two hours.”<br>The expression above is used to ...",
+      "pilihan_jawaban": [
+        "A. ask for information",
+        "B. encourage someone to speak",
+        "C. share surprising information",
+        "D. give an instruction",
+        "E. express sympathy"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 17,
+      "teks_pertanyaan": "Andi: “Do you realize that our class has been chosen to represent the school in the national competition?”<br>Budi: “...”<br>Which response best reflects “gathering information” as a follow-up to Andi’s statement?",
+      "pilihan_jawaban": [
+        "A. That’s amazing! I’m so proud of us.",
+        "B. I don’t care about the competition.",
+        "C. Wait, really? Who told you about this?",
+        "D. We should celebrate this good news.",
+        "E. I knew it already, it’s not surprising."
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 18,
+      "teks_pertanyaan": "(1) “Bromo is a magnificent mountain located in East Java.”<br>(2) “It has a wide crater and a sea of sand around it.”<br>(3) “The temperature there can drop to below zero at night.”<br>Which of the following correctly identifies the structure of the text?",
+      "pilihan_jawaban": [
+        "A. (1) Description, (2) Identification, (3) Description",
+        "B. (1) Identification, (2) Description, (3) Description",
+        "C. (1) Identification, (2) Identification, (3) Description",
+        "D. (1) Description, (2) Description, (3) Identification",
+        "E. (1) Identification, (2) Description, (3) Identification"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 19,
+      "teks_pertanyaan": "Read the text below to answer questions 19–25.<br><b>The Borobudur Temple</b><br>Borobudur Temple is one of the most magnificent Buddhist monuments in the world. It is located in Magelang, Central Java, Indonesia. This temple was built in the 8th century during the reign of the Syailendra Dynasty. Borobudur is not only a tourist destination but also a cultural and historical heritage that attracts millions of visitors every year.<br>Borobudur Temple is built in the shape of a massive mandala, which represents the Buddhist cosmology. The temple consists of three main levels: Kamadhatu (the world of desire), Rupadhatu (the world of forms), and Arupadhatu (the world of formlessness). Each level has its own unique characteristics. The Kamadhatu level is the base of the temple and is decorated with reliefs depicting human desires and karma. The Rupadhatu level contains hundreds of reliefs that tell stories about the life of Buddha. The Arupadhatu level, which is the highest, is surrounded by seventy-two stupas, each containing a statue of Buddha.<br>The temple is made of gray andesite stone, which gives it a strong and majestic appearance. The stone blocks are arranged without any cement or adhesive, using a complex interlocking system. This architectural technique shows the advanced engineering skills of the past. The reliefs carved on the walls are incredibly detailed and beautiful, depicting various scenes from Buddhist teachings as well as everyday life in ancient Java.<br>Visitors who climb to the top of Borobudur can enjoy a breathtaking view of the surrounding green hills and mountains. The atmosphere is peaceful and serene, especially during sunrise when the temple is covered in golden light. Many people consider Borobudur one of the most beautiful and spiritual places in Indonesia. It is truly a remarkable masterpiece that reflects the greatness of Indonesian culture and history.<br><br>What is the main topic of the text?",
+      "pilihan_jawaban": [
+        "A. The history of Buddhism in Indonesia",
+        "B. The architectural beauty and significance of Borobudur Temple",
+        "C. The life of Buddha in ancient Java",
+        "D. The Syailendra Dynasty’s political system",
+        "E. Tourist destinations in Central Java"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 20,
+      "teks_pertanyaan": "Read the text below to answer questions 19–25.<br><b>The Borobudur Temple</b><br>Borobudur Temple is one of the most magnificent Buddhist monuments in the world. It is located in Magelang, Central Java, Indonesia. This temple was built in the 8th century during the reign of the Syailendra Dynasty. Borobudur is not only a tourist destination but also a cultural and historical heritage that attracts millions of visitors every year.<br>Borobudur Temple is built in the shape of a massive mandala, which represents the Buddhist cosmology. The temple consists of three main levels: Kamadhatu (the world of desire), Rupadhatu (the world of forms), and Arupadhatu (the world of formlessness). Each level has its own unique characteristics. The Kamadhatu level is the base of the temple and is decorated with reliefs depicting human desires and karma. The Rupadhatu level contains hundreds of reliefs that tell stories about the life of Buddha. The Arupadhatu level, which is the highest, is surrounded by seventy-two stupas, each containing a statue of Buddha.<br>The temple is made of gray andesite stone, which gives it a strong and majestic appearance. The stone blocks are arranged without any cement or adhesive, using a complex interlocking system. This architectural technique shows the advanced engineering skills of the past. The reliefs carved on the walls are incredibly detailed and beautiful, depicting various scenes from Buddhist teachings as well as everyday life in ancient Java.<br>Visitors who climb to the top of Borobudur can enjoy a breathtaking view of the surrounding green hills and mountains. The atmosphere is peaceful and serene, especially during sunrise when the temple is covered in golden light. Many people consider Borobudur one of the most beautiful and spiritual places in Indonesia. It is truly a remarkable masterpiece that reflects the greatness of Indonesian culture and history.<br><br>Where is Borobudur Temple located?",
+      "pilihan_jawaban": [
+        "A. In East Java",
+        "B. In West Java",
+        "C. In Central Java",
+        "D. In Bali",
+        "E. In Sumatra"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 21,
+      "teks_pertanyaan": "Read the text below to answer questions 19–25.<br><b>The Borobudur Temple</b><br>Borobudur Temple is one of the most magnificent Buddhist monuments in the world. It is located in Magelang, Central Java, Indonesia. This temple was built in the 8th century during the reign of the Syailendra Dynasty. Borobudur is not only a tourist destination but also a cultural and historical heritage that attracts millions of visitors every year.<br>Borobudur Temple is built in the shape of a massive mandala, which represents the Buddhist cosmology. The temple consists of three main levels: Kamadhatu (the world of desire), Rupadhatu (the world of forms), and Arupadhatu (the world of formlessness). Each level has its own unique characteristics. The Kamadhatu level is the base of the temple and is decorated with reliefs depicting human desires and karma. The Rupadhatu level contains hundreds of reliefs that tell stories about the life of Buddha. The Arupadhatu level, which is the highest, is surrounded by seventy-two stupas, each containing a statue of Buddha.<br>The temple is made of gray andesite stone, which gives it a strong and majestic appearance. The stone blocks are arranged without any cement or adhesive, using a complex interlocking system. This architectural technique shows the advanced engineering skills of the past. The reliefs carved on the walls are incredibly detailed and beautiful, depicting various scenes from Buddhist teachings as well as everyday life in ancient Java.<br>Visitors who climb to the top of Borobudur can enjoy a breathtaking view of the surrounding green hills and mountains. The atmosphere is peaceful and serene, especially during sunrise when the temple is covered in golden light. Many people consider Borobudur one of the most beautiful and spiritual places in Indonesia. It is truly a remarkable masterpiece that reflects the greatness of Indonesian culture and history.<br><br>What is the writer’s purpose in writing the text?",
+      "pilihan_jawaban": [
+        "A. To persuade readers to visit Borobudur Temple",
+        "B. To describe Borobudur Temple in detail",
+        "C. To tell the history of the Syailendra Dynasty",
+        "D. To explain how to build a temple",
+        "E. To compare Borobudur with other temples"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 22,
+      "teks_pertanyaan": "Read the text below to answer questions 19–25.<br><b>The Borobudur Temple</b><br>Borobudur Temple is one of the most magnificent Buddhist monuments in the world. It is located in Magelang, Central Java, Indonesia. This temple was built in the 8th century during the reign of the Syailendra Dynasty. Borobudur is not only a tourist destination but also a cultural and historical heritage that attracts millions of visitors every year.<br>Borobudur Temple is built in the shape of a massive mandala, which represents the Buddhist cosmology. The temple consists of three main levels: Kamadhatu (the world of desire), Rupadhatu (the world of forms), and Arupadhatu (the world of formlessness). Each level has its own unique characteristics. The Kamadhatu level is the base of the temple and is decorated with reliefs depicting human desires and karma. The Rupadhatu level contains hundreds of reliefs that tell stories about the life of Buddha. The Arupadhatu level, which is the highest, is surrounded by seventy-two stupas, each containing a statue of Buddha.<br>The temple is made of gray andesite stone, which gives it a strong and majestic appearance. The stone blocks are arranged without any cement or adhesive, using a complex interlocking system. This architectural technique shows the advanced engineering skills of the past. The reliefs carved on the walls are incredibly detailed and beautiful, depicting various scenes from Buddhist teachings as well as everyday life in ancient Java.<br>Visitors who climb to the top of Borobudur can enjoy a breathtaking view of the surrounding green hills and mountains. The atmosphere is peaceful and serene, especially during sunrise when the temple is covered in golden light. Many people consider Borobudur one of the most beautiful and spiritual places in Indonesia. It is truly a remarkable masterpiece that reflects the greatness of Indonesian culture and history.<br><br>How many stupas surround the Arupadhatu level?",
+      "pilihan_jawaban": [
+        "A. Fifty-two",
+        "B. Sixty-two",
+        "C. Seventy",
+        "D. Seventy-two",
+        "E. Eighty-two"
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 23,
+      "teks_pertanyaan": "Read the text below to answer questions 19–25.<br><b>The Borobudur Temple</b><br>Borobudur Temple is one of the most magnificent Buddhist monuments in the world. It is located in Magelang, Central Java, Indonesia. This temple was built in the 8th century during the reign of the Syailendra Dynasty. Borobudur is not only a tourist destination but also a cultural and historical heritage that attracts millions of visitors every year.<br>Borobudur Temple is built in the shape of a massive mandala, which represents the Buddhist cosmology. The temple consists of three main levels: Kamadhatu (the world of desire), Rupadhatu (the world of forms), and Arupadhatu (the world of formlessness). Each level has its own unique characteristics. The Kamadhatu level is the base of the temple and is decorated with reliefs depicting human desires and karma. The Rupadhatu level contains hundreds of reliefs that tell stories about the life of Buddha. The Arupadhatu level, which is the highest, is surrounded by seventy-two stupas, each containing a statue of Buddha.<br>The temple is made of gray andesite stone, which gives it a strong and majestic appearance. The stone blocks are arranged without any cement or adhesive, using a complex interlocking system. This architectural technique shows the advanced engineering skills of the past. The reliefs carved on the walls are incredibly detailed and beautiful, depicting various scenes from Buddhist teachings as well as everyday life in ancient Java.<br>Visitors who climb to the top of Borobudur can enjoy a breathtaking view of the surrounding green hills and mountains. The atmosphere is peaceful and serene, especially during sunrise when the temple is covered in golden light. Many people consider Borobudur one of the most beautiful and spiritual places in Indonesia. It is truly a remarkable masterpiece that reflects the greatness of Indonesian culture and history.<br><br>What material is Borobudur Temple made of?",
+      "pilihan_jawaban": [
+        "A. Red brick",
+        "B. White marble",
+        "C. Gray andesite stone",
+        "D. Black granite",
+        "E. Yellow sandstone"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 24,
+      "teks_pertanyaan": "Read the text below to answer questions 19–25.<br><b>The Borobudur Temple</b><br>Borobudur Temple is one of the most magnificent Buddhist monuments in the world. It is located in Magelang, Central Java, Indonesia. This temple was built in the 8th century during the reign of the Syailendra Dynasty. Borobudur is not only a tourist destination but also a cultural and historical heritage that attracts millions of visitors every year.<br>Borobudur Temple is built in the shape of a massive mandala, which represents the Buddhist cosmology. The temple consists of three main levels: Kamadhatu (the world of desire), Rupadhatu (the world of forms), and Arupadhatu (the world of formlessness). Each level has its own unique characteristics. The Kamadhatu level is the base of the temple and is decorated with reliefs depicting human desires and karma. The Rupadhatu level contains hundreds of reliefs that tell stories about the life of Buddha. The Arupadhatu level, which is the highest, is surrounded by seventy-two stupas, each containing a statue of Buddha.<br>The temple is made of gray andesite stone, which gives it a strong and majestic appearance. The stone blocks are arranged without any cement or adhesive, using a complex interlocking system. This architectural technique shows the advanced engineering skills of the past. The reliefs carved on the walls are incredibly detailed and beautiful, depicting various scenes from Buddhist teachings as well as everyday life in ancient Java.<br>Visitors who climb to the top of Borobudur can enjoy a breathtaking view of the surrounding green hills and mountains. The atmosphere is peaceful and serene, especially during sunrise when the temple is covered in golden light. Many people consider Borobudur one of the most beautiful and spiritual places in Indonesia. It is truly a remarkable masterpiece that reflects the greatness of Indonesian culture and history.<br><br>Which level is the highest of Borobudur Temple?",
+      "pilihan_jawaban": [
+        "A. Kamadhatu",
+        "B. Rupadhatu",
+        "C. Arupadhatu",
+        "D. Mandala",
+        "E. Stupa"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 25,
+      "teks_pertanyaan": "Read the text below to answer questions 19–25.<br><b>The Borobudur Temple</b><br>Borobudur Temple is one of the most magnificent Buddhist monuments in the world. It is located in Magelang, Central Java, Indonesia. This temple was built in the 8th century during the reign of the Syailendra Dynasty. Borobudur is not only a tourist destination but also a cultural and historical heritage that attracts millions of visitors every year.<br>Borobudur Temple is built in the shape of a massive mandala, which represents the Buddhist cosmology. The temple consists of three main levels: Kamadhatu (the world of desire), Rupadhatu (the world of forms), and Arupadhatu (the world of formlessness). Each level has its own unique characteristics. The Kamadhatu level is the base of the temple and is decorated with reliefs depicting human desires and karma. The Rupadhatu level contains hundreds of reliefs that tell stories about the life of Buddha. The Arupadhatu level, which is the highest, is surrounded by seventy-two stupas, each containing a statue of Buddha.<br>The temple is made of gray andesite stone, which gives it a strong and majestic appearance. The stone blocks are arranged without any cement or adhesive, using a complex interlocking system. This architectural technique shows the advanced engineering skills of the past. The reliefs carved on the walls are incredibly detailed and beautiful, depicting various scenes from Buddhist teachings as well as everyday life in ancient Java.<br>Visitors who climb to the top of Borobudur can enjoy a breathtaking view of the surrounding green hills and mountains. The atmosphere is peaceful and serene, especially during sunrise when the temple is covered in golden light. Many people consider Borobudur one of the most beautiful and spiritual places in Indonesia. It is truly a remarkable masterpiece that reflects the greatness of Indonesian culture and history.<br><br>When was Borobudur Temple built?",
+      "pilihan_jawaban": [
+        "A. In the 7th century",
+        "B. In the 8th century",
+        "C. In the 9th century",
+        "D. In the 10th century",
+        "E. In the 11th century"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 26,
+      "teks_pertanyaan": "What is the function of the Identification part in a descriptive text?",
+      "pilihan_jawaban": [
+        "A. To describe the topic with more details and specific information",
+        "B. To introduce the topic of the text, including the name, location, and general information",
+        "C. To give the writer’s opinion about the topic",
+        "D. To tell the sequence of events in the story",
+        "E. To conclude the whole text"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 27,
+      "teks_pertanyaan": "Which part of a descriptive text describes the topic with more details and specific information?",
+      "pilihan_jawaban": [
+        "A. Identification",
+        "B. Orientation",
+        "C. Description",
+        "D. Resolution",
+        "E. Complication"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 28,
+      "teks_pertanyaan": "Which of the following sentences is an example of a recommendation?",
+      "pilihan_jawaban": [
+        "A. “I don’t know what to wear for the event. Do you have any suggestions?”",
+        "B. “I recommend Mr. Barnes to be the director of this company.”",
+        "C. “Take my advice or you’ll be sorry in the future.”",
+        "D. “Since you don’t have enough cash now, my advice is to sell your car.”",
+        "E. “They didn’t like my idea when I suggested that we should share the cost of the trip.”"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 29,
+      "teks_pertanyaan": "Which statement is TRUE about a suggestion?",
+      "pilihan_jawaban": [
+        "A. A suggestion must always be accepted",
+        "B. A suggestion can be accepted or rejected",
+        "C. A suggestion is always the best choice",
+        "D. A suggestion is only given by experts",
+        "E. A suggestion cannot be refused"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 30,
+      "teks_pertanyaan": "Analyze the following sentences:<br>(I) “Why don’t we go to the beach this weekend?”<br>(II) “I recommend Dr. Sarah as the keynote speaker for our seminar.”<br>(III) “Take my advice: don’t lend him your money.”<br>Which of the following correctly identifies the types of the sentences above?",
+      "pilihan_jawaban": [
+        "A. (I) advice, (II) suggestion, (III) recommendation",
+        "B. (I) suggestion, (II) recommendation, (III) advice",
+        "C. (I) recommendation, (II) advice, (III) suggestion",
+        "D. (I) suggestion, (II) advice, (III) recommendation",
+        "E. (I) advice, (II) recommendation, (III) suggestion"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 31,
+      "teks_pertanyaan": "Read the following dialogue:<br>A: “I think online learning is more effective than traditional learning.”<br>B: “Why do you think so?”<br>A: “Because students can learn at their own pace.”<br>What is the function of B’s question?",
+      "pilihan_jawaban": [
+        "A. To share information",
+        "B. To ask for information",
+        "C. To encourage A to speak and elaborate",
+        "D. To reject A’s opinion",
+        "E. To reveal a surprising fact"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 32,
+      "teks_pertanyaan": "Read the following dialogue:<br>Sinta: “I’ve been told that Borobudur Temple attracts millions of visitors every year.”<br>Bima: “Really? Tell me more.”<br>Sinta: “Surprisingly, most of them come during the sunrise session.”<br>What can we infer about Bima’s response?",
+      "pilihan_jawaban": [
+        "A. He is rejecting Sinta’s information",
+        "B. He is encouraging Sinta to share more information",
+        "C. He is asking for information about Borobudur",
+        "D. He is sharing his own information",
+        "E. He is ending the conversation"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 33,
+      "teks_pertanyaan": "Read the following situation:<br>A student is giving a presentation about Indonesian culture. He says, “Believe it or not, Indonesia has more than 17,000 islands.”<br>Why does the student use the expression “Believe it or not”?",
+      "pilihan_jawaban": [
+        "A. To ask the audience for information",
+        "B. To reveal a surprising fact and encourage the audience to confirm and elaborate",
+        "C. To reject the audience’s opinion",
+        "D. To encourage the audience to stop listening",
+        "E. To end the presentation"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 34,
+      "teks_pertanyaan": "Which of the following sentences uses a question tag INCORRECTLY?",
+      "pilihan_jawaban": [
+        "A. “She is a doctor, isn’t she?”",
+        "B. “They don’t like coffee, do they?”",
+        "C. “He can swim, can’t he?”",
+        "D. “You have finished your homework, haven’t you?”",
+        "E. “She doesn’t know the answer, doesn’t she?”"
+      ],
+      "kunci_jawaban": "E"
+    },
+    {
+      "id_soal": 35,
+      "teks_pertanyaan": "Which of the following is NOT a language feature of a descriptive text?",
+      "pilihan_jawaban": [
+        "A. Using Simple Present Tense",
+        "B. Using adjectives",
+        "C. Using specific nouns",
+        "D. Using past tense verbs to tell a story",
+        "E. Using relating verbs (is, are, has, have)"
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 36,
+      "teks_pertanyaan": "She ______ in this city since 2015.",
+      "pilihan_jawaban": [
+        "A. lives",
+        "B. lived",
+        "C. is living",
+        "D. had lived",
+        "E. has lived"
+      ],
+      "kunci_jawaban": "E"
+    },
+    {
+      "id_soal": 37,
+      "teks_pertanyaan": "I ______ my homework yet, so I can’t go out.",
+      "pilihan_jawaban": [
+        "A. don’t finish",
+        "B. didn’t finished",
+        "C. hadn’t finish",
+        "D. haven’t finished",
+        "E. am not finishing"
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 38,
+      "teks_pertanyaan": "They ______ to Bali three times.",
+      "pilihan_jawaban": [
+        "A. were",
+        "B. have been",
+        "C. has been",
+        "D. are",
+        "E. was"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 39,
+      "teks_pertanyaan": "What is the main purpose of establishing a stance in an argument?",
+      "pilihan_jawaban": [
+        "A. To entertain the readers with a funny story.",
+        "B. To describe a person or place.",
+        "C. To state the writer’s point of view or opinion.",
+        "D. To explain how something works.",
+        "E. To tell past experiences."
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 40,
+      "teks_pertanyaan": "Which of the following phrases can be used to introduce an opinion in an argument?",
+      "pilihan_jawaban": [
+        "A. Once upon a time.",
+        "B. I propose that...",
+        "C. In the morning.",
+        "D. First of all, I woke up.",
+        "E. Long time ago."
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 41,
+      "teks_pertanyaan": "What should a strong opening statement in an argument include?",
+      "pilihan_jawaban": [
+        "A. A list of unrelated vocabulary.",
+        "B. A personal experience only.",
+        "C. A funny story.",
+        "D. The writer’s stance and what they want to prove.",
+        "E. A description of someone’s appearance"
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 42,
+      "teks_pertanyaan": "Which of the following is an example of an argumentative statement?",
+      "pilihan_jawaban": [
+        "A. The school has twenty classrooms.",
+        "B. I propose that students should read books every day.",
+        "C. My mother cooks fried rice.",
+        "D. There are five students in the classroom.",
+        "E. The weather was very cold yesterday."
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 43,
+      "teks_pertanyaan": "What is the function of evidence in an argument?",
+      "pilihan_jawaban": [
+        "A. To make the text longer.",
+        "B. To confuse the readers.",
+        "C. To entertain the audience.",
+        "D. To support the writer’s arguments and opinions.",
+        "E. To introduce the characters."
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 44,
+      "teks_pertanyaan": "Which of the following can be used as evidence to support an argument?",
+      "pilihan_jawaban": [
+        "A. Surveys and expert opinions.",
+        "B. Imaginary stories.",
+        "C. Personal dreams.",
+        "D. Fairy tales.",
+        "E. Unrelated jokes."
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 45,
+      "teks_pertanyaan": "“_____ online learning provides many benefits for students.”",
+      "pilihan_jawaban": [
+        "A. Once upon a time",
+        "B. It would seem that",
+        "C. Yesterday morning",
+        "D. In the past",
+        "E. At the same time"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 46,
+      "teks_pertanyaan": "Dina runs ___ fast as her sister.",
+      "pilihan_jawaban": [
+        "A. more",
+        "B. most",
+        "C. as",
+        "D. than",
+        "E. the"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 47,
+      "teks_pertanyaan": "This novel is ___ than the one I read last week.",
+      "pilihan_jawaban": [
+        "A. interesting",
+        "B. more interesting",
+        "C. most interesting",
+        "D. the most interesting",
+        "E. as interesting"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 48,
+      "teks_pertanyaan": "Mount Kerinci is ___ mountain in Sumatra.",
+      "pilihan_jawaban": [
+        "A. higher",
+        "B. high",
+        "C. as high as",
+        "D. the highest",
+        "E. more high"
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 49,
+      "teks_pertanyaan": "Andi is not ___ diligent as Budi, so his grades are lower.",
+      "pilihan_jawaban": [
+        "A. more",
+        "B. most",
+        "C. the",
+        "D. than",
+        "E. as"
+      ],
+      "kunci_jawaban": "E"
+    },
+    {
+      "id_soal": 50,
+      "teks_pertanyaan": "My English score this semester is ___ than my score last semester.",
+      "pilihan_jawaban": [
+        "A. better",
+        "B. good",
+        "C. best",
+        "D. the best",
+        "E. more good"
+      ],
+      "kunci_jawaban": "A"
+    }
+  ]
+}
