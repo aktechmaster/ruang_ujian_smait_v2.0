@@ -1,0 +1,610 @@
+{
+  "metadata": {
+    "mata_pelajaran": "Pendidikan Agama Islam",
+    "jenis_ujian": "SAS_1",
+    "jumlah_soal": 50,
+    "durasi_menit": 90
+  },
+  "bank_soal": [
+    {
+      "id_soal": 1,
+      "teks_pertanyaan": "Seorang siswa setiap kali menerima uang saku selalu membelanjakan semua uangnya untuk membeli barang-barang yang sebenarnya tidak ia butuhkan, hanya demi terlihat gaul di depan teman-temannya. Dalam Islam, perilaku tersebut termasuk perbuatan yang dilarang karena berlebihan dalam menggunakan nikmat Allah. Perilaku ini disebut ....",
+      "pilihan_jawaban": [
+        "A. Zuhud",
+        "B. Qana‘ah",
+        "C. Isrāf",
+        "D. Ikhlas",
+        "E. Tawakal"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 2,
+      "teks_pertanyaan": "Dalam sebuah kegiatan bakti sosial, ada seseorang yang beramal dengan tujuan agar banyak orang mengetahui dan memujinya sebagai orang dermawan. Padahal, amalnya bisa dilakukan secara ikhlas hanya untuk mencari rida Allah. Perbuatan menampakkan amal agar dipuji orang lain disebut ....",
+      "pilihan_jawaban": [
+        "A. Ikhlas",
+        "B. Riya",
+        "C. Sum‘ah",
+        "D. Hasad",
+        "E. Takabur"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 3,
+      "teks_pertanyaan": "Seorang qari membaca Al-Qur’an dengan suara keras di depan banyak orang, bukan karena ingin mengajak orang lain mencintai Al-Qur’an, tetapi semata-mata agar dirinya dikenal sebagai qari yang bersuara indah. Dalam ajaran Islam, perbuatan seperti ini termasuk kategori ....",
+      "pilihan_jawaban": [
+        "A. Riya",
+        "B. Sum‘ah",
+        "C. Ikhlas",
+        "D. Hasad",
+        "E. Qana‘ah"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 4,
+      "teks_pertanyaan": "Ahmad merasa tidak senang ketika melihat temannya berhasil meraih juara kelas. Bahkan, ia berharap agar temannya gagal pada ujian berikutnya. Sikap seperti ini dalam Islam sangat tercela karena termasuk sifat ....",
+      "pilihan_jawaban": [
+        "A. Tawakal",
+        "B. Syukur",
+        "C. Hasad",
+        "D. Zuhud",
+        "E. Qana‘ah"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 5,
+      "teks_pertanyaan": "Seseorang yang membiasakan diri hidup berfoya-foya akan terjerumus pada berbagai masalah, baik dalam kehidupan dunia maupun akhirat. Salah satu akibat buruk dari hidup berlebihan dan boros adalah ....",
+      "pilihan_jawaban": [
+        "A. Menambah ketenangan hati",
+        "B. Membawa pada kemiskinan dan dosa",
+        "C. Membuat orang semakin pandai bersyukur",
+        "D. Mengajarkan hidup hemat",
+        "E. Meningkatkan keimanan"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 6,
+      "teks_pertanyaan": "Allah berfirman dalam QS. Al-Isra’: 27 yang artinya, \"Sesungguhnya orang-orang yang pemboros itu adalah saudara-saudara setan.\" Ayat ini menunjukkan bahwa Islam melarang umatnya ....",
+      "pilihan_jawaban": [
+        "A. Beramal dengan ikhlas",
+        "B. Menghambur-hamburkan harta tanpa manfaat",
+        "C. Membantu fakir miskin",
+        "D. Berzikir di malam hari",
+        "E. Menyembunyikan kebaikan"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 7,
+      "teks_pertanyaan": "Seseorang yang selalu meniatkan amal perbuatannya hanya karena Allah, bukan karena ingin dilihat dan dipuji orang lain, berarti ia memiliki sifat ....",
+      "pilihan_jawaban": [
+        "A. Ikhlas",
+        "B. Riya",
+        "C. Sum‘ah",
+        "D. Hasad",
+        "E. Takabur"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 8,
+      "teks_pertanyaan": "Orang yang ikhlas tidak akan terganggu ketika amalnya tidak diketahui orang lain. Bahkan, ia lebih tenang jika amalnya hanya Allah yang mengetahuinya. Hal ini menunjukkan bahwa orang yang ikhlas memiliki hati yang ....",
+      "pilihan_jawaban": [
+        "A. Iri dan dengki",
+        "B. Lapang dan bersih",
+        "C. Suka berbangga diri",
+        "D. Selalu resah",
+        "E. Senang dipuji"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 9,
+      "teks_pertanyaan": "Seorang siswa gemar bercerita kepada teman-temannya tentang ibadah yang ia lakukan, seperti salat malam atau sedekah, dengan tujuan agar teman-temannya kagum padanya. Dalam Islam, perilaku ini disebut ....",
+      "pilihan_jawaban": [
+        "A. Ikhlas",
+        "B. Sum‘ah",
+        "C. Hasad",
+        "D. Zuhud",
+        "E. Tawakal"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 10,
+      "teks_pertanyaan": "Agar terhindar dari sifat riya, seorang Muslim hendaknya selalu berusaha menata niat dalam setiap amal yang dilakukan. Cara yang paling tepat untuk menghindari riya adalah ....",
+      "pilihan_jawaban": [
+        "A. Menceritakan amal ibadah di depan banyak orang",
+        "B. Menyembunyikan amal dan ikhlas hanya karena Allah",
+        "C. Membanggakan amal di media sosial",
+        "D. Mengharap pujian dari orang lain",
+        "E. Memamerkan ibadah di hadapan sahabat"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 11,
+      "teks_pertanyaan": "Allah menyebut orang yang suka berfoya-foya dan menghamburkan harta secara sia-sia sebagai saudara setan. Hal ini karena sifat boros dan berlebihan sama dengan ....",
+      "pilihan_jawaban": [
+        "A. Meneladani Rasul",
+        "B. Mengikuti hawa nafsu dan setan",
+        "C. Membawa keberkahan",
+        "D. Menumbuhkan rasa syukur",
+        "E. Menguatkan iman"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 12,
+      "teks_pertanyaan": "Ketika temannya mendapatkan nikmat, seorang Muslim seharusnya mendoakan agar nikmat itu membawa kebaikan dan bahkan berharap dirinya juga diberi nikmat serupa. Sikap ini disebut ....",
+      "pilihan_jawaban": [
+        "A. Qana‘ah",
+        "B. Ghibtah",
+        "C. Hasad",
+        "D. Sum‘ah",
+        "E. Riya"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 13,
+      "teks_pertanyaan": "Amal ibadah yang dilakukan dengan niat riya tidak akan bernilai di sisi Allah. Hal ini karena riya menjadikan amal ....",
+      "pilihan_jawaban": [
+        "A. Ikhlas dan suci",
+        "B. Semakin banyak pahalanya",
+        "C. Tidak diterima Allah karena tidak ikhlas",
+        "D. Mendatangkan keberkahan",
+        "E. Ditingkatkan nilainya"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 14,
+      "teks_pertanyaan": "Seorang Muslim yang mampu hidup sederhana, bersyukur atas rezeki, dan menggunakan hartanya sesuai kebutuhan disebut memiliki sifat ....",
+      "pilihan_jawaban": [
+        "A. Qana‘ah",
+        "B. Sum‘ah",
+        "C. Hasad",
+        "D. Isrāf",
+        "E. Takabur"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 15,
+      "teks_pertanyaan": "Perilaku sum‘ah termasuk syirik kecil karena orang yang melakukannya ....",
+      "pilihan_jawaban": [
+        "A. Tidak percaya kepada Allah",
+        "B. Mengharapkan pujian manusia dalam beramal",
+        "C. Tidak meyakini hari akhir",
+        "D. Menyembah selain Allah",
+        "E. Membenci nikmat orang lain"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 16,
+      "teks_pertanyaan": "Sifat hasad jika berkembang di tengah masyarakat dapat menimbulkan ....",
+      "pilihan_jawaban": [
+        "A. Ukhuwah yang kuat",
+        "B. Permusuhan dan kebencian",
+        "C. Kedamaian dan ketenteraman",
+        "D. Kasih sayang antarsesama",
+        "E. Semangat berbagi"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 17,
+      "teks_pertanyaan": "Rasulullah saw. bersabda, \"Hati-hatilah kalian dari sifat hasad, karena sesungguhnya hasad itu memakan amal kebaikan seperti api memakan kayu bakar.\" Berdasarkan hadis tersebut, bahaya utama dari sifat hasad adalah ....",
+      "pilihan_jawaban": [
+        "A. Menghapus amal kebaikan",
+        "B. Menambah pahala amal",
+        "C. Menguatkan iman",
+        "D. Membawa ketenangan",
+        "E. Menumbuhkan rasa syukur"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 18,
+      "teks_pertanyaan": "Riya dan sum‘ah dikategorikan sebagai syirik kecil karena ....",
+      "pilihan_jawaban": [
+        "A. Mengingkari adanya Allah",
+        "B. Menjadikan manusia sebagai tujuan ibadah",
+        "C. Menolak ketetapan Allah",
+        "D. Tidak percaya kepada malaikat",
+        "E. Mengingkari hari kiamat"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 19,
+      "teks_pertanyaan": "Seorang pelajar menggunakan uangnya hanya untuk membeli kebutuhan sekolah dan orang tuanya di rumah. Ia tidak tergoda untuk membeli barang-barang mewah hanya demi gengsi. Perilaku siswa tersebut mencerminkan sikap ....",
+      "pilihan_jawaban": [
+        "A. Sum‘ah",
+        "B. Riya",
+        "C. Qana‘ah",
+        "D. Hasad",
+        "E. Takabur"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 20,
+      "teks_pertanyaan": "Seseorang yang benar-benar ikhlas dalam beramal tidak akan pernah ....",
+      "pilihan_jawaban": [
+        "A. Mengharap rida Allah",
+        "B. Menyembunyikan amalnya",
+        "C. Memamerkan amalnya untuk mendapatkan pujian manusia",
+        "D. Beribadah dengan penuh kesungguhan",
+        "E. Menjauhi sifat riya dan sum‘ah"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 21,
+      "teks_pertanyaan": "Seorang pelajar mengerjakan tugas sekolah dengan sungguh-sungguh, tidak pernah menyontek, dan selalu tepat waktu mengumpulkan tugas. Sikap ini menunjukkan bahwa ia memiliki etos kerja yang baik. Dalam Islam, etos kerja sangat dianjurkan karena ....",
+      "pilihan_jawaban": [
+        "A. Menunjukkan kesungguhan dan tanggung jawab sebagai hamba Allah",
+        "B. Membuat hidup semakin sibuk tanpa arah",
+        "C. Mengurangi waktu beribadah kepada Allah",
+        "D. Membuat orang menjadi sombong dengan hasilnya",
+        "E. Hanya untuk mendapatkan pujian dari orang lain"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 22,
+      "teks_pertanyaan": "Seorang karyawan bekerja keras bukan hanya untuk memperoleh gaji, tetapi juga sebagai bentuk ibadah kepada Allah dan tanggung jawab terhadap keluarganya. Pandangan Islam tentang bekerja adalah ....",
+      "pilihan_jawaban": [
+        "A. Sekadar mencari materi",
+        "B. Sarana ibadah dan mencari rida Allah",
+        "C. Membuat orang lupa akhirat",
+        "D. Cara menyaingi orang lain",
+        "E. Membuat orang kaya semata"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 23,
+      "teks_pertanyaan": "Firman Allah dalam QS. Al-Jumu‘ah: 10 menyebutkan bahwa setelah salat Jumat, umat Islam diperintahkan untuk bertebaran di muka bumi dan mencari karunia Allah. Ayat ini menunjukkan bahwa Islam memerintahkan umatnya untuk ....",
+      "pilihan_jawaban": [
+        "A. Meninggalkan pekerjaan setelah salat",
+        "B. Bermalas-malasan setelah beribadah",
+        "C. Bekerja mencari rezeki dengan tetap mengingat Allah",
+        "D. Tidak usah bekerja karena sudah salat",
+        "E. Mengumpulkan harta sebanyak-banyaknya"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 24,
+      "teks_pertanyaan": "Dalam Islam, berkompetisi dalam kebaikan disebut dengan istilah fastabiqul khairat. Makna dari fastabiqul khairat adalah ....",
+      "pilihan_jawaban": [
+        "A. Bersaing dalam mencari keuntungan dunia",
+        "B. Beradu cepat dalam hal maksiat",
+        "C. Berlomba-lomba dalam mengerjakan amal saleh",
+        "D. Menyaingi teman dalam urusan keduniaan",
+        "E. Membanggakan diri di depan orang lain"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 25,
+      "teks_pertanyaan": "Seorang siswa ikut lomba kebersihan kelas, bukan karena hadiah, tetapi karena ingin memberi contoh baik kepada teman-temannya. Hal ini termasuk contoh perilaku ....",
+      "pilihan_jawaban": [
+        "A. Takabur",
+        "B. Riya",
+        "C. Fastabiqul khairat",
+        "D. Hasad",
+        "E. Isrāf"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 26,
+      "teks_pertanyaan": "Etos kerja seorang Muslim ditandai dengan sikap disiplin, tekun, dan tidak mudah menyerah. Sifat ini akan melahirkan ....",
+      "pilihan_jawaban": [
+        "A. Malas dalam beribadah",
+        "B. Keberhasilan yang diridai Allah",
+        "C. Kesombongan di hadapan manusia",
+        "D. Keinginan untuk dipuji",
+        "E. Kehidupan yang penuh dengan pemborosan"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 27,
+      "teks_pertanyaan": "Rasulullah saw. sangat menghargai orang yang bekerja keras dengan tangannya sendiri. Bahkan, beliau bersabda bahwa \"Tidak ada makanan yang lebih baik dimakan oleh seseorang daripada hasil usahanya sendiri.\" Hal ini menunjukkan bahwa ....",
+      "pilihan_jawaban": [
+        "A. Bekerja merupakan bentuk kemuliaan dan ibadah",
+        "B. Bekerja hanya untuk mendapatkan harta",
+        "C. Orang yang tidak bekerja tetap lebih mulia",
+        "D. Bekerja bisa membuat lupa ibadah",
+        "E. Bekerja tidak terlalu penting dalam Islam"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 28,
+      "teks_pertanyaan": "Dalam berkompetisi, seorang Muslim tidak boleh menghalalkan segala cara, misalnya menipu, menyingkirkan lawan dengan cara yang curang, atau menjatuhkan orang lain. Hal ini karena ....",
+      "pilihan_jawaban": [
+        "A. Kompetisi hanya penting dalam urusan dunia",
+        "B. Islam mengajarkan kejujuran dan keadilan dalam segala hal",
+        "C. Cara curang lebih cepat berhasil",
+        "D. Kompetisi tidak diajarkan dalam Islam",
+        "E. Yang penting adalah menang, bukan cara"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 29,
+      "teks_pertanyaan": "Salah satu etos kerja yang diajarkan Islam adalah bekerja dengan profesional. Artinya ....",
+      "pilihan_jawaban": [
+        "A. Melakukan pekerjaan sesuai kemampuan, dengan penuh tanggung jawab dan keahlian",
+        "B. Mengerjakan pekerjaan asal-asalan karena yang penting selesai",
+        "C. Menunda pekerjaan hingga mendekati batas waktu",
+        "D. Bekerja hanya demi uang tanpa kualitas",
+        "E. Menjadi pekerja yang malas dan tidak disiplin"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 30,
+      "teks_pertanyaan": "Allah berfirman dalam QS. Al-Mulk: 15, \"... berjalanlah di segala penjurunya dan makanlah sebagian dari rezeki-Nya ....\" Ayat ini menunjukkan bahwa ....",
+      "pilihan_jawaban": [
+        "A. Islam mendorong manusia untuk berdiam diri",
+        "B. Islam melarang manusia bekerja keras",
+        "C. Islam memerintahkan manusia berusaha dan bekerja di bumi",
+        "D. Islam hanya memikirkan akhirat",
+        "E. Islam tidak peduli pada urusan dunia"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 31,
+      "teks_pertanyaan": "Etos kerja yang tinggi akan menjadikan seorang pelajar lebih giat belajar dan berusaha meraih prestasi. Namun, prestasi yang dicapai seharusnya ....",
+      "pilihan_jawaban": [
+        "A. Untuk kesombongan pribadi",
+        "B. Untuk dipamerkan kepada orang lain",
+        "C. Sebagai sarana bersyukur dan memberi manfaat",
+        "D. Hanya untuk mendapatkan nilai tinggi",
+        "E. Untuk menjatuhkan teman yang lain"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 32,
+      "teks_pertanyaan": "Dalam lomba olahraga antarkelas, setiap siswa berusaha sekuat tenaga memenangkan pertandingan. Tetapi, setelah pertandingan usai, mereka tetap saling bersalaman dan menghargai. Sikap ini menunjukkan bahwa ....",
+      "pilihan_jawaban": [
+        "A. Kompetisi harus menimbulkan permusuhan",
+        "B. Berkompetisi dalam kebaikan tidak menghilangkan ukhuwah",
+        "C. Kompetisi hanya demi kemenangan",
+        "D. Islam melarang berolahraga",
+        "E. Yang kalah harus merasa dendam"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 33,
+      "teks_pertanyaan": "Etos kerja seorang Muslim harus dilandasi oleh niat yang benar. Jika niat bekerja hanya untuk dipuji manusia, maka pekerjaannya tidak bernilai ibadah. Supaya bernilai ibadah, niat yang benar dalam bekerja adalah ....",
+      "pilihan_jawaban": [
+        "A. Untuk menyaingi orang lain",
+        "B. Untuk mengumpulkan harta sebanyak-banyaknya",
+        "C. Untuk mencari rida Allah dan memberi manfaat",
+        "D. Untuk mendapat popularitas",
+        "E. Untuk membanggakan diri"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 34,
+      "teks_pertanyaan": "Seorang guru mengajarkan kepada siswanya untuk belajar dengan sungguh-sungguh agar memiliki ilmu yang bermanfaat untuk memperbaiki kehidupan masyarakat. Hal ini termasuk contoh ....",
+      "pilihan_jawaban": [
+        "A. Etos kerja dan berkompetisi dalam kebaikan",
+        "B. Hasad dan iri hati",
+        "C. Hidup berfoya-foya",
+        "D. Riya dan sum‘ah",
+        "E. Isrāf dalam menuntut ilmu"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 35,
+      "teks_pertanyaan": "Dalam Islam, kerja keras dan semangat berkompetisi tidak hanya untuk dunia, tetapi juga untuk akhirat. Artinya, seorang Muslim seharusnya ....",
+      "pilihan_jawaban": [
+        "A. Malas bekerja dan hanya fokus ibadah",
+        "B. Semangat dalam amal saleh dan mencari rida Allah",
+        "C. Meninggalkan urusan dunia sama sekali",
+        "D. Bekerja hanya untuk mencari kekayaan",
+        "E. Berkompetisi dalam hal-hal yang merugikan orang lain"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 36,
+      "teks_pertanyaan": "Hukum Islam memiliki sumber utama yang menjadi pedoman bagi umat Islam dalam menjalankan kehidupan. Sumber hukum Islam yang pertama dan paling utama adalah ....",
+      "pilihan_jawaban": [
+        "A. Hadis",
+        "B. Ijma'",
+        "C. Qiyas",
+        "D. Al-Qur'an",
+        "E. Ijtihad"
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 37,
+      "teks_pertanyaan": "Al-Qur'an merupakan wahyu Allah Swt. yang diturunkan kepada Nabi Muhammad saw. melalui Malaikat Jibril. Salah satu fungsi Al-Qur'an sebagai sumber hukum Islam adalah ....",
+      "pilihan_jawaban": [
+        "A. Sebagai kumpulan sejarah bangsa Arab semata",
+        "B. Sebagai pedoman hidup dan dasar penetapan hukum bagi umat Islam",
+        "C. Sebagai pengganti seluruh kitab terdahulu tanpa penjelasan",
+        "D. Sebagai sumber hukum yang hanya berlaku pada masa Nabi",
+        "E. Sebagai bacaan ibadah tanpa kandungan hukum"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 38,
+      "teks_pertanyaan": "Hadis merupakan sumber hukum Islam kedua setelah Al-Qur'an. Kedudukan hadis terhadap Al-Qur'an salah satunya adalah sebagai bayan tafsir, yaitu ....",
+      "pilihan_jawaban": [
+        "A. Menetapkan hukum yang sama sekali tidak terdapat dalam Al-Qur'an",
+        "B. Menghapus seluruh ketentuan hukum dalam Al-Qur'an",
+        "C. Menjelaskan dan merinci ketentuan hukum yang masih bersifat umum dalam Al-Qur'an",
+        "D. Menggantikan kedudukan Al-Qur'an sebagai sumber hukum utama",
+        "E. Membatasi berlakunya Al-Qur'an pada wilayah tertentu"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 39,
+      "teks_pertanyaan": "Al-Qur'an memerintahkan umat Islam untuk mendirikan salat, tetapi tidak menjelaskan secara terperinci jumlah rakaat setiap salat wajib. Penjelasan mengenai tata cara dan jumlah rakaat salat tersebut dapat ditemukan dalam ....",
+      "pilihan_jawaban": [
+        "A. Ijma' para sahabat",
+        "B. Qiyas para ulama",
+        "C. Pendapat pribadi seorang Muslim",
+        "D. Kebiasaan masyarakat Arab",
+        "E. Hadis Nabi Muhammad saw."
+      ],
+      "kunci_jawaban": "E"
+    },
+    {
+      "id_soal": 40,
+      "teks_pertanyaan": "Perhatikan pernyataan berikut!<br>1. Kesepakatan para mujtahid setelah wafatnya Nabi Muhammad saw.<br>2. Kesepakatan tersebut berkaitan dengan penetapan hukum syariat.<br>3. Dilakukan oleh seluruh umat Islam tanpa membedakan tingkat keilmuan.<br>4. Menjadi salah satu sumber hukum Islam setelah Al-Qur'an dan hadis.<br>Pernyataan yang tepat mengenai pengertian ijma' ditunjukkan oleh nomor ....",
+      "pilihan_jawaban": [
+        "A. 1, 2, dan 3",
+        "B. 1, 2, dan 4",
+        "C. 1, 3, dan 4",
+        "D. 2, 3, dan 4",
+        "E. 1, 2, 3, dan 4"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 41,
+      "teks_pertanyaan": "Dalam sejarah perkembangan hukum Islam, ijma' memiliki peran penting dalam menyelesaikan persoalan umat. Hal ini karena ijma' ....",
+      "pilihan_jawaban": [
+        "A. Memberikan kesempatan kepada setiap orang untuk menetapkan hukum sendiri",
+        "B. Menghilangkan kewajiban mengikuti Al-Qur'an dan hadis",
+        "C. Menjadikan tradisi masyarakat sebagai sumber hukum tertinggi",
+        "D. Menjadi kesepakatan ulama mujtahid dalam menetapkan hukum suatu persoalan",
+        "E. Membatasi penggunaan akal dalam memahami hukum Islam"
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 42,
+      "teks_pertanyaan": "Qiyas merupakan salah satu metode penetapan hukum Islam yang digunakan untuk menjawab persoalan baru. Pengertian qiyas yang tepat adalah ....",
+      "pilihan_jawaban": [
+        "A. Menetapkan hukum suatu perkara baru dengan membandingkannya pada perkara yang telah ada hukumnya karena memiliki kesamaan illat",
+        "B. Menetapkan hukum berdasarkan kebiasaan masyarakat setempat",
+        "C. Mengikuti pendapat ulama tanpa mengetahui dasar hukumnya",
+        "D. Menetapkan hukum berdasarkan pertimbangan keuntungan pribadi",
+        "E. Mengambil keputusan berdasarkan suara terbanyak umat Islam"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 43,
+      "teks_pertanyaan": "Narkoba merupakan zat yang dapat merusak akal dan membahayakan manusia. Para ulama mengharamkannya dengan menggunakan metode qiyas terhadap khamar. Unsur yang menjadi alasan kesamaan hukum antara khamar dan narkoba adalah ....",
+      "pilihan_jawaban": [
+        "A. Sama-sama berasal dari bahan alami",
+        "B. Sama-sama dikonsumsi oleh masyarakat",
+        "C. Sama-sama memiliki harga jual yang tinggi",
+        "D. Sama-sama digunakan dalam kegiatan tertentu",
+        "E. Sama-sama memiliki illat memabukkan atau merusak akal"
+      ],
+      "kunci_jawaban": "E"
+    },
+    {
+      "id_soal": 44,
+      "teks_pertanyaan": "Seorang Muslim menghadapi persoalan baru yang belum ditemukan penjelasan hukumnya secara langsung dalam Al-Qur'an dan hadis. Sikap yang tepat dalam menghadapi persoalan tersebut adalah ....",
+      "pilihan_jawaban": [
+        "A. Menetapkan hukum berdasarkan keinginan pribadi",
+        "B. Mengabaikan persoalan tersebut karena tidak dijelaskan secara langsung",
+        "C. Mengikuti kebiasaan masyarakat tanpa mempertimbangkan syariat",
+        "D. Menggunakan metode ijtihad yang dilakukan oleh orang yang memenuhi persyaratan keilmuan",
+        "E. Menganggap semua persoalan baru hukumnya haram"
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 45,
+      "teks_pertanyaan": "Al-Qur'an dan hadis memiliki hubungan yang sangat erat sebagai sumber hukum Islam. Apabila terdapat suatu ketentuan dalam hadis yang menjelaskan lebih terperinci perintah dalam Al-Qur'an, maka hal tersebut menunjukkan fungsi hadis sebagai ....",
+      "pilihan_jawaban": [
+        "A. Bayan tasyri'",
+        "B. Bayan tafsir",
+        "C. Bayan nasakh",
+        "D. Bayan takhsis",
+        "E. Bayan ijma'"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 46,
+      "teks_pertanyaan": "Perhatikan beberapa pernyataan berikut!<br>1. Al-Qur'an merupakan sumber hukum Islam yang pertama.<br>2. Hadis berfungsi menjelaskan dan memperkuat ketentuan Al-Qur'an.<br>3. Ijma' merupakan kesepakatan para mujtahid mengenai hukum syariat.<br>4. Qiyas merupakan penetapan hukum berdasarkan kesamaan illat antara dua perkara.<br>5. Qiyas dapat digunakan untuk mengubah hukum yang sudah ditetapkan secara jelas dalam Al-Qur'an.<br>Pernyataan yang benar ditunjukkan oleh ....",
+      "pilihan_jawaban": [
+        "A. 1, 2, dan 3",
+        "B. 1, 3, dan 5",
+        "C. 1, 2, 3, dan 4",
+        "D. 2, 3, 4, dan 5",
+        "E. 1, 2, 3, 4, dan 5"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 47,
+      "teks_pertanyaan": "Seorang siswa berpendapat bahwa selama suatu perbuatan tidak disebutkan secara langsung dalam Al-Qur'an, maka perbuatan tersebut boleh dilakukan tanpa mempertimbangkan sumber hukum lainnya. Pendapat tersebut kurang tepat karena ....",
+      "pilihan_jawaban": [
+        "A. Semua persoalan kehidupan telah dijelaskan secara terperinci dalam Al-Qur'an",
+        "B. Hadis hanya berfungsi sebagai sumber sejarah kehidupan Nabi",
+        "C. Ijma' dan qiyas tidak memiliki kedudukan dalam hukum Islam",
+        "D. Hukum Islam hanya mengatur persoalan ibadah, bukan kehidupan sosial",
+        "E. Penetapan hukum Islam juga merujuk pada hadis, ijma', dan qiyas sesuai ketentuan syariat"
+      ],
+      "kunci_jawaban": "E"
+    },
+    {
+      "id_soal": 48,
+      "teks_pertanyaan": "Seorang Muslim yang mampu menghindari perilaku isrāf dan hidup berlebihan akan memperoleh berbagai manfaat dalam kehidupannya. Salah satu manfaat utama menghindari sikap isrāf adalah ....",
+      "pilihan_jawaban": [
+        "A. Memiliki kebebasan menggunakan harta tanpa batas",
+        "B. Mendapatkan penghargaan dan pujian dari orang lain",
+        "C. Terbiasa hidup sederhana, hemat, dan lebih bersyukur atas nikmat Allah",
+        "D. Mampu menunjukkan kekayaan kepada masyarakat",
+        "E. Memperoleh kepuasan dengan membeli semua keinginannya"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 49,
+      "teks_pertanyaan": "Riya, sum‘ah, dan takabur merupakan perilaku tercela yang dapat merusak hubungan manusia dengan Allah maupun sesama. Apabila seorang Muslim mampu menghindari ketiga sifat tersebut, manfaat yang akan diperolehnya adalah ....",
+      "pilihan_jawaban": [
+        "A. Menjadi pribadi yang selalu dihormati dan ditakuti orang lain",
+        "B. Memperoleh pujian atas setiap amal kebaikan yang dilakukan",
+        "C. Memiliki kebebasan untuk menunjukkan kelebihan dirinya",
+        "D. Memiliki hati yang ikhlas, rendah hati, dan terhindar dari ketergantungan terhadap pujian manusia",
+        "E. Menjadi lebih mudah mengungguli orang lain dalam kehidupan"
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 50,
+      "teks_pertanyaan": "Hasad merupakan sifat tidak senang terhadap nikmat yang diperoleh orang lain. Seorang siswa yang mampu menghindari sifat hasad akan lebih mudah membangun hubungan persaudaraan dengan teman-temannya. Manfaat utama menghindari sifat hasad adalah ....",
+      "pilihan_jawaban": [
+        "A. Membuat seseorang selalu menjadi pusat perhatian",
+        "B. Mendorong seseorang untuk mengalahkan semua orang",
+        "C. Menumbuhkan persaudaraan, ketenangan hati, dan rasa syukur atas nikmat Allah",
+        "D. Membuat seseorang tidak perlu berusaha meraih prestasi",
+        "E. Menjadikan seseorang merasa lebih unggul daripada orang lain"
+      ],
+      "kunci_jawaban": "C"
+    }
+  ]
+}
