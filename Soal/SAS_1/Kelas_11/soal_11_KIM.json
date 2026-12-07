@@ -1,0 +1,490 @@
+{
+  "metadata": {
+    "mata_pelajaran": "Kimia",
+    "jenis_ujian": "SAS_1",
+    "jumlah_soal": 40,
+    "durasi_menit": 90
+  },
+  "bank_soal": [
+    {
+      "id_soal": 1,
+      "teks_pertanyaan": "Jika satu sendok serbuk seng dimasukkan ke dalam gelas kimia yang berisi larutan HCl, ternyata terbentuk gelembung gas dan dasar tabung terasa panas. Reaksi ini dapat digolongkan",
+      "pilihan_jawaban": [
+        "A. Eksoterm, energi berpindah dari sistem ke lingkungan",
+        "B. Endoterm, energi berpindah dari sistem ke lingkungan",
+        "C. Eksoterm, energi berpindah dari lingkungan ke sistem",
+        "D. Endoterm, energi berpindah dari lingkungan ke sistem",
+        "E. Endoterm, energi tidak berpindah"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 2,
+      "teks_pertanyaan": "Reaksi pembakaran bahan bakar adalah contoh reaksi ...",
+      "pilihan_jawaban": [
+        "A. Endoterm",
+        "B. Isobarik",
+        "C. Isokhorik",
+        "D. Eksoterm",
+        "E. Kalor"
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 3,
+      "teks_pertanyaan": "Perhatikan ciri-ciri berikut!<br>1) Tidak ada aliran massa<br>2) Energi dapat berpindah dalam bentuk kalor<br>3) Pada tekanan konstan, entalpi juga tetap<br>Ciri-ciri tersebut menunjukkan ...",
+      "pilihan_jawaban": [
+        "A. Sistem terbuka",
+        "B. Sistem tertutup",
+        "C. Sistem terisolasi",
+        "D. Sistem lingkungan",
+        "E. Sistem lingkungan tetangga"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 4,
+      "teks_pertanyaan": "Jika ΔH = +50 kJ, maka reaksi tersebut...",
+      "pilihan_jawaban": [
+        "A. Menyerap 50 kJ",
+        "B. Menghasilkan cahaya",
+        "C. Bergerak ke kanan",
+        "D. Tidak berubah",
+        "E. Melepaskan 50 kJ"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 5,
+      "teks_pertanyaan": "Contoh reaksi endoterm dalam kehidupan sehari-hari adalah ...",
+      "pilihan_jawaban": [
+        "A. Es mencair",
+        "B. Air membeku",
+        "C. Kayu terbakar",
+        "D. Besi berkarat",
+        "E. Pembusukan buah"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 6,
+      "teks_pertanyaan": "Jika reaksi A → B memiliki ΔH = -80 kJ, maka ...",
+      "pilihan_jawaban": [
+        "A. Reaksi menyerap kalor",
+        "B. Reaksi melepas kalor",
+        "C. Reaksi tidak melibatkan kalor",
+        "D. Reaksi memerlukan energi aktivasi lebih besar",
+        "E. Reaksi bergeser ke arah kanan"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 7,
+      "teks_pertanyaan": "Prinsip dasar Hukum Hess adalah bahwa perubahan entalpi (ΔH) reaksi hanya bergantung pada ...",
+      "pilihan_jawaban": [
+        "A. Jumlah kalor yang dilepaskan",
+        "B. Jumlah tahap reaksi",
+        "C. Keadaan awal dan akhir",
+        "D. Kecepatan reaksi",
+        "E. Volume zat"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 8,
+      "teks_pertanyaan": "Peristiwa berikut ini yang disertai perpindahan kalor dari lingkungan ke sistem adalah ...",
+      "pilihan_jawaban": [
+        "A. Lilin terbakar",
+        "B. Air mendidih",
+        "C. Campuran kapur tohor dengan air",
+        "D. Petasan meledak",
+        "E. Minyak goreng membeku"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 9,
+      "teks_pertanyaan": "Asas yang berlaku pada kalorimeter adalah asas",
+      "pilihan_jawaban": [
+        "A. Bernoulli",
+        "B. Pascal",
+        "C. Archimedes",
+        "D. Black",
+        "E. Avogadro"
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 10,
+      "teks_pertanyaan": "Jika suatu reaksi terjadi di dalam tabung reaksi, dan ketika kita sentuh tabung tersebut terasa dingin, hal ini menunjukkan bahwa ...",
+      "pilihan_jawaban": [
+        "A. Sistem menyerap kalor dari lingkungan",
+        "B. Terjadi reaksi eksoterm",
+        "C. Sistem melepaskan kalor",
+        "D. Terjadi reaksi netralisasi",
+        "E. Entalpi produk lebih kecil dari entalpi reaktan"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 11,
+      "teks_pertanyaan": "Diketahui diagram Hukum Hess berikut!<br><img src=\"SAS_1_Kimia_11.png\" alt=\"Diagram Hukum Hess\"><br>Berdasarkan diagram di atas, hubungan antara ΔH<sub>1</sub>, ΔH<sub>2</sub>, dan ΔH<sub>3</sub> adalah ...",
+      "pilihan_jawaban": [
+        "A. ΔH<sub>1</sub> = ΔH<sub>2</sub> + ΔH<sub>3</sub>",
+        "B. ΔH<sub>1</sub> = ΔH<sub>2</sub> - ΔH<sub>3</sub>",
+        "C. ΔH<sub>1</sub> = ΔH<sub>3</sub> - ΔH<sub>2</sub>",
+        "D. ΔH<sub>2</sub> = ΔH<sub>1</sub> + ΔH<sub>3</sub>",
+        "E. ΔH<sub>3</sub> = ΔH<sub>1</sub> + ΔH<sub>2</sub>"
+      ],
+      "kunci_jawaban": "E"
+    },
+    {
+      "id_soal": 12,
+      "teks_pertanyaan": "Cabang ilmu kimia yang mempelajari perubahan energi dalam reaksi kimia disebut ...",
+      "pilihan_jawaban": [
+        "A. Elektrokimia",
+        "B. Kimia",
+        "C. Kimia analitik",
+        "D. Termokimia",
+        "E. Kimia organik"
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 13,
+      "teks_pertanyaan": "Jika logam magnesium direaksikan dengan asam klorida encer di dalam tabung reaksi yang tersumbat rapat, gas hidrogen yang dihasilkan di dalam sistem tidak dapat meninggalkan sistem. Akan tetapi, perambatan kalor meninggalkan sistem tetap terjadi melalui dinding tabung reaksi. Percobaan ini termasuk ke dalam ...",
+      "pilihan_jawaban": [
+        "A. Sistem terbuka",
+        "B. Sistem tertutup",
+        "C. Perubahan entalpi",
+        "D. Energi dalam",
+        "E. Sistem terisolasi"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 14,
+      "teks_pertanyaan": "Berikut ini pernyataan yang benar tentang reaksi endoterm adalah ...",
+      "pilihan_jawaban": [
+        "A. Entalpi awal lebih besar dari entalpi akhir dan ΔH > 0",
+        "B. Entalpi awal lebih kecil dari entalpi akhir dan ΔH > 0",
+        "C. Entalpi awal lebih besar dari entalpi akhir dan ΔH < 0",
+        "D. Entalpi awal lebih kecil dari entalpi akhir dan ΔH < 0",
+        "E. Entalpi awal sama dengan entalpi akhir dan ΔH = 0"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 15,
+      "teks_pertanyaan": "Pernyataan yang benar dan tepat tentang fungsi kalorimeter adalah ...",
+      "pilihan_jawaban": [
+        "A. Mengukur tekanan gas dalam reaksi kimia",
+        "B. Mengukur laju reaksi kimia",
+        "C. Mengukur massa jenis larutan",
+        "D. Mengukur pH larutan asam basa",
+        "E. Mengukur jumlah kalor yang diserap atau dilepaskan dalam suatu reaksi"
+      ],
+      "kunci_jawaban": "E"
+    },
+    {
+      "id_soal": 16,
+      "teks_pertanyaan": "Data nilai energi ikatan rata-rata diketahui sebagai berikut.<br><table border=\"1\"><tr><th>Ikatan</th><th>Energi Ikatan (kJ mol<sup>-1</sup>)</th></tr><tr><td>C–H</td><td>410</td></tr><tr><td>C–F</td><td>485</td></tr><tr><td>F–F</td><td>159</td></tr><tr><td>H–F</td><td>565</td></tr></table><br>Nilai entalpi reaksi: CHF<sub>3</sub>(g) + F<sub>2</sub>(g) → CF<sub>4</sub>(g) + HF(g) adalah ...",
+      "pilihan_jawaban": [
+        "A. -962 kJ mol<sup>-1</sup>",
+        "B. +962 kJ mol<sup>-1</sup>",
+        "C. +1202 kJ mol<sup>-1</sup>",
+        "D. -481 kJ mol<sup>-1</sup>",
+        "E. +481 kJ mol<sup>-1</sup>"
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 17,
+      "teks_pertanyaan": "Perhatikan gambar siklus berikut!<br><img src=\"SAS_1_Kimia_17.png\" alt=\"Siklus Hukum Hess\"><br>Dari diagram tersebut, harga x adalah ... kJ.",
+      "pilihan_jawaban": [
+        "A. -203",
+        "B. +203",
+        "C. -406",
+        "D. +406",
+        "E. -812"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 18,
+      "teks_pertanyaan": "Alat yang digunakan untuk mengukur kalor yang diserap atau dilepaskan suatu reaksi adalah",
+      "pilihan_jawaban": [
+        "A. Barometer",
+        "B. Manometer",
+        "C. Kalorimeter",
+        "D. Higrometer",
+        "E. Spektrometer"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 19,
+      "teks_pertanyaan": "Ke dalam tabung reaksi yang berisi air dilarutkan urea padat. Ternyata, jika tabung reaksi dipegang terasa dingin. Yang dimaksud dengan sistem pada peristiwa ini adalah ...",
+      "pilihan_jawaban": [
+        "A. Urea",
+        "B. Air",
+        "C. Urea dan air",
+        "D. Urea, air, dan tabung reaksi",
+        "E. Tangan dan tabung reaksi"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 20,
+      "teks_pertanyaan": "Entalpi pembentukan standar dilambangkan dengan",
+      "pilihan_jawaban": [
+        "A. ΔH<sub>f</sub>°",
+        "B. ΔH<sub>d</sub>°",
+        "C. ΔH<sub>c</sub>°",
+        "D. ΔH<sub>n</sub>°",
+        "E. ΔH<sub>s</sub>°"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 21,
+      "teks_pertanyaan": "Data nilai energi ikatan rata-rata diketahui sebagai berikut.<br><table border=\"1\"><tr><th>Ikatan</th><th>Energi Ikatan (kJ mol<sup>-1</sup>)</th></tr><tr><td>C–H</td><td>410</td></tr><tr><td>Br–Br</td><td>193</td></tr><tr><td>C–Br</td><td>267</td></tr><tr><td>H–Br</td><td>363</td></tr></table><br>Perhatikan reaksi berikut!<br>CH<sub>3</sub>Br(g) + Br<sub>2</sub>(g) → CH<sub>2</sub>Br<sub>2</sub>(g) + HBr(g)<br><img src=\"SAS_1_Kimia_21.png\" alt=\"Struktur Reaksi\"><br>Nilai entalpi reaksi di atas adalah ...",
+      "pilihan_jawaban": [
+        "A. +27 kJ mol<sup>-1</sup>",
+        "B. -27 kJ mol<sup>-1</sup>",
+        "C. +54 kJ mol<sup>-1</sup>",
+        "D. -54 kJ mol<sup>-1</sup>",
+        "E. +81 kJ mol<sup>-1</sup>"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 22,
+      "teks_pertanyaan": "Pernyataan berikut yang benar tentang kalor jenis adalah ...",
+      "pilihan_jawaban": [
+        "A. Besar kalor yang diperlukan untuk menaikkan suhu 1 mol zat sebesar 1°C",
+        "B. Besar kalor yang diperlukan untuk menurunkan suhu 1 gram zat sebesar 1°C",
+        "C. Besar kalor yang diperlukan untuk menurunkan suhu 1 mol zat sebesar 1°C",
+        "D. Besar kalor yang diperlukan untuk menaikkan suhu 1 gram zat sebesar 1°C",
+        "E. Besar kalor yang dilepas dalam pembakaran"
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 23,
+      "teks_pertanyaan": "Perhatikan reaksi berikut!<br>(1) 3CO<sub>2</sub>(g) + 4H<sub>2</sub>O(l) → C<sub>3</sub>H<sub>8</sub>(g) + 5O<sub>2</sub>(g) &nbsp;&nbsp; ΔH = +a kJ mol<sup>-1</sup><br>(2) CH<sub>3</sub>OH(l) + 3/2 O<sub>2</sub>(g) → CO<sub>2</sub>(g) + 2H<sub>2</sub>O(l) &nbsp;&nbsp; ΔH = -b kJ mol<sup>-1</sup><br>(3) NaCl(s) → Na(s) + 1/2 Cl<sub>2</sub>(g) &nbsp;&nbsp; ΔH = +c kJ mol<sup>-1</sup><br>(4) NO(g) → 1/2 N<sub>2</sub>(g) + 1/2 O<sub>2</sub>(g) &nbsp;&nbsp; ΔH = -d kJ mol<sup>-1</sup><br>Yang tergolong reaksi endoterm adalah",
+      "pilihan_jawaban": [
+        "A. 1, 2, dan 3",
+        "B. 1 dan 3",
+        "C. 2 dan 4",
+        "D. 4",
+        "E. 1, 2, 3, dan 4"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 24,
+      "teks_pertanyaan": "Manakah dari proses berikut yang melibatkan pelepasan energi (eksoterm)?",
+      "pilihan_jawaban": [
+        "A. Fotosintesis pada tumbuhan",
+        "B. Es mencair menjadi air",
+        "C. Pembakaran kayu menjadi abu dan gas",
+        "D. Garam dapur larut dalam air dingin",
+        "E. Air menguap menjadi uap air"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 25,
+      "teks_pertanyaan": "Perhatikan contoh berikut!<br>1. Sistem terbuka<br>2. Sistem tertutup<br>3. Sistem terisolasi<br>4. Sistem terintegrasi<br>5. Sistem lingkungan<br>Dari contoh-contoh tersebut, yang termasuk ke dalam sistem termokimia ditunjukkan oleh nomor",
+      "pilihan_jawaban": [
+        "A. 1-2-3",
+        "B. 1-2-4",
+        "C. 1-3-5",
+        "D. 1-4-3",
+        "E. 1-4-5"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 26,
+      "teks_pertanyaan": "Energi yang diperlukan untuk memutus ikatan kimia disebut ...",
+      "pilihan_jawaban": [
+        "A. Energi aktivasi",
+        "B. Energi potensial",
+        "C. Energi ikatan",
+        "D. Entalpi pembentukan",
+        "E. Energi kinetik"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 27,
+      "teks_pertanyaan": "Perhatikan gambar berikut!<br><img src=\"SAS_1_Kimia_27.png\" alt=\"Diagram Tingkat Energi\"><br>Nilai ΔH<sub>2</sub> pada diagram tersebut adalah ...",
+      "pilihan_jawaban": [
+        "A. -99 kJ",
+        "B. +99 kJ",
+        "C. -693 kJ",
+        "D. +693 kJ",
+        "E. -297 kJ"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 28,
+      "teks_pertanyaan": "Jika reaksi pembentukan air menghasilkan energi sebesar X kJ/mol, persamaan reaksi termokimia yang benar adalah",
+      "pilihan_jawaban": [
+        "A. H<sub>2</sub>(g) + 1/2 O<sub>2</sub>(g) → H<sub>2</sub>O(g) ΔH = -X kJ",
+        "B. H<sub>2</sub>(g) + 1/2 O<sub>2</sub>(g) → H<sub>2</sub>O(g) ΔH = +X kJ",
+        "C. 2H<sub>2</sub>(g) + O<sub>2</sub>(g) → 2H<sub>2</sub>O(g) ΔH = -X kJ",
+        "D. 2H<sub>2</sub>(g) + O<sub>2</sub>(g) → 2H<sub>2</sub>O(g) ΔH = +X kJ",
+        "E. H<sub>2</sub>O(g) → H<sub>2</sub>(g) + 1/2 O<sub>2</sub>(g) ΔH = +X kJ"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 29,
+      "teks_pertanyaan": "Sistem dan lingkungan dapat bertukar energi dan materi. Sistem seperti ini disebut ...",
+      "pilihan_jawaban": [
+        "A. Sistem tertutup",
+        "B. Sistem terisolasi",
+        "C. Lingkungan tertutup",
+        "D. Sistem terbuka",
+        "E. Lingkungan terbuka"
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 30,
+      "teks_pertanyaan": "Pernyataan berikut yang benar tentang ΔH reaksi adalah",
+      "pilihan_jawaban": [
+        "A. ΔH tidak dipengaruhi wujud zat",
+        "B. ΔH dapat berubah jika kondisi berubah",
+        "C. ΔH hanya berlaku pada suhu 0°C",
+        "D. ΔH selalu bernilai positif",
+        "E. ΔH selalu bernilai negatif"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 31,
+      "teks_pertanyaan": "Metode perhitungan entalpi reaksi yang melibatkan selisih antara energi ikatan yang diputus dan energi ikatan yang dibentuk adalah ...",
+      "pilihan_jawaban": [
+        "A. Hukum Hess",
+        "B. Kalorimeter",
+        "C. Entalpi pembentukan standar",
+        "D. Energi ikatan rata-rata",
+        "E. Termodinamika"
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 32,
+      "teks_pertanyaan": "Diketahui data energi ikatan rata-rata:<br><table border=\"1\"><tr><th>Ikatan</th><th>Energi Ikatan (kJ/mol)</th></tr><tr><td>C–H</td><td>414</td></tr><tr><td>Cl–Cl</td><td>243</td></tr><tr><td>C–Cl</td><td>326</td></tr><tr><td>H–Cl</td><td>431</td></tr></table><br>Perubahan entalpi (ΔH) untuk reaksi CH<sub>4</sub>(g) + Cl<sub>2</sub>(g) → CH<sub>3</sub>Cl(g) + HCl(g) adalah ...",
+      "pilihan_jawaban": [
+        "A. -100 kJ",
+        "B. -48 kJ",
+        "C. +48 kJ",
+        "D. +100 kJ",
+        "E. +199 kJ"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 33,
+      "teks_pertanyaan": "Diketahui reaksi: 2NH<sub>3</sub> → N<sub>2</sub> + 3H<sub>2</sub> ΔH = +200 kJ. Pernyataan yang benar terkait reaksi tersebut adalah",
+      "pilihan_jawaban": [
+        "A. Termasuk reaksi peruraian amonia (NH<sub>3</sub>) standar",
+        "B. Termasuk reaksi pembentukan amonia (NH<sub>3</sub>) standar",
+        "C. Saat pembentukan 17 gram amonia (M<sub>r</sub> = 17) diserap kalor 100 kJ",
+        "D. Termasuk reaksi netralisasi amonia (NH<sub>3</sub>) standar",
+        "E. Termasuk reaksi pembakaran amonia (NH<sub>3</sub>) standar"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 34,
+      "teks_pertanyaan": "Perhatikan diagram tingkat energi berikut!<br><img src=\"SAS_1_Kimia_34.png\" alt=\"Diagram Tingkat Energi\"><br>Dari diagram tersebut, harga ΔH<sub>1</sub> adalah",
+      "pilihan_jawaban": [
+        "A. -788 kJ",
+        "B. +222 kJ",
+        "C. -566 kJ",
+        "D. +456 kJ",
+        "E. -812 kJ"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 35,
+      "teks_pertanyaan": "Hukum Hess ditemukan oleh kimiawan asal Rusia kelahiran Swiss yang bernama ...",
+      "pilihan_jawaban": [
+        "A. Jermain Henry Hess",
+        "B. Gemain Hendry Hess",
+        "C. Germain Henry Hess",
+        "D. Gemain Henri Hess",
+        "E. Germain Hanry Hess"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 36,
+      "teks_pertanyaan": "Pernyataan yang benar tentang sistem terisolasi dalam termokimia adalah ...",
+      "pilihan_jawaban": [
+        "A. Dapat terjadi pertukaran materi dan energi dengan lingkungan",
+        "B. Hanya dapat terjadi pertukaran materi, bukan energi",
+        "C. Hanya dapat terjadi pertukaran energi, bukan materi",
+        "D. Tidak dapat terjadi pertukaran materi maupun energi dengan lingkungan",
+        "E. Hanya berlaku untuk reaksi endoterm"
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 37,
+      "teks_pertanyaan": "Rumus untuk menghitung perubahan kalor berdasarkan massa zat, kalor jenis, dan perubahan suhu adalah ...",
+      "pilihan_jawaban": [
+        "A. Q = m × c × ΔT",
+        "B. Q = n × ΔH",
+        "C. ΔH = Q / n",
+        "D. c = Q / (m × ΔT)",
+        "E. Q = m × c"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 38,
+      "teks_pertanyaan": "Untuk menghitung perubahan entalpi reaksi, rumus yang digunakan adalah ...",
+      "pilihan_jawaban": [
+        "A. ΔH = ΣE<sub>produk</sub> - ΣE<sub>reaktan</sub>",
+        "B. ΔH = ΣE<sub>reaktan</sub> - ΣE<sub>produk</sub>",
+        "C. ΔH = ΣE<sub>reaktan</sub> + ΣE<sub>produk</sub>",
+        "D. ΔH = ΣE<sub>produk</sub> / ΣE<sub>reaktan</sub>",
+        "E. ΔH = ΣE<sub>reaktan</sub> × ΣE<sub>produk</sub>"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 39,
+      "teks_pertanyaan": "Perhatikan diagram siklus Hess berikut!<br><img src=\"SAS_1_Kimia_39.png\" alt=\"Diagram Siklus Hess\"><br>Berdasarkan diagram tersebut, nilai ΔH<sub>1</sub> adalah ...",
+      "pilihan_jawaban": [
+        "A. +790,4 kJ",
+        "B. -289,2 kJ",
+        "C. -790,4 kJ",
+        "D. +289,2 kJ",
+        "E. -539,8 kJ"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 40,
+      "teks_pertanyaan": "Segala sesuatu di luar sistem yang dapat bertukar energi dengan sistem disebut ...",
+      "pilihan_jawaban": [
+        "A. Reaktan",
+        "B. Lingkungan",
+        "C. Entalpi",
+        "D. Kalorimeter",
+        "E. System"
+      ],
+      "kunci_jawaban": "B"
+    }
+  ]
+}
