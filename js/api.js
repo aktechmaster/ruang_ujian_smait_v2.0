@@ -154,10 +154,14 @@ const API = {
 
         bankSoal.forEach((soal) => {
             const id = soal.id_soal;
-            const kunci = soal.kunci_jawaban;
+            const rawKunci = soal.kunci_jawaban;
             const jwb = jawabanSiswa[id];
 
-            if (jwb === undefined || jwb === null || kunci === undefined) return;
+            if (jwb === undefined || jwb === null || rawKunci === undefined) return;
+
+            const kunci = (typeof Scoring !== 'undefined' && typeof Scoring.decodeKunci === 'function')
+                ? Scoring.decodeKunci(rawKunci)
+                : rawKunci;
 
             // Pilihan Ganda Biasa
             if (typeof kunci === 'string') {
@@ -167,8 +171,8 @@ const API = {
             } 
             // Pilihan Ganda Kompleks (Array)
             else if (Array.isArray(kunci)) {
-                const userArr = Array.isArray(jwb) ? jwb : String(jwb).split(',').map(s => s.trim());
-                const kStr = [...kunci].sort().join(',');
+                const userArr = Array.isArray(jwb) ? jwb : String(jwb).split(',').map(s => s.trim().toUpperCase());
+                const kStr = [...kunci].map(s => String(s).trim().toUpperCase()).sort().join(',');
                 const uStr = [...userArr].sort().join(',');
                 if (kStr === uStr) benar++;
             } 
@@ -176,7 +180,7 @@ const API = {
             else if (typeof kunci === 'object') {
                 let matchAll = true;
                 Object.keys(kunci).forEach(k => {
-                    if (String(jwb[k]).toUpperCase() !== String(kunci[k]).toUpperCase()) {
+                    if (String(jwb[k]).trim().toUpperCase() !== String(kunci[k]).trim().toUpperCase()) {
                         matchAll = false;
                     }
                 });
