@@ -8,7 +8,7 @@
   "bank_soal": [
     {
       "id_soal": 1,
-      "teks_pertanyaan": "Partikel penyusun inti atom adalah",
+      "teks_pertanyaan": "<b>Partikel penyusun inti atom adalah ....</b>",
       "pilihan_jawaban": [
         "A. proton dan elektron",
         "B. elektron dan neutron",
@@ -16,11 +16,11 @@
         "D. hanya proton",
         "E. hanya neutron"
       ],
-      "kunci_jawaban": "C"
+      "kunci_jawaban": "‡5q*r"
     },
     {
       "id_soal": 2,
-      "teks_pertanyaan": "Sumber utama emisi CO<sub>2</sub> global berasal dari",
+      "teks_pertanyaan": "<b>Sumber utama emisi CO<sub>2</sub> global berasal dari ....</b>",
       "pilihan_jawaban": [
         "A. Fotosintesis tumbuhan hijau",
         "B. Bahan bakar fosil dan deforestasi",
@@ -28,11 +28,11 @@
         "D. Pembentukan awan",
         "E. Pasang surut air laut"
       ],
-      "kunci_jawaban": "B"
+      "kunci_jawaban": "¶2m$p"
     },
     {
       "id_soal": 3,
-      "teks_pertanyaan": "Pasangan unsur berikut yang merupakan isobar adalah",
+      "teks_pertanyaan": "<b>Pasangan unsur berikut yang merupakan isobar adalah ....</b>",
       "pilihan_jawaban": [
         "A. <sup>24</sup><sub>12</sub>Mg dan <sup>40</sup><sub>20</sub>Ca",
         "B. <sup>40</sup><sub>20</sub>Ca dan <sup>39</sup><sub>19</sub>K",
@@ -40,11 +40,11 @@
         "D. <sup>214</sup><sub>83</sub>Bi dan <sup>214</sup><sub>84</sub>Po",
         "E. <sup>235</sup><sub>92</sub>U dan <sup>236</sup><sub>92</sub>U"
       ],
-      "kunci_jawaban": "D"
+      "kunci_jawaban": "†8n~y"
     },
     {
       "id_soal": 4,
-      "teks_pertanyaan": "Gas yang paling banyak menyebabkan efek rumah kaca akibat aktivitas manusia adalah",
+      "teks_pertanyaan": "<b>Gas yang paling banyak menyebabkan efek rumah kaca akibat aktivitas manusia adalah ....</b>",
       "pilihan_jawaban": [
         "A. Oksigen (O<sub>2</sub>)",
         "B. Nitrogen (N<sub>2</sub>)",
@@ -52,11 +52,11 @@
         "D. Argon (Ar)",
         "E. Hidrogen (H<sub>2</sub>)"
       ],
-      "kunci_jawaban": "C"
+      "kunci_jawaban": "%w6^b"
     },
     {
       "id_soal": 5,
-      "teks_pertanyaan": "Rumus kimia dari ozon adalah",
+      "teks_pertanyaan": "<b>Rumus kimia dari ozon adalah ....</b>",
       "pilihan_jawaban": [
         "A. O<sub>2</sub>",
         "B. O<sub>3</sub>",
@@ -64,11 +64,11 @@
         "D. CH<sub>4</sub>",
         "E. N<sub>2</sub>O"
       ],
-      "kunci_jawaban": "B"
+      "kunci_jawaban": "&z1%n"
     },
     {
       "id_soal": 6,
-      "teks_pertanyaan": "Pasangan berikut yang merupakan isotop adalah ...",
+      "teks_pertanyaan": "<b>Pasangan berikut yang merupakan isotop adalah ....</b>",
       "pilihan_jawaban": [
         "A. <sup>24</sup><sub>12</sub>Mg dan <sup>23</sup><sub>11</sub>Na",
         "B. <sup>40</sup><sub>18</sub>Ar dan <sup>40</sup><sub>20</sub>Ca",
@@ -76,11 +76,11 @@
         "D. <sup>131</sup><sub>54</sub>Xe dan <sup>131</sup><sub>53</sub>I",
         "E. <sup>210</sup><sub>82</sub>Pb dan <sup>212</sup><sub>84</sub>Po"
       ],
-      "kunci_jawaban": "C"
+      "kunci_jawaban": "£1t~g"
     },
     {
       "id_soal": 7,
-      "teks_pertanyaan": "Model atom yang pertama kali memperkenalkan adanya inti atom adalah model atom",
+      "teks_pertanyaan": "<b>Model atom yang pertama kali memperkenalkan adanya inti atom adalah model atom ....</b>",
       "pilihan_jawaban": [
         "A. Dalton",
         "B. Thomson",
@@ -88,11 +88,11 @@
         "D. Rutherford",
         "E. Democritus"
       ],
-      "kunci_jawaban": "D"
+      "kunci_jawaban": "^t5@l"
     },
     {
       "id_soal": 8,
-      "teks_pertanyaan": "Produk yang baik menurut kimia hijau adalah produk yang",
+      "teks_pertanyaan": "<b>Produk yang baik menurut kimia hijau adalah produk yang ....</b>",
       "pilihan_jawaban": [
         "A. Mudah terurai dan tidak beracun",
         "B. Sulit terurai dan beracun",
@@ -100,11 +100,11 @@
         "D. Mencemari air",
         "E. Tidak bisa dibuang"
       ],
-      "kunci_jawaban": "A"
+      "kunci_jawaban": "§9x#k"
     },
     {
       "id_soal": 9,
-      "teks_pertanyaan": "Kata \"atomos\" yang dipakai Democritus berarti ...",
+      "teks_pertanyaan": "<b>Kata <i>\"atomos\"</i> yang dipakai Democritus berarti ....</b>",
       "pilihan_jawaban": [
         "A. dapat dibagi",
         "B. bermuatan listrik",
@@ -112,11 +112,11 @@
         "D. inti",
         "E. partikel bermuatan"
       ],
-      "kunci_jawaban": "C"
+      "kunci_jawaban": "¬8c$j"
     },
     {
       "id_soal": 10,
-      "teks_pertanyaan": "Perhatikan unsur-unsur berikut!<br>(1) <sup>39</sup><sub>19</sub>A<br>(2) <sup>16</sup><sub>8</sub>B<br>(3) <sup>40</sup><sub>20</sub>C<br>(4) <sup>17</sup><sub>8</sub>D<br>(5) <sup>40</sup><sub>19</sub>E<br>(6) <sup>19</sup><sub>9</sub>F<br>Pasangan unsur yang merupakan isoton ditunjukkan oleh nomor",
+      "teks_pertanyaan": "Perhatikan unsur-unsur berikut!<br>(1) <sup>39</sup><sub>19</sub>A<br>(2) <sup>16</sup><sub>8</sub>B<br>(3) <sup>40</sup><sub>20</sub>C<br>(4) <sup>17</sup><sub>8</sub>D<br>(5) <sup>40</sup><sub>19</sub>E<br>(6) <sup>19</sup><sub>9</sub>F<br><br><b>Pasangan unsur yang merupakan isoton ditunjukkan oleh nomor ....</b>",
       "pilihan_jawaban": [
         "A. (1) dan (3)",
         "B. (2) dan (4)",
@@ -124,11 +124,11 @@
         "D. (4) dan (5)",
         "E. (4) dan (6)"
       ],
-      "kunci_jawaban": "A"
+      "kunci_jawaban": "@v7!q"
     },
     {
       "id_soal": 11,
-      "teks_pertanyaan": "Dibandingkan dengan teori atom Rutherford, teori atom Niels Bohr mempunyai kelebihan dalam hal",
+      "teks_pertanyaan": "<b>Dibandingkan dengan teori atom Rutherford, teori atom Niels Bohr mempunyai kelebihan dalam hal ....</b>",
       "pilihan_jawaban": [
         "A. Jumlah proton dan jumlah elektron",
         "B. Massa atom yang terpusat pada inti atom",
@@ -136,11 +136,11 @@
         "D. Keberadaan elektron beredar mengelilingi inti pada lintasan-lintasan (orbit) tertentu",
         "E. Keberadaan proton dan neutron dalam inti atom serta elektron mengelilingi inti atom"
       ],
-      "kunci_jawaban": "D"
+      "kunci_jawaban": "€3v%x"
     },
     {
       "id_soal": 12,
-      "teks_pertanyaan": "Ion <sup>27</sup><sub>13</sub>Al<sup>3+</sup> memiliki jumlah proton, neutron, dan elektron berturut-turut ...",
+      "teks_pertanyaan": "<b>Ion <sup>27</sup><sub>13</sub>Al<sup>3+</sup> memiliki jumlah proton, neutron, dan elektron berturut-turut adalah ....</b>",
       "pilihan_jawaban": [
         "A. 13, 14, 10",
         "B. 13, 14, 16",
@@ -148,11 +148,11 @@
         "D. 13, 27, 10",
         "E. 14, 13, 10"
       ],
-      "kunci_jawaban": "A"
+      "kunci_jawaban": "¤4m~z"
     },
     {
       "id_soal": 13,
-      "teks_pertanyaan": "Jika suatu unsur memiliki 20 proton dan 25 neutron, berapakah nomor atomnya?",
+      "teks_pertanyaan": "<b>Jika suatu unsur memiliki 20 proton dan 25 neutron, berapakah nomor atomnya?</b>",
       "pilihan_jawaban": [
         "A. 45",
         "B. 5",
@@ -160,11 +160,11 @@
         "D. 25",
         "E. 50"
       ],
-      "kunci_jawaban": "C"
+      "kunci_jawaban": "æ4y&f"
     },
     {
       "id_soal": 14,
-      "teks_pertanyaan": "Berikut ini upaya mengurangi emisi gas rumah kaca adalah",
+      "teks_pertanyaan": "<b>Berikut ini upaya mengurangi emisi gas rumah kaca adalah ....</b>",
       "pilihan_jawaban": [
         "A. Menebang hutan untuk lahan industri",
         "B. Membakar sampah di ruang terbuka",
@@ -172,11 +172,11 @@
         "D. Menanam pohon dan menggunakan energi terbarukan",
         "E. Menggunakan AC sebanyak mungkin"
       ],
-      "kunci_jawaban": "D"
+      "kunci_jawaban": "±7d*m"
     },
     {
       "id_soal": 15,
-      "teks_pertanyaan": "Apa itu efek rumah kaca?",
+      "teks_pertanyaan": "<b>Apa itu efek rumah kaca?</b>",
       "pilihan_jawaban": [
         "A. Panas matahari yang memantul sempurna ke luar angkasa",
         "B. Panas matahari yang terperangkap di atmosfer dan tidak bisa keluar",
@@ -184,23 +184,23 @@
         "D. Proses pembuatan kaca di pabrik",
         "E. Hilangnya lapisan ozon di stratosfer"
       ],
-      "kunci_jawaban": "B"
+      "kunci_jawaban": "¥6k!d"
     },
     {
       "id_soal": 16,
-      "teks_pertanyaan": "Perhatikan isotop unsur berikut:<br><sup>56</sup><sub>26</sub>Fe dan <sup>226</sup><sub>88</sub>Ra<br>Jumlah proton dan neutron kedua unsur secara berturut-turut adalah ...",
+      "teks_pertanyaan": "Perhatikan isotop unsur berikut:<br><sup>56</sup><sub>26</sub>Fe dan <sup>226</sup><sub>88</sub>Ra<br><br><b>Jumlah proton dan neutron kedua unsur secara berturut-turut adalah ....</b>",
       "pilihan_jawaban": [
-        "A. (26, 26): (88, 88)",
-        "B. (26, 26): (88, 138)",
-        "C. (26, 30): (88, 266)",
-        "D. (26, 30): (88, 138)",
-        "E. (26, 56): (88, 138)"
+        "A. (26, 26); (88, 88)",
+        "B. (26, 26); (88, 138)",
+        "C. (26, 30); (88, 266)",
+        "D. (26, 30); (88, 138)",
+        "E. (26, 56); (88, 138)"
       ],
-      "kunci_jawaban": "D"
+      "kunci_jawaban": "ð2h#p"
     },
     {
       "id_soal": 17,
-      "teks_pertanyaan": "Menurut model atom mekanika kuantum, elektron-elektron berada di dalam ...",
+      "teks_pertanyaan": "<b>Menurut model atom mekanika kuantum, elektron-elektron berada di dalam ....</b>",
       "pilihan_jawaban": [
         "A. lintasan melingkar yang tetap",
         "B. orbital, yaitu daerah dengan kebolehjadian terbesar menemukan elektron",
@@ -208,11 +208,11 @@
         "D. bola pejal bermuatan positif",
         "E. kulit yang selalu berjarak sama dari inti"
       ],
-      "kunci_jawaban": "B"
+      "kunci_jawaban": "¡3s#v"
     },
     {
       "id_soal": 18,
-      "teks_pertanyaan": "Nanopartikel perak (AgNPs) sering ditambahkan pada pakaian olahraga dan kaus kaki dengan tujuan",
+      "teks_pertanyaan": "<b>Nanopartikel perak (AgNPs) sering ditambahkan pada pakaian olahraga dan kaus kaki dengan tujuan ....</b>",
       "pilihan_jawaban": [
         "A. Membuat kain tahan api",
         "B. Mengurangi bau akibat pertumbuhan bakteri",
@@ -220,11 +220,11 @@
         "D. Meningkatkan berat kain",
         "E. Mengubah warna kain secara permanen"
       ],
-      "kunci_jawaban": "B"
+      "kunci_jawaban": "ø9w@h"
     },
     {
       "id_soal": 19,
-      "teks_pertanyaan": "Pasangan di bawah ini yang memiliki jumlah neutron yang sama adalah",
+      "teks_pertanyaan": "<b>Pasangan di bawah ini yang memiliki jumlah neutron yang sama adalah ....</b>",
       "pilihan_jawaban": [
         "A. <sup>19</sup><sub>9</sub>F<sup>-</sup> dan <sup>22</sup><sub>10</sub>Ne",
         "B. <sup>14</sup><sub>6</sub>C dan <sup>14</sup><sub>7</sub>N",
@@ -232,11 +232,11 @@
         "D. <sup>32</sup><sub>16</sub>S dan <sup>29</sup><sub>13</sub>Al",
         "E. <sup>3</sup><sub>1</sub>T dan <sup>2</sup><sub>1</sub>D"
       ],
-      "kunci_jawaban": "D"
+      "kunci_jawaban": "†8n~y"
     },
     {
       "id_soal": 20,
-      "teks_pertanyaan": "Suatu atom memiliki nomor massa 27 dan 14 neutron. Nomor atomnya adalah",
+      "teks_pertanyaan": "<b>Suatu atom memiliki nomor massa 27 dan 14 neutron. Nomor atomnya adalah ....</b>",
       "pilihan_jawaban": [
         "A. 14",
         "B. 27",
@@ -244,11 +244,11 @@
         "D. 41",
         "E. 12"
       ],
-      "kunci_jawaban": "C"
+      "kunci_jawaban": "‡5q*r"
     },
     {
       "id_soal": 21,
-      "teks_pertanyaan": "Model atom Thomson dikenal dengan sebutan",
+      "teks_pertanyaan": "<b>Model atom Thomson dikenal dengan sebutan ....</b>",
       "pilihan_jawaban": [
         "A. model tata surya",
         "B. model bola pejal",
@@ -256,23 +256,23 @@
         "D. model kulit atom",
         "E. model awan elektron"
       ],
-      "kunci_jawaban": "C"
+      "kunci_jawaban": "%w6^b"
     },
     {
       "id_soal": 22,
-      "teks_pertanyaan": "Urutan perkembangan teori atom yang benar adalah",
+      "teks_pertanyaan": "<b>Urutan perkembangan teori atom yang benar adalah ....</b>",
       "pilihan_jawaban": [
         "A. Thomson - Dalton - Rutherford - Bohr - Democritus - Mekanika kuantum",
         "B. Dalton - Democritus - Thomson - Bohr - Rutherford - Mekanika kuantum",
         "C. Democritus - Thomson - Dalton - Rutherford - Bohr - Mekanika kuantum",
-        "D. Democritus – Dalton - Rutherford - Thomson - Bohr - Mekanika kuantum",
-        "E. Democritus – Dalton - Thomson - Rutherford - Bohr - Mekanika kuantum"
+        "D. Democritus - Dalton - Rutherford - Thomson - Bohr - Mekanika kuantum",
+        "E. Democritus - Dalton - Thomson - Rutherford - Bohr - Mekanika kuantum"
       ],
-      "kunci_jawaban": "E"
+      "kunci_jawaban": "Ω4z!s"
     },
     {
       "id_soal": 23,
-      "teks_pertanyaan": "Tahun berapa prinsip kimia hijau dibuat?",
+      "teks_pertanyaan": "<b>Tahun berapa prinsip kimia hijau dibuat?</b>",
       "pilihan_jawaban": [
         "A. 1998",
         "B. 1999",
@@ -280,11 +280,11 @@
         "D. 1889",
         "E. 1989"
       ],
-      "kunci_jawaban": "A"
+      "kunci_jawaban": "¿2p*w"
     },
     {
       "id_soal": 24,
-      "teks_pertanyaan": "Perhatikan beberapa pernyataan berikut!<br>(1) Hanya mampu menjelaskan spektrum atom hidrogen<br>(2) Tidak mampu menjelaskan spektrum atom-atom berelektron banyak<br>(3) Tidak dapat menerangkan alasan elektron tidak jatuh ke dalam inti<br>(4) Bertentangan dengan teori gelombang elektromagnetik Maxwell<br>(5) Jarak elektron dengan inti terlalu jauh sehingga tidak ada gaya sentripetal (tidak ada elektron yang jatuh ke inti)<br>Kelemahan teori atom Rutherford ditunjukkan oleh angka",
+      "teks_pertanyaan": "Perhatikan beberapa pernyataan berikut!<br>(1) Hanya mampu menjelaskan spektrum atom hidrogen<br>(2) Tidak mampu menjelaskan spektrum atom-atom berelektron banyak<br>(3) Tidak dapat menerangkan alasan elektron tidak jatuh ke dalam inti<br>(4) Bertentangan dengan teori gelombang elektromagnetik Maxwell<br>(5) Jarak elektron dengan inti terlalu jauh sehingga tidak ada gaya sentripetal (tidak ada elektron yang jatuh ke inti)<br><br><b>Kelemahan teori atom Rutherford ditunjukkan oleh angka ....</b>",
       "pilihan_jawaban": [
         "A. (1) dan (2)",
         "B. (1) dan (3)",
@@ -292,11 +292,11 @@
         "D. (3) dan (4)",
         "E. (4) dan (5)"
       ],
-      "kunci_jawaban": "D"
+      "kunci_jawaban": "^t5@l"
     },
     {
       "id_soal": 25,
-      "teks_pertanyaan": "Perhatikan data unsur Na berikut!<br><sup>23</sup><sub>11</sub>Na<br>Jumlah proton, elektron, dan neutron dari Na adalah ...",
+      "teks_pertanyaan": "Perhatikan data unsur Na berikut!<br><sup>23</sup><sub>11</sub>Na<br><br><b>Jumlah proton, elektron, dan neutron dari Na adalah ....</b>",
       "pilihan_jawaban": [
         "A. 11, 11, dan 12",
         "B. 23, 11, dan 11",
@@ -304,11 +304,11 @@
         "D. 11, 12, dan 11",
         "E. 11, 10, dan 12"
       ],
-      "kunci_jawaban": "A"
+      "kunci_jawaban": "µ8r^t"
     },
     {
       "id_soal": 26,
-      "teks_pertanyaan": "Struktur atom ion Z<sup>2-</sup>, jika Z memiliki nomor atom 8 dan nomor massa 18, adalah ...",
+      "teks_pertanyaan": "<b>Struktur atom ion Z<sup>2-</sup>, jika Z memiliki nomor atom 8 dan nomor massa 18, adalah ....</b>",
       "pilihan_jawaban": [
         "A. 8 elektron, 8 proton, 8 neutron",
         "B. 8 elektron, 8 proton, 10 neutron",
@@ -316,11 +316,11 @@
         "D. 10 elektron, 8 proton, 8 neutron",
         "E. 10 elektron, 8 proton, 10 neutron"
       ],
-      "kunci_jawaban": "E"
+      "kunci_jawaban": "∆9f&k"
     },
     {
       "id_soal": 27,
-      "teks_pertanyaan": "Ada berapa prinsip kimia hijau?",
+      "teks_pertanyaan": "<b>Ada berapa prinsip kimia hijau?</b>",
       "pilihan_jawaban": [
         "A. 2",
         "B. 5",
@@ -328,11 +328,11 @@
         "D. 10",
         "E. 12"
       ],
-      "kunci_jawaban": "E"
+      "kunci_jawaban": "¢6j^r"
     },
     {
       "id_soal": 28,
-      "teks_pertanyaan": "Nanopartikel secara umum didefinisikan sebagai partikel dengan ukuran sekitar",
+      "teks_pertanyaan": "<b>Nanopartikel secara umum didefinisikan sebagai partikel dengan ukuran sekitar ....</b>",
       "pilihan_jawaban": [
         "A. 0,001-0,01 nm",
         "B. 0,1-1 nm",
@@ -340,11 +340,11 @@
         "D. 100-1000 nm",
         "E. 1-100 μm"
       ],
-      "kunci_jawaban": "C"
+      "kunci_jawaban": "£1t~g"
     },
     {
       "id_soal": 29,
-      "teks_pertanyaan": "Siapa yang membuat prinsip kimia hijau?",
+      "teks_pertanyaan": "<b>Siapa yang membuat prinsip kimia hijau?</b>",
       "pilihan_jawaban": [
         "A. Paul T. Anastas dan John C. Warner",
         "B. Albert Einstein dan John C. Warner",
@@ -352,23 +352,23 @@
         "D. Thomas Alva Edison dan Paul T. Anastas",
         "E. Charles Darwin dan John C. Warner"
       ],
-      "kunci_jawaban": "A"
+      "kunci_jawaban": "§9x#k"
     },
     {
       "id_soal": 30,
-      "teks_pertanyaan": "Kata lain dari kimia hijau dalam bahasa Inggris adalah",
+      "teks_pertanyaan": "<b>Kata lain dari kimia hijau dalam bahasa Inggris adalah ....</b>",
       "pilihan_jawaban": [
-        "A. Red Chemistry",
-        "B. Blue Chemistry",
-        "C. Green Chemistry",
-        "D. Black Chemistry",
-        "E. Yellow Chemistry"
+        "A. <i>Red Chemistry</i>",
+        "B. <i>Blue Chemistry</i>",
+        "C. <i>Green Chemistry</i>",
+        "D. <i>Black Chemistry</i>",
+        "E. <i>Yellow Chemistry</i>"
       ],
-      "kunci_jawaban": "C"
+      "kunci_jawaban": "¬8c$j"
     },
     {
       "id_soal": 31,
-      "teks_pertanyaan": "Berapa nomor massa unsur yang memiliki 32 neutron dan 30 proton?",
+      "teks_pertanyaan": "<b>Berapa nomor massa unsur yang memiliki 32 neutron dan 30 proton?</b>",
       "pilihan_jawaban": [
         "A. 62",
         "B. 60",
@@ -376,11 +376,11 @@
         "D. 30",
         "E. 92"
       ],
-      "kunci_jawaban": "A"
+      "kunci_jawaban": "@v7!q"
     },
     {
       "id_soal": 32,
-      "teks_pertanyaan": "Perhatikan pernyataan tentang isotop berikut:<br>I. Memiliki nomor atom (Z) sama.<br>II. Jumlah neutron sama.<br>III. Sifat kimia umumnya mirip.<br>IV. Memiliki nomor massa (A) sama.<br>V. Memiliki nomor massa (A) berbeda.<br>Pernyataan mana yang paling tepat tentang isotop?",
+      "teks_pertanyaan": "Perhatikan pernyataan tentang isotop berikut:<br>I. Memiliki nomor atom (Z) sama.<br>II. Jumlah neutron sama.<br>III. Sifat kimia umumnya mirip.<br>IV. Memiliki nomor massa (A) sama.<br>V. Memiliki nomor massa (A) berbeda.<br><br><b>Pernyataan mana yang paling tepat tentang isotop?</b>",
       "pilihan_jawaban": [
         "A. I dan II",
         "B. II dan III",
@@ -388,11 +388,11 @@
         "D. I dan V",
         "E. I dan IV"
       ],
-      "kunci_jawaban": "D"
+      "kunci_jawaban": "€3v%x"
     },
     {
       "id_soal": 33,
-      "teks_pertanyaan": "Perhatikan data berikut!<br><table border=\"1\"><tr><th>Partikel</th><th>Proton</th><th>Elektron</th></tr><tr><td>A</td><td>17</td><td>18</td></tr><tr><td>B</td><td>18</td><td>18</td></tr><tr><td>C</td><td>19</td><td>18</td></tr><tr><td>D</td><td>20</td><td>18</td></tr></table><br>Manakah pasangan yang isoelektron satu sama lain?",
+      "teks_pertanyaan": "Perhatikan data berikut!<br><br><table border=\"1\"><tr><th>Partikel</th><th>Proton</th><th>Elektron</th></tr><tr><td>A</td><td>17</td><td>18</td></tr><tr><td>B</td><td>18</td><td>18</td></tr><tr><td>C</td><td>19</td><td>18</td></tr><tr><td>D</td><td>20</td><td>18</td></tr></table><br><b>Manakah pasangan yang isoelektron satu sama lain?</b>",
       "pilihan_jawaban": [
         "A. A dan B",
         "B. B dan C",
@@ -400,11 +400,11 @@
         "D. A, B, C",
         "E. A, B, C, D"
       ],
-      "kunci_jawaban": "E"
+      "kunci_jawaban": "÷1b~q"
     },
     {
       "id_soal": 34,
-      "teks_pertanyaan": "Atom-atom yang memiliki nomor atom sama tetapi nomor massa berbeda disebut ...",
+      "teks_pertanyaan": "<b>Atom-atom yang memiliki nomor atom sama tetapi nomor massa berbeda disebut ....</b>",
       "pilihan_jawaban": [
         "A. Isobar",
         "B. Isoton",
@@ -412,11 +412,11 @@
         "D. Isoelektron",
         "E. Isomer"
       ],
-      "kunci_jawaban": "C"
+      "kunci_jawaban": "æ4y&f"
     },
     {
       "id_soal": 35,
-      "teks_pertanyaan": "Model atom Dalton menggambarkan atom sebagai",
+      "teks_pertanyaan": "<b>Model atom Dalton menggambarkan atom sebagai ....</b>",
       "pilihan_jawaban": [
         "A. roti kismis",
         "B. tata surya",
@@ -424,11 +424,11 @@
         "D. bola berlapis-lapis",
         "E. bola pejal"
       ],
-      "kunci_jawaban": "E"
+      "kunci_jawaban": "þ5g$w"
     },
     {
       "id_soal": 36,
-      "teks_pertanyaan": "Teori atom yang dapat menerangkan adanya spektrum atom hidrogen adalah teori atom",
+      "teks_pertanyaan": "<b>Teori atom yang dapat menerangkan adanya spektrum atom hidrogen adalah teori atom ....</b>",
       "pilihan_jawaban": [
         "A. Bohr",
         "B. Rutherford",
@@ -436,11 +436,11 @@
         "D. Rydberg",
         "E. Dalton"
       ],
-      "kunci_jawaban": "A"
+      "kunci_jawaban": "¤4m~z"
     },
     {
       "id_soal": 37,
-      "teks_pertanyaan": "Ilmuwan Yunani yang pertama mengemukakan bahwa materi tersusun dari partikel terkecil yang tidak dapat dibagi lagi adalah",
+      "teks_pertanyaan": "<b>Ilmuwan Yunani yang pertama mengemukakan bahwa materi tersusun dari partikel terkecil yang tidak dapat dibagi lagi adalah ....</b>",
       "pilihan_jawaban": [
         "A. Democritus",
         "B. Aristoteles",
@@ -448,11 +448,11 @@
         "D. J.J. Thomson",
         "E. Niels Bohr"
       ],
-      "kunci_jawaban": "A"
+      "kunci_jawaban": "¿2p*w"
     },
     {
       "id_soal": 38,
-      "teks_pertanyaan": "Nomor atom suatu unsur menyatakan",
+      "teks_pertanyaan": "<b>Nomor atom suatu unsur menyatakan ....</b>",
       "pilihan_jawaban": [
         "A. jumlah neutron",
         "B. jumlah elektron valensi",
@@ -460,11 +460,11 @@
         "D. jumlah proton",
         "E. massa atom"
       ],
-      "kunci_jawaban": "D"
+      "kunci_jawaban": "±7d*m"
     },
     {
       "id_soal": 39,
-      "teks_pertanyaan": "Perhatikan lambang suatu unsur berikut!<br><sup>40</sup><sub>18</sub>X<br>Dari lambang tersebut dapat disimpulkan bahwa pada satu atom unsur X mempunyai ...",
+      "teks_pertanyaan": "Perhatikan lambang suatu unsur berikut!<br><sup>40</sup><sub>18</sub>X<br><br><b>Dari lambang tersebut dapat disimpulkan bahwa pada satu atom unsur X mempunyai ....</b>",
       "pilihan_jawaban": [
         "A. 18 neutron dan 18 proton",
         "B. 22 neutron dan 22 proton",
@@ -472,11 +472,11 @@
         "D. 18 proton dan 22 neutron",
         "E. 18 neutron, 22 proton, dan 22 elektron"
       ],
-      "kunci_jawaban": "D"
+      "kunci_jawaban": "ð2h#p"
     },
     {
       "id_soal": 40,
-      "teks_pertanyaan": "Kulit-kulit atom bukan merupakan kedudukan yang pasti dari suatu elektron, melainkan hanya suatu kebolehjadian ditemukannya elektron. Pernyataan ini dikemukakan oleh ...",
+      "teks_pertanyaan": "<b>Kulit-kulit atom bukan merupakan kedudukan yang pasti dari suatu elektron, melainkan hanya suatu kebolehjadian ditemukannya elektron. Pernyataan ini dikemukakan oleh ....</b>",
       "pilihan_jawaban": [
         "A. Werner Heisenberg",
         "B. Niels Bohr",
@@ -484,7 +484,7 @@
         "D. J.J. Thomson",
         "E. Erwin Schrödinger"
       ],
-      "kunci_jawaban": "E"
+      "kunci_jawaban": "Ω4z!s"
     }
   ]
 }
