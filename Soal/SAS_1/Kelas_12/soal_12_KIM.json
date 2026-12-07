@@ -1,0 +1,496 @@
+{
+  "metadata": {
+    "mata_pelajaran": "Kimia",
+    "jenis_ujian": "SAS_1",
+    "jumlah_soal": 40,
+    "durasi_menit": 90
+  },
+  "bank_soal": [
+    {
+      "id_soal": 1,
+      "gambar": "Images/SAS_1/images_KIM_12/1.png",
+      "teks_pertanyaan": "Perhatikan gambar di bawah ini untuk menjawab soal nomor 1-3!<br>Diketahui potensial reduksi standar (E°) untuk:<br>Zn<sup>2+</sup> + 2e<sup>-</sup> → Zn &nbsp;&nbsp; E° = -0,76 V<br>Cu<sup>2+</sup> + 2e<sup>-</sup> → Cu &nbsp;&nbsp; E° = +0,34 V<br><br>Pada rangkaian sel Volta dengan elektrode Zn dalam larutan ZnSO<sub>4</sub> dan elektrode Cu dalam larutan CuSO<sub>4</sub>, notasi sel yang benar adalah",
+      "pilihan_jawaban": [
+        "A. Cu|Cu<sup>2+</sup>||Zn<sup>2+</sup>|Zn",
+        "B. Zn<sup>2+</sup>|Zn||Cu|Cu<sup>2+</sup>",
+        "C. Zn|Zn<sup>2+</sup>||Cu<sup>2+</sup>|Cu",
+        "D. Zn|Cu<sup>2+</sup>||Zn<sup>2+</sup>|Cu",
+        "E. Cu<sup>2+</sup>|Cu||Zn|Zn<sup>2+</sup>"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 2,
+      "gambar": "Images/SAS_1/images_KIM_12/1.png",
+      "teks_pertanyaan": "Perhatikan gambar di bawah ini untuk menjawab soal nomor 1-3!<br>Diketahui potensial reduksi standar (E°) untuk:<br>Zn<sup>2+</sup> + 2e<sup>-</sup> → Zn &nbsp;&nbsp; E° = -0,76 V<br>Cu<sup>2+</sup> + 2e<sup>-</sup> → Cu &nbsp;&nbsp; E° = +0,34 V<br><br>Nilai E°<sub>sel</sub> dari sel Volta pada soal nomor 1 adalah",
+      "pilihan_jawaban": [
+        "A. +0,42 V",
+        "B. -0,42 V",
+        "C. +1,10 V",
+        "D. -1,10 V",
+        "E. +0,76 V"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 3,
+      "gambar": "Images/SAS_1/images_KIM_12/1.png",
+      "teks_pertanyaan": "Perhatikan gambar di bawah ini untuk menjawab soal nomor 1-3!<br>Diketahui potensial reduksi standar (E°) untuk:<br>Zn<sup>2+</sup> + 2e<sup>-</sup> → Zn &nbsp;&nbsp; E° = -0,76 V<br>Cu<sup>2+</sup> + 2e<sup>-</sup> → Cu &nbsp;&nbsp; E° = +0,34 V<br><br>Berdasarkan nilai E° pada soal nomor 2, pernyataan yang benar adalah",
+      "pilihan_jawaban": [
+        "A. Reaksi tidak berlangsung spontan karena E° positif",
+        "B. Reaksi berlangsung spontan karena E°<sub>sel</sub> positif",
+        "C. Reaksi berlangsung spontan karena E°<sub>sel</sub> negatif",
+        "D. Reaksi tidak berlangsung spontan karena E°<sub>sel</sub> negatif",
+        "E. Reaksi berada dalam kesetimbangan karena E°<sub>sel</sub> = 0"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 4,
+      "teks_pertanyaan": "Harga potensial sel standar (E°<sub>sel</sub>) dari sel Volta yang tersusun dari elektrode Pb dan Ni adalah<br>Diketahui:<br>Ni<sup>2+</sup>|Ni &nbsp;&nbsp; E° = -0,25 V<br>Pb<sup>2+</sup>|Pb &nbsp;&nbsp; E° = -0,13 V",
+      "pilihan_jawaban": [
+        "A. -0,38 V",
+        "B. -0,13 V",
+        "C. +0,12 V",
+        "D. +0,25 V",
+        "E. +0,38 V"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 5,
+      "teks_pertanyaan": "Yang menjadi anode pada sel dengan pasangan reaksi berikut adalah<br>Fe<sup>2+</sup> + 2e<sup>-</sup> → Fe &nbsp;&nbsp; E° = -0,44 V<br>Ag<sup>+</sup> + e<sup>-</sup> → Ag &nbsp;&nbsp; E° = +0,80 V",
+      "pilihan_jawaban": [
+        "A. Fe<sup>2+</sup>",
+        "B. Ag",
+        "C. Fe",
+        "D. Ag<sup>+</sup>",
+        "E. e<sup>-</sup>"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 6,
+      "teks_pertanyaan": "Penerapan sel elektrokimia yang berupa baterai ini ditemukan oleh ilmuwan yang berkebangsaan",
+      "pilihan_jawaban": [
+        "A. Prancis",
+        "B. India",
+        "C. Inggris",
+        "D. Italia",
+        "E. Brasil"
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 7,
+      "teks_pertanyaan": "Pada proses elektrolisis, energi listrik digunakan untuk menjalankan reaksi kimia yang tidak spontan. Perubahan energi yang terjadi pada sel elektrolisis adalah",
+      "pilihan_jawaban": [
+        "A. Energi kimia menjadi energi listrik",
+        "B. Energi listrik menjadi energi kimia",
+        "C. Energi panas menjadi energi listrik",
+        "D. Energi gerak menjadi energi kimia",
+        "E. Energi cahaya menjadi energi listrik"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 8,
+      "teks_pertanyaan": "Dalam sel Zn|Zn<sup>2+</sup>||Cu<sup>2+</sup>|Cu, elektrode yang bertindak sebagai katode adalah",
+      "pilihan_jawaban": [
+        "A. Zn",
+        "B. Larutan jembatan garam",
+        "C. Cu",
+        "D. Zn<sup>2+</sup>",
+        "E. Cu<sup>2+</sup>"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 9,
+      "teks_pertanyaan": "Risiko ledakan dan kebakaran merupakan",
+      "pilihan_jawaban": [
+        "A. Kelebihan sel elektrolisis",
+        "B. Kelebihan sel elektrokimia",
+        "C. Pengertian sel elektrokimia",
+        "D. Proses sel elektrokimia",
+        "E. Kekurangan sel elektrokimia"
+      ],
+      "kunci_jawaban": "E"
+    },
+    {
+      "id_soal": 10,
+      "teks_pertanyaan": "Pipa besi yang ditanam di dalam tanah sering kali dilindungi dari karat dengan cara menghubungkannya menggunakan kabel ke batang logam magnesium. Fungsi logam magnesium dalam metode ini adalah sebagai",
+      "pilihan_jawaban": [
+        "A. Katode pelindung yang menyerap elektron dari besi",
+        "B. Katalisator untuk memperlambat reaksi oksidasi besi",
+        "C. Lapisan inert yang menghalangi kontak fisik besi dengan tanah",
+        "D. Anode korban karena lebih mudah teroksidasi dibandingkan besi",
+        "E. Zat pengoksidasi yang memaksa besi tetap dalam bentuk padat"
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 11,
+      "teks_pertanyaan": "Contoh sel Volta primer, yaitu sel yang tidak dapat diisi ulang, adalah",
+      "pilihan_jawaban": [
+        "A. Aki timbal",
+        "B. Baterai litium-ion",
+        "C. Baterai nikel-kadmium (Ni-Cd)",
+        "D. Baterai seng-karbon",
+        "E. Aki sepeda motor"
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 12,
+      "teks_pertanyaan": "Pernyataan yang tepat adalah<br>Dari beberapa pernyataan berikut ini:<br>(1) Pada sel Volta, energi kimia diubah menjadi energi listrik.<br>(2) Pada sel Volta, elektron mengalir melalui kawat dari katode ke anode.<br>(3) Pada sel Volta, anode adalah elektrode negatif, sedangkan pada elektrolisis, anode adalah kutub positif.<br>(4) Pada anode sel Volta terjadi oksidasi, sedangkan pada anode sel elektrolisis terjadi reduksi.",
+      "pilihan_jawaban": [
+        "A. 1, 2, 3",
+        "B. 1, 3",
+        "C. 2, 4",
+        "D. 4 saja",
+        "E. 1, 2, 3, 4"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 13,
+      "teks_pertanyaan": "Diketahui elektrode E°(Ag<sup>+</sup>/Ag) = +0,79 V dan E°(Mg<sup>2+</sup>/Mg) = -2,34 V, maka notasi sel yang terbentuk adalah",
+      "pilihan_jawaban": [
+        "A. Ag<sup>+</sup>|Ag||Mg<sup>2+</sup>|Mg",
+        "B. Mg<sup>2+</sup>|Mg||Ag|Ag<sup>+</sup>",
+        "C. Ag|Ag<sup>+</sup>||Mg|Mg<sup>2+</sup>",
+        "D. Mg|Mg<sup>2+</sup>||Ag<sup>+</sup>|Ag",
+        "E. Mg<sup>2+</sup>|Mg||Ag<sup>+</sup>|Ag"
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 14,
+      "teks_pertanyaan": "Komponen yang menjaga netralitas muatan pada kedua kompartemen sel adalah",
+      "pilihan_jawaban": [
+        "A. Jembatan garam",
+        "B. Elektrode",
+        "C. Voltmeter",
+        "D. Katode",
+        "E. Potensial sel"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 15,
+      "teks_pertanyaan": "Sel Volta memiliki elektrode perak dengan E° Ag<sup>+</sup>|Ag = +0,80 V dan E° Zn<sup>2+</sup>|Zn = -0,76 V. Pernyataan berikut yang tidak benar adalah",
+      "pilihan_jawaban": [
+        "A. Perak bertindak sebagai katode",
+        "B. Reaksi sel: Zn + 2Ag<sup>+</sup> → Zn<sup>2+</sup> + 2Ag",
+        "C. Elektron mengalir dari perak ke seng",
+        "D. Potensial sel = 1,56 V",
+        "E. Notasi sel: Zn|Zn<sup>2+</sup>||Ag<sup>+</sup>|Ag"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 16,
+      "teks_pertanyaan": "Dalam notasi sel Volta, elektrode anode ditulis di",
+      "pilihan_jawaban": [
+        "A. Di bawah",
+        "B. Di atas",
+        "C. Di sebelah kiri",
+        "D. Di sebelah kanan",
+        "E. Di tengah-tengah"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 17,
+      "teks_pertanyaan": "Dari data potensial elektrode standar berikut, reaksi Cu + 2Ag<sup>+</sup> → Cu<sup>2+</sup> + 2Ag memiliki potensial sel<br>Cu<sup>2+</sup> + 2e<sup>-</sup> → Cu &nbsp;&nbsp; E° = +0,34 V<br>Ag<sup>+</sup> + e<sup>-</sup> → Ag &nbsp;&nbsp; E° = +0,80 V",
+      "pilihan_jawaban": [
+        "A. 0,06 V",
+        "B. 0,46 V",
+        "C. 0,57 V",
+        "D. 1,14 V",
+        "E. 0,80 V"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 18,
+      "teks_pertanyaan": "Rumus kimia karat besi adalah ....",
+      "pilihan_jawaban": [
+        "A. Fe<sub>2</sub>O<sub>4</sub>·3H<sub>2</sub>O",
+        "B. Fe<sub>3</sub>O<sub>3</sub>·xH<sub>2</sub>O",
+        "C. Fe<sub>2</sub>O<sub>3</sub>·5H<sub>2</sub>O",
+        "D. Fe<sub>2</sub>O<sub>3</sub>·xH<sub>2</sub>O",
+        "E. Fe<sub>2</sub>O<sub>3</sub>·5H<sub>2</sub>O"
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 19,
+      "teks_pertanyaan": "Jika diketahui:<br>Zn(s) + Cu<sup>2+</sup>(aq) → Zn<sup>2+</sup>(aq) + Cu(s) &nbsp;&nbsp; E° = +1,10 V<br>Sn(s) → Sn<sup>2+</sup>(aq) + 2e<sup>-</sup> &nbsp;&nbsp; E° = +0,14 V<br>Cu(s) → Cu<sup>2+</sup>(aq) + 2e<sup>-</sup> &nbsp;&nbsp; E° = -0,34 V<br>Maka potensial standar untuk reaksi Zn(s) + Sn<sup>2+</sup>(aq) → Zn<sup>2+</sup>(aq) + Sn(s) adalah",
+      "pilihan_jawaban": [
+        "A. +1,44 V",
+        "B. +0,76 V",
+        "C. +1,24 V",
+        "D. +0,62 V",
+        "E. +0,96 V"
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 20,
+      "teks_pertanyaan": "Potensial sel (E°<sub>sel</sub>) dapat dihitung dengan rumus",
+      "pilihan_jawaban": [
+        "A. E°<sub>anode</sub> - E°<sub>katode</sub>",
+        "B. E°<sub>katode</sub> + E°<sub>anode</sub>",
+        "C. E°<sub>katode</sub> - E°<sub>anode</sub>",
+        "D. E°<sub>sel</sub> - E°<sub>katode</sub>",
+        "E. E°<sub>sel</sub> × 2"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 21,
+      "teks_pertanyaan": "Potensial sel ditentukan oleh",
+      "pilihan_jawaban": [
+        "A. Besarnya potensial sel",
+        "B. Selisih potensial reduksi kedua elektrode",
+        "C. Besarnya arus listrik",
+        "D. Volume elektrolit",
+        "E. Waktu reaksi"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 22,
+      "teks_pertanyaan": "Besi yang bersentuhan dengan logam tembaga di lingkungan lembap akan lebih cepat berkarat karena",
+      "pilihan_jawaban": [
+        "A. Tembaga lebih mudah teroksidasi daripada besi",
+        "B. Besi lebih mudah teroksidasi sehingga bertindak sebagai anode",
+        "C. Tembaga melepaskan elektron ke udara",
+        "D. Besi berubah menjadi logam mulia",
+        "E. Tembaga melapisi permukaan besi dengan cat pelindung"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 23,
+      "teks_pertanyaan": "Korosi merupakan proses kerusakan logam akibat reaksi kimia atau elektrokimia dengan lingkungannya. Faktor utama yang mempercepat korosi pada besi adalah",
+      "pilihan_jawaban": [
+        "A. Udara kering dan suhu rendah",
+        "B. Air dan oksigen",
+        "C. Minyak dan udara",
+        "D. Logam mulia dan air",
+        "E. Gas nitrogen dan minyak"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 24,
+      "teks_pertanyaan": "Jika E°<sub>sel</sub> bernilai positif, maka reaksi bersifat",
+      "pilihan_jawaban": [
+        "A. Spontan",
+        "B. Nonspontan",
+        "C. Tidak berlangsung",
+        "D. Tergantung suhu",
+        "E. Tetap"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 25,
+      "teks_pertanyaan": "Siapakah penemu sel elektrokimia",
+      "pilihan_jawaban": [
+        "A. Alexander Graham Bell dan Thomas Alva",
+        "B. Alexandro Volta dan Luisgi Galvani",
+        "C. Alessandro Volta dan Luigi Galvani",
+        "D. Lord Robert dan Smith Baden Powell",
+        "E. Alexandro Graham Bell dan Thomas Alvax"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 26,
+      "teks_pertanyaan": "Proses penyepuhan logam (electroplating) menggunakan prinsip dari ....",
+      "pilihan_jawaban": [
+        "A. Sel elektrolisis",
+        "B. Sel Volta",
+        "C. Sel baterai",
+        "D. Sel bahan bakar",
+        "E. Sel galvani"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 27,
+      "teks_pertanyaan": "Inti dari pernyataan Hukum Faraday II berkaitan dengan hubungan massa zat yang diendapkan jika arus listrik yang sama dialirkan ke dalam beberapa larutan elektrolit yang berbeda jenisnya. Massa zat yang diendapkan tersebut sebanding dengan",
+      "pilihan_jawaban": [
+        "A. Massa ekuivalen dari masing-masing zat",
+        "B. Titik didih dari larutan elektrolit",
+        "C. Jumlah elektron valensi dari logam tersebut",
+        "D. Konsentrasi molar dari larutan elektrolit",
+        "E. Jarak antara elektrode positif dan negatif"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 28,
+      "teks_pertanyaan": "Perhatikan beberapa contoh peristiwa dalam kehidupan sehari-hari berikut:<br>1. Pagar besi di dekat pantai lebih cepat berkarat dibanding di pegunungan.<br>2. Kaleng kemasan minuman dibuat dari logam yang dilapisi timah tipis.<br>3. Badan kapal laut dipasangi lempeng magnesium sebagai pelindung.<br>4. Pembuatan garam dapur melalui penguapan air laut.<br>Contoh peristiwa yang memanfaatkan prinsip pencegahan korosi dengan perlindungan katodik (anode korban) ditunjukkan oleh nomor",
+      "pilihan_jawaban": [
+        "A. 1 saja",
+        "B. 1 dan 2",
+        "C. 2 dan 3",
+        "D. 3 saja",
+        "E. Semua benar"
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 29,
+      "teks_pertanyaan": "Pada proses penyepuhan perak (electroplating), benda yang akan dilapisi ditempatkan sebagai",
+      "pilihan_jawaban": [
+        "A. Anode",
+        "B. Larutan elektrolit",
+        "C. Potensial sel",
+        "D. Katode",
+        "E. Jembatan garam"
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 30,
+      "teks_pertanyaan": "Diketahui potensial reduksi Co<sup>2+</sup> + 2e<sup>-</sup> → Co sebesar -0,28 V dan Fe<sup>3+</sup> + e<sup>-</sup> → Fe<sup>2+</sup> sebesar +0,77 V. Potensial sel (E°<sub>sel</sub>) untuk sel Co|Co<sup>2+</sup>||Fe<sup>3+</sup>|Fe<sup>2+</sup> adalah ....",
+      "pilihan_jawaban": [
+        "A. 1,05 V",
+        "B. 1,82 V",
+        "C. 0,49 V",
+        "D. 0,72 V",
+        "E. 1,26 V"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 31,
+      "teks_pertanyaan": "Salah satu cara untuk mencegah korosi pada besi adalah dengan melapisi permukaan besi menggunakan seng (Zn). Metode tersebut disebut ....",
+      "pilihan_jawaban": [
+        "A. Elektrolisis",
+        "B. Korosi",
+        "C. Galvanisasi",
+        "D. Oksidasi",
+        "E. Reduksi"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 32,
+      "teks_pertanyaan": "Pada elektrolisis, arah aliran elektron adalah",
+      "pilihan_jawaban": [
+        "A. Anode ke katode",
+        "B. Katode ke anode",
+        "C. Dari luar sistem",
+        "D. Tidak mengalir",
+        "E. Katode ke jembatan garam"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 33,
+      "gambar": "Images/SAS_1/images_KIM_12/33.png",
+      "teks_pertanyaan": "Perhatikan gambar rangkaian sel Volta berikut!<br>Berdasarkan rangkaian tersebut, penulisan notasi sel yang sesuai adalah",
+      "pilihan_jawaban": [
+        "A. Ni|Ni<sup>2+</sup>||Cd<sup>2+</sup>|Cd",
+        "B. Ni|Cd<sup>2+</sup>||Ni<sup>2+</sup>|Cd",
+        "C. Cd|Ni<sup>2+</sup>||Cd<sup>2+</sup>|Ni",
+        "D. Cd|Cd<sup>2+</sup>||Ni<sup>2+</sup>|Ni",
+        "E. Cd<sup>2+</sup>|Cd||Ni|Ni<sup>2+</sup>"
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 34,
+      "gambar": "Images/SAS_1/images_KIM_12/34.png",
+      "teks_pertanyaan": "Perhatikan gambar berikut ini!<br>Paku yang paling cepat mengalami korosi terdapat pada gambar nomor",
+      "pilihan_jawaban": [
+        "A. (I)",
+        "B. (II)",
+        "C. (III)",
+        "D. (IV)",
+        "E. (V)"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 35,
+      "teks_pertanyaan": "Pernyataan berikut berhubungan dengan sel Volta:<br>1. Pada katode terjadi reaksi reduksi.<br>2. Pada anode terjadi reaksi oksidasi.<br>3. Pada sel Volta, katode termasuk elektrode negatif.<br>4. Logam yang memiliki potensial lebih tinggi sebagai elektrode positif.<br>5. Logam yang memiliki potensial lebih rendah sebagai elektrode negatif.<br>Dari pernyataan di atas, yang tidak sesuai dengan kaidah sel Volta adalah",
+      "pilihan_jawaban": [
+        "A. 1",
+        "B. 2",
+        "C. 3",
+        "D. 4",
+        "E. 5"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 36,
+      "teks_pertanyaan": "Suatu alat yang mampu menghasilkan energi listrik dari reaksi kimia atau menggunakan energi listrik untuk menjalankan reaksi kimia disebut",
+      "pilihan_jawaban": [
+        "A. Sel hidrolisis",
+        "B. Sel molaritas",
+        "C. Sel elektrolisis",
+        "D. Sel Volta",
+        "E. Sel elektrokimia"
+      ],
+      "kunci_jawaban": "E"
+    },
+    {
+      "id_soal": 37,
+      "gambar": "Images/SAS_1/images_KIM_12/37.png",
+      "teks_pertanyaan": "Diketahui gambar percobaan tentang korosi besi berikut:<br>Berdasarkan data tersebut, urutan terbentuknya korosi dari yang paling cepat adalah",
+      "pilihan_jawaban": [
+        "A. 1-2-4-3",
+        "B. 2-1-4-3",
+        "C. 3-1-2-4",
+        "D. 3-4-1-2",
+        "E. 4-2-1-3"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 38,
+      "teks_pertanyaan": "Dua buah pipa besi dengan bahan yang sama akan digunakan oleh perusahaan daerah air minum (PDAM) untuk mengalirkan air ke rumah warga. Karena kondisi daerah yang tidak sama, salah satu pipa besi berada pada permukaan tanah sedangkan pipa lainnya berada di dalam tanah. Setelah beberapa tahun, pihak PDAM melakukan pemeliharaan terhadap pipa tersebut. Pipa yang berada di dalam tanah terlihat berkarat, sedangkan pipa yang berada pada permukaan tanah hanya terlihat kusam. Faktor yang menyebabkan korosi lebih cepat pada pipa di dalam tanah adalah",
+      "pilihan_jawaban": [
+        "A. Air",
+        "B. Oksigen",
+        "C. pH tanah",
+        "D. Kereaktifan logam",
+        "E. Struktur bahan"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 39,
+      "teks_pertanyaan": "Contoh penerapan Hukum Faraday I dalam kehidupan sehari-hari adalah ....",
+      "pilihan_jawaban": [
+        "A. Penyulingan minyak bumi",
+        "B. Fermentasi singkong menjadi tape",
+        "C. Pembakaran kayu bakar",
+        "D. Pembuatan garam dapur dari air laut",
+        "E. Pemurnian tembaga secara elektrolisis"
+      ],
+      "kunci_jawaban": "E"
+    },
+    {
+      "id_soal": 40,
+      "teks_pertanyaan": "Pada tahun berapa Luigi Galvani menemukan sel elektrokimia ....",
+      "pilihan_jawaban": [
+        "A. 1735-1835",
+        "B. 1745-1827",
+        "C. 1737-1837",
+        "D. 1845-1945",
+        "E. 1745-1835"
+      ],
+      "kunci_jawaban": "C"
+    }
+  ]
+}
