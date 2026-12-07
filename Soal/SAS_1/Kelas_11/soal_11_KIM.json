@@ -128,7 +128,7 @@
     },
     {
       "id_soal": 11,
-      "teks_pertanyaan": "Diketahui diagram Hukum Hess berikut!<br><img src=\"SAS_1_KIM_11.png\" alt=\"Diagram Hukum Hess\"><br>Berdasarkan diagram di atas, hubungan antara ΔH<sub>1</sub>, ΔH<sub>2</sub>, dan ΔH<sub>3</sub> adalah ...",
+      "teks_pertanyaan": "Diketahui diagram Hukum Hess berikut!<br><img src="Images/SAS_1/images_KIM_11/11.png" alt=\"Diagram Hukum Hess\"><br>Berdasarkan diagram di atas, hubungan antara ΔH<sub>1</sub>, ΔH<sub>2</sub>, dan ΔH<sub>3</sub> adalah ...",
       "pilihan_jawaban": [
         "A. ΔH<sub>1</sub> = ΔH<sub>2</sub> + ΔH<sub>3</sub>",
         "B. ΔH<sub>1</sub> = ΔH<sub>2</sub> - ΔH<sub>3</sub>",
