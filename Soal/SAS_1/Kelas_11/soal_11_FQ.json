@@ -8,19 +8,19 @@
   "bank_soal": [
     {
       "id_soal": 1,
-      "teks_pertanyaan": "Secara istilah, Makkiyah adalah ayat atau surah yang diturunkan kepada Nabi Muhammad ﷺ ....",
+      "teks_pertanyaan": "<b>Secara istilah, Makkiyah adalah ayat atau surah yang diturunkan kepada Nabi Muhammad ﷺ ....</b>",
       "pilihan_jawaban": [
         "A. Di Kota Makkah saja",
         "B. Sebelum Nabi Muhammad ﷺ hijrah ke Madinah",
         "C. Setelah Nabi Muhammad ﷺ hijrah ke Madinah",
         "D. Di sekitar Masjidil Haram",
-        "E. Setelah Fathu Makkah"
+        "E. Setelah <i>Fathu Makkah</i>"
       ],
-      "kunci_jawaban": "B"
+      "kunci_jawaban": "¶2m$p"
     },
     {
       "id_soal": 2,
-      "teks_pertanyaan": "Menurut pendapat mayoritas ulama, penentuan Makkiyah dan Madaniyah didasarkan pada ....",
+      "teks_pertanyaan": "<b>Menurut pendapat mayoritas ulama, penentuan Makkiyah dan Madaniyah didasarkan pada ....</b>",
       "pilihan_jawaban": [
         "A. Panjang dan pendeknya ayat",
         "B. Isi kandungan ayat",
@@ -28,11 +28,11 @@
         "D. Tempat tinggal para sahabat",
         "E. Sasaran pembaca Al-Qur'an"
       ],
-      "kunci_jawaban": "C"
+      "kunci_jawaban": "‡5q*r"
     },
     {
       "id_soal": 3,
-      "teks_pertanyaan": "Surah atau ayat Madaniyah adalah ayat yang diturunkan ....",
+      "teks_pertanyaan": "<b>Surah atau ayat Madaniyah adalah ayat yang diturunkan ....</b>",
       "pilihan_jawaban": [
         "A. Sebelum Nabi diangkat menjadi rasul",
         "B. Sebelum peristiwa hijrah",
@@ -40,11 +40,11 @@
         "D. Setelah Nabi Muhammad ﷺ hijrah ke Madinah",
         "E. Hanya ketika Nabi berada di Masjid Nabawi"
       ],
-      "kunci_jawaban": "D"
+      "kunci_jawaban": "†8n~y"
     },
     {
       "id_soal": 4,
-      "teks_pertanyaan": "Salah satu tema utama yang banyak ditemukan dalam surah Makkiyah adalah ....",
+      "teks_pertanyaan": "<b>Salah satu tema utama yang banyak ditemukan dalam surah Makkiyah adalah ....</b>",
       "pilihan_jawaban": [
         "A. Hukum waris",
         "B. Hukum pernikahan",
@@ -52,11 +52,11 @@
         "D. Tata cara pembagian zakat",
         "E. Hukum jual beli"
       ],
-      "kunci_jawaban": "C"
+      "kunci_jawaban": "%w6^b"
     },
     {
       "id_soal": 5,
-      "teks_pertanyaan": "Salah satu ciri umum surah Madaniyah adalah ....",
+      "teks_pertanyaan": "<b>Salah satu ciri umum surah Madaniyah adalah ....</b>",
       "pilihan_jawaban": [
         "A. Selalu terdiri atas ayat pendek",
         "B. Hanya membahas kisah para nabi",
@@ -64,11 +64,11 @@
         "D. Banyak membahas hukum dan kehidupan sosial",
         "E. Selalu menggunakan kalimat sumpah"
       ],
-      "kunci_jawaban": "D"
+      "kunci_jawaban": "^t5@l"
     },
     {
       "id_soal": 6,
-      "teks_pertanyaan": "Berikut ini yang termasuk contoh surah Makkiyah adalah ....",
+      "teks_pertanyaan": "<b>Berikut ini yang termasuk contoh surah Makkiyah adalah ....</b>",
       "pilihan_jawaban": [
         "A. Al-Baqarah",
         "B. Ali Imran",
@@ -76,11 +76,11 @@
         "D. An-Nisa",
         "E. Al-Maidah"
       ],
-      "kunci_jawaban": "C"
+      "kunci_jawaban": "£1t~g"
     },
     {
       "id_soal": 7,
-      "teks_pertanyaan": "Berikut ini yang termasuk contoh surah Madaniyah adalah ....",
+      "teks_pertanyaan": "<b>Berikut ini yang termasuk contoh surah Madaniyah adalah ....</b>",
       "pilihan_jawaban": [
         "A. Al-Ikhlas",
         "B. Al-Falaq",
@@ -88,23 +88,23 @@
         "D. Al-Baqarah",
         "E. Al-Masad"
       ],
-      "kunci_jawaban": "D"
+      "kunci_jawaban": "€3v%x"
     },
     {
       "id_soal": 8,
-      "teks_pertanyaan": "Seruan yang banyak ditemukan dalam ayat-ayat Madaniyah adalah ....",
+      "teks_pertanyaan": "<b>Seruan yang banyak ditemukan dalam ayat-ayat Madaniyah adalah ....</b>",
       "pilihan_jawaban": [
-        "A. يَا أَيُّهَا النَّاسُ",
-        "B. يَا أَيُّهَا الْكَافِرُونَ",
-        "C. يَا أَيُّهَا الَّذِينَ آمَنُوا",
-        "D. يَا أَيُّهَا الْمُشْرِكُونَ",
-        "E. يَا أَيُّهَا الْمَلَأُ"
+        "A. <bdi>يَا أَيُّهَا النَّاسُ</bdi>",
+        "B. <bdi>يَا أَيُّهَا الْكَافِرُونَ</bdi>",
+        "C. <bdi>يَا أَيُّهَا الَّذِينَ آمَنُوا</bdi>",
+        "D. <bdi>يَا أَيُّهَا الْمُشْرِكُونَ</bdi>",
+        "E. <bdi>يَا أَيُّهَا الْمَلَأُ</bdi>"
       ],
-      "kunci_jawaban": "C"
+      "kunci_jawaban": "¬8c$j"
     },
     {
       "id_soal": 9,
-      "teks_pertanyaan": "Salah satu manfaat mempelajari Makkiyah dan Madaniyah adalah ....",
+      "teks_pertanyaan": "<b>Salah satu manfaat mempelajari Makkiyah dan Madaniyah adalah ....</b>",
       "pilihan_jawaban": [
         "A. Mengetahui jumlah seluruh nabi",
         "B. Memahami konteks turunnya ayat",
@@ -112,11 +112,11 @@
         "D. Mengetahui nama seluruh malaikat",
         "E. Menghafal seluruh nama sahabat"
       ],
-      "kunci_jawaban": "B"
+      "kunci_jawaban": "&z1%n"
     },
     {
       "id_soal": 10,
-      "teks_pertanyaan": "Al-Qur'an diturunkan secara berangsur-angsur. Hal ini dijelaskan dalam ....",
+      "teks_pertanyaan": "Al-Qur'an diturunkan secara berangsur-angsur.<br><br><b>Hal ini dijelaskan dalam ....</b>",
       "pilihan_jawaban": [
         "A. QS. Al-Fatihah: 1",
         "B. QS. Al-Kautsar: 1",
@@ -124,11 +124,11 @@
         "D. QS. Al-Ikhlas: 2",
         "E. QS. Al-Falaq: 1"
       ],
-      "kunci_jawaban": "C"
+      "kunci_jawaban": "æ4y&f"
     },
     {
       "id_soal": 11,
-      "teks_pertanyaan": "Ilmu tafsir secara bahasa berasal dari kata <bdi>فَسَّرَ</bdi> yang berarti ....",
+      "teks_pertanyaan": "<b>Ilmu tafsir secara bahasa berasal dari kata <bdi>فَسَّرَ</bdi> yang berarti ....</b>",
       "pilihan_jawaban": [
         "A. Menghafal",
         "B. Membaca",
@@ -136,11 +136,11 @@
         "D. Menjelaskan atau menerangkan",
         "E. Menghitung"
       ],
-      "kunci_jawaban": "D"
+      "kunci_jawaban": "±7d*m"
     },
     {
       "id_soal": 12,
-      "teks_pertanyaan": "Secara istilah, ilmu tafsir adalah ilmu yang membahas tentang ....",
+      "teks_pertanyaan": "<b>Secara istilah, ilmu tafsir adalah ilmu yang membahas tentang ....</b>",
       "pilihan_jawaban": [
         "A. Sejarah bangsa Arab saja",
         "B. Tata cara membaca hadis",
@@ -148,11 +148,11 @@
         "D. Sejarah kehidupan para raja",
         "E. Tata cara menulis bahasa Arab"
       ],
-      "kunci_jawaban": "C"
+      "kunci_jawaban": "‡5q*r"
     },
     {
       "id_soal": 13,
-      "teks_pertanyaan": "Al-Qur'an diturunkan kepada Nabi ....",
+      "teks_pertanyaan": "<b>Al-Qur'an diturunkan kepada Nabi ....</b>",
       "pilihan_jawaban": [
         "A. Ibrahim a.s.",
         "B. Musa a.s.",
@@ -160,11 +160,11 @@
         "D. Muhammad ﷺ",
         "E. Nuh a.s."
       ],
-      "kunci_jawaban": "D"
+      "kunci_jawaban": "ð2h#p"
     },
     {
       "id_soal": 14,
-      "teks_pertanyaan": "Salah satu alasan pentingnya mempelajari ilmu tafsir adalah ....",
+      "teks_pertanyaan": "<b>Salah satu alasan pentingnya mempelajari ilmu tafsir adalah ....</b>",
       "pilihan_jawaban": [
         "A. Agar dapat mengubah isi Al-Qur'an",
         "B. Agar dapat membuat ayat baru",
@@ -172,11 +172,11 @@
         "D. Agar dapat mengganti hukum Allah",
         "E. Agar dapat mengurangi jumlah ayat"
       ],
-      "kunci_jawaban": "C"
+      "kunci_jawaban": "%w6^b"
     },
     {
       "id_soal": 15,
-      "teks_pertanyaan": "Ayat yang menjelaskan tugas Nabi Muhammad ﷺ untuk menerangkan wahyu kepada manusia terdapat dalam ....",
+      "teks_pertanyaan": "<b>Ayat yang menjelaskan tugas Nabi Muhammad ﷺ untuk menerangkan wahyu kepada manusia terdapat dalam ....</b>",
       "pilihan_jawaban": [
         "A. QS. Al-Fatihah: 2",
         "B. QS. Al-Ikhlas: 1",
@@ -184,47 +184,47 @@
         "D. QS. Al-Falaq: 2",
         "E. QS. An-Nas: 3"
       ],
-      "kunci_jawaban": "C"
+      "kunci_jawaban": "£1t~g"
     },
     {
       "id_soal": 16,
-      "teks_pertanyaan": "Berikut ini yang termasuk objek kajian ilmu tafsir adalah ....",
+      "teks_pertanyaan": "<b>Berikut ini yang termasuk objek kajian ilmu tafsir adalah ....</b>",
       "pilihan_jawaban": [
         "A. Ilmu kedokteran",
         "B. Ilmu perdagangan",
-        "C. Asbabun nuzul",
+        "C. <i>Asbabun nuzul</i>",
         "D. Ilmu astronomi saja",
         "E. Ilmu pertanian"
       ],
-      "kunci_jawaban": "C"
+      "kunci_jawaban": "¬8c$j"
     },
     {
       "id_soal": 17,
-      "teks_pertanyaan": "Tafsir bil Ma'tsur merupakan tafsir yang bersumber dari ....",
+      "teks_pertanyaan": "<b>Tafsir <i>bil Ma'tsur</i> merupakan tafsir yang bersumber dari ....</b>",
       "pilihan_jawaban": [
         "A. Pendapat pribadi tanpa dasar",
-        "B. Al-Qur'an, hadis, perkataan sahabat, dan tabi'in",
+        "B. Al-Qur'an, hadis, perkataan sahabat, dan <i>tabi'in</i>",
         "C. Cerita rakyat",
         "D. Pendapat para filsuf saja",
         "E. Kebudayaan bangsa lain"
       ],
-      "kunci_jawaban": "B"
+      "kunci_jawaban": "¥6k!d"
     },
     {
       "id_soal": 18,
-      "teks_pertanyaan": "Tafsir yang menggunakan ijtihad dan pemikiran berdasarkan kaidah keilmuan disebut ....",
+      "teks_pertanyaan": "<b>Tafsir yang menggunakan ijtihad dan pemikiran berdasarkan kaidah keilmuan disebut ....</b>",
       "pilihan_jawaban": [
-        "A. Tafsir bil Ma'tsur",
-        "B. Tafsir bil Ra'yi",
+        "A. Tafsir <i>bil Ma'tsur</i>",
+        "B. Tafsir <i>bil Ra'yi</i>",
         "C. Tafsir sejarah",
-        "D. Tafsir isyari saja",
-        "E. Tafsir lughawi saja"
+        "D. Tafsir <i>isyari</i> saja",
+        "E. Tafsir <i>lughawi</i> saja"
       ],
-      "kunci_jawaban": "B"
+      "kunci_jawaban": "¡3s#v"
     },
     {
       "id_soal": 19,
-      "teks_pertanyaan": "Salah satu sumber tafsir bil Ma'tsur adalah ....",
+      "teks_pertanyaan": "<b>Salah satu sumber tafsir <i>bil Ma'tsur</i> adalah ....</b>",
       "pilihan_jawaban": [
         "A. Pendapat orang yang tidak memiliki ilmu",
         "B. Cerita masyarakat",
@@ -232,11 +232,11 @@
         "D. Hadis Nabi Muhammad ﷺ",
         "E. Dongeng zaman dahulu"
       ],
-      "kunci_jawaban": "D"
+      "kunci_jawaban": "†8n~y"
     },
     {
       "id_soal": 20,
-      "teks_pertanyaan": "Metode tafsir Tahlili adalah metode menafsirkan Al-Qur'an dengan cara ....",
+      "teks_pertanyaan": "<b>Metode tafsir <i>Tahlili</i> adalah metode menafsirkan Al-Qur'an dengan cara ....</b>",
       "pilihan_jawaban": [
         "A. Mengelompokkan ayat berdasarkan tema saja",
         "B. Menafsirkan ayat secara acak",
@@ -244,11 +244,11 @@
         "D. Hanya menerjemahkan ayat",
         "E. Menghafalkan seluruh ayat"
       ],
-      "kunci_jawaban": "C"
+      "kunci_jawaban": "æ4y&f"
     },
     {
       "id_soal": 21,
-      "teks_pertanyaan": "Salah satu ciri metode tafsir Tahlili adalah ....",
+      "teks_pertanyaan": "<b>Salah satu ciri metode tafsir <i>Tahlili</i> adalah ....</b>",
       "pilihan_jawaban": [
         "A. Tidak membahas makna kata",
         "B. Tidak memperhatikan urutan mushaf",
@@ -256,23 +256,23 @@
         "D. Hanya membahas satu tema",
         "E. Tidak membahas hukum Islam"
       ],
-      "kunci_jawaban": "C"
+      "kunci_jawaban": "‡5q*r"
     },
     {
       "id_soal": 22,
-      "teks_pertanyaan": "Berikut ini yang termasuk kitab tafsir dengan metode Tahlili adalah ....",
+      "teks_pertanyaan": "<b>Berikut ini yang termasuk kitab tafsir dengan metode <i>Tahlili</i> adalah ....</b>",
       "pilihan_jawaban": [
-        "A. Shahih Bukhari",
-        "B. Sunan Abu Dawud",
-        "C. Tafsir Ibnu Katsir",
-        "D. Riyadhus Shalihin",
-        "E. Bulughul Maram"
+        "A. <i>Shahih Bukhari</i>",
+        "B. <i>Sunan Abu Dawud</i>",
+        "C. <i>Tafsir Ibnu Katsir</i>",
+        "D. <i>Riyadhus Shalihin</i>",
+        "E. <i>Bulughul Maram</i>"
       ],
-      "kunci_jawaban": "C"
+      "kunci_jawaban": "%w6^b"
     },
     {
       "id_soal": 23,
-      "teks_pertanyaan": "Salah satu kelebihan metode tafsir Tahlili adalah ....",
+      "teks_pertanyaan": "<b>Salah satu kelebihan metode tafsir <i>Tahlili</i> adalah ....</b>",
       "pilihan_jawaban": [
         "A. Pembahasannya selalu singkat",
         "B. Tidak memerlukan pengetahuan bahasa Arab",
@@ -280,11 +280,11 @@
         "D. Tidak membutuhkan sumber rujukan",
         "E. Hanya membahas satu ayat"
       ],
-      "kunci_jawaban": "C"
+      "kunci_jawaban": "£1t~g"
     },
     {
       "id_soal": 24,
-      "teks_pertanyaan": "Salah satu kekurangan metode tafsir Tahlili adalah ....",
+      "teks_pertanyaan": "<b>Salah satu kekurangan metode tafsir <i>Tahlili</i> adalah ....</b>",
       "pilihan_jawaban": [
         "A. Tidak dapat menjelaskan makna ayat",
         "B. Tidak bisa digunakan dalam penelitian",
@@ -292,23 +292,23 @@
         "D. Tidak memiliki susunan pembahasan",
         "E. Tidak dapat membahas hukum"
       ],
-      "kunci_jawaban": "C"
+      "kunci_jawaban": "¬8c$j"
     },
     {
       "id_soal": 25,
-      "teks_pertanyaan": "Dalam metode tafsir Tahlili, penjelasan tentang sebab turunnya ayat disebut ....",
+      "teks_pertanyaan": "<b>Dalam metode tafsir <i>Tahlili</i>, penjelasan tentang sebab turunnya ayat disebut ....</b>",
       "pilihan_jawaban": [
-        "A. Munasabah",
-        "B. Nasikh",
-        "C. Mansukh",
-        "D. Asbabun nuzul",
-        "E. Mufradat"
+        "A. <i>Munasabah</i>",
+        "B. <i>Nasikh</i>",
+        "C. <i>Mansukh</i>",
+        "D. <i>Asbabun nuzul</i>",
+        "E. <i>Mufradat</i>"
       ],
-      "kunci_jawaban": "D"
+      "kunci_jawaban": "^t5@l"
     },
     {
       "id_soal": 26,
-      "teks_pertanyaan": "Seorang sahabat mempelajari ayat yang turun ketika Nabi Muhammad ﷺ berada di Tabuk setelah hijrah. Berdasarkan pendapat jumhur ulama, ayat tersebut termasuk ....",
+      "teks_pertanyaan": "Seorang sahabat mempelajari ayat yang turun ketika Nabi Muhammad ﷺ berada di Tabuk setelah hijrah.<br><br><b>Berdasarkan pendapat <i>jumhur</i> ulama, ayat tersebut termasuk ....</b>",
       "pilihan_jawaban": [
         "A. Makkiyah karena turun di luar Madinah",
         "B. Makkiyah karena Nabi sedang bepergian",
@@ -316,11 +316,11 @@
         "D. Makkiyah karena bukan di Masjid Nabawi",
         "E. Tidak dapat dikategorikan"
       ],
-      "kunci_jawaban": "C"
+      "kunci_jawaban": "æ4y&f"
     },
     {
       "id_soal": 27,
-      "teks_pertanyaan": "Seorang mufasir menemukan ayat yang membahas tentang hukum waris dan pembagian harta peninggalan. Berdasarkan ciri umum kandungannya, ayat tersebut cenderung termasuk ....",
+      "teks_pertanyaan": "Seorang mufasir menemukan ayat yang membahas tentang hukum waris dan pembagian harta peninggalan.<br><br><b>Berdasarkan ciri umum kandungannya, ayat tersebut cenderung termasuk ....</b>",
       "pilihan_jawaban": [
         "A. Makkiyah",
         "B. Madaniyah",
@@ -328,11 +328,11 @@
         "D. Ayat sumpah",
         "E. Ayat pembuka surah"
       ],
-      "kunci_jawaban": "B"
+      "kunci_jawaban": "ø9w@h"
     },
     {
       "id_soal": 28,
-      "teks_pertanyaan": "Mengapa seruan <bdi>يَا أَيُّهَا الَّذِينَ آمَنُوا</bdi> banyak ditemukan dalam surah Madaniyah?",
+      "teks_pertanyaan": "<b>Mengapa seruan <bdi>يَا أَيُّهَا الَّذِينَ آمَنُوا</bdi> banyak ditemukan dalam surah Madaniyah?</b>",
       "pilihan_jawaban": [
         "A. Karena hanya orang Quraisy yang beriman",
         "B. Karena seluruh penduduk Makkah telah beriman",
@@ -340,11 +340,11 @@
         "D. Karena ayat Madaniyah tidak membahas akidah",
         "E. Karena semua surah Madaniyah membahas peperangan"
       ],
-      "kunci_jawaban": "C"
+      "kunci_jawaban": "‡5q*r"
     },
     {
       "id_soal": 29,
-      "teks_pertanyaan": "Perhatikan pernyataan berikut!<br>1. Menekankan tauhid dan keimanan.<br>2. Banyak membahas hukum waris.<br>3. Mengandung kisah para nabi terdahulu.<br>4. Banyak membahas kehidupan sosial masyarakat.<br><br>Ciri-ciri yang lebih dominan pada surah Makkiyah ditunjukkan oleh nomor ....",
+      "teks_pertanyaan": "Perhatikan pernyataan berikut!<br>1. Menekankan tauhid dan keimanan.<br>2. Banyak membahas hukum waris.<br>3. Mengandung kisah para nabi terdahulu.<br>4. Banyak membahas kehidupan sosial masyarakat.<br><br><b>Ciri-ciri yang lebih dominan pada surah Makkiyah ditunjukkan oleh nomor ....</b>",
       "pilihan_jawaban": [
         "A. 1 dan 2",
         "B. 1 dan 3",
@@ -352,11 +352,11 @@
         "D. 2 dan 4",
         "E. 3 dan 4"
       ],
-      "kunci_jawaban": "B"
+      "kunci_jawaban": "¶2m$p"
     },
     {
       "id_soal": 30,
-      "teks_pertanyaan": "QS. Al-Baqarah ayat 183 menjelaskan kewajiban berpuasa. Ayat tersebut termasuk Madaniyah karena ....",
+      "teks_pertanyaan": "QS. Al-Baqarah ayat 183 menjelaskan kewajiban berpuasa.<br><br><b>Ayat tersebut termasuk Madaniyah karena ....</b>",
       "pilihan_jawaban": [
         "A. Membahas sejarah bangsa Arab",
         "B. Mengandung kisah Nabi terdahulu",
@@ -364,23 +364,23 @@
         "D. Menggunakan kalimat pendek",
         "E. Tidak memiliki hubungan dengan syariat"
       ],
-      "kunci_jawaban": "C"
+      "kunci_jawaban": "%w6^b"
     },
     {
       "id_soal": 31,
-      "teks_pertanyaan": "Seorang ulama menafsirkan ayat dengan menjelaskan maknanya melalui ayat lain yang memiliki keterkaitan. Sumber penafsiran tersebut termasuk ....",
+      "teks_pertanyaan": "Seorang ulama menafsirkan ayat dengan menjelaskan maknanya melalui ayat lain yang memiliki keterkaitan.<br><br><b>Sumber penafsiran tersebut termasuk ....</b>",
       "pilihan_jawaban": [
-        "A. Tafsir bil Ra'yi tanpa dasar",
-        "B. Tafsir bil Ma'tsur",
+        "A. Tafsir <i>bil Ra'yi</i> tanpa dasar",
+        "B. Tafsir <i>bil Ma'tsur</i>",
         "C. Tafsir berdasarkan cerita",
         "D. Tafsir berdasarkan adat",
         "E. Tafsir berdasarkan pendapat pribadi"
       ],
-      "kunci_jawaban": "B"
+      "kunci_jawaban": "&z1%n"
     },
     {
       "id_soal": 32,
-      "teks_pertanyaan": "Mengapa tafsir bil Ra'yi tidak boleh dilakukan tanpa penguasaan ilmu yang memadai?",
+      "teks_pertanyaan": "<b>Mengapa tafsir <i>bil Ra'yi</i> <u>tidak</u> boleh dilakukan tanpa penguasaan ilmu yang memadai?</b>",
       "pilihan_jawaban": [
         "A. Karena semua hasil ijtihad pasti salah",
         "B. Karena Al-Qur'an tidak boleh dipelajari",
@@ -388,35 +388,35 @@
         "D. Karena hanya sahabat yang boleh membaca Al-Qur'an",
         "E. Karena bahasa Arab tidak penting dalam tafsir"
       ],
-      "kunci_jawaban": "C"
+      "kunci_jawaban": "£1t~g"
     },
     {
       "id_soal": 33,
-      "teks_pertanyaan": "Perhatikan kegiatan berikut!<br>1. Menjelaskan arti kata-kata dalam ayat.<br>2. Menguraikan sebab turunnya ayat.<br>3. Menjelaskan hukum yang terkandung dalam ayat.<br>4. Menjelaskan ayat berdasarkan urutan mushaf.<br><br>Kegiatan tersebut merupakan karakteristik metode ....",
+      "teks_pertanyaan": "Perhatikan kegiatan berikut!<br>1. Menjelaskan arti kata-kata dalam ayat.<br>2. Menguraikan sebab turunnya ayat.<br>3. Menjelaskan hukum yang terkandung dalam ayat.<br>4. Menjelaskan ayat berdasarkan urutan mushaf.<br><br><b>Kegiatan tersebut merupakan karakteristik metode ....</b>",
       "pilihan_jawaban": [
         "A. Tafsir tematik",
-        "B. Tafsir ijmali",
-        "C. Tafsir Tahlili",
-        "D. Tafsir bil Ra'yi saja",
+        "B. Tafsir <i>ijmali</i>",
+        "C. Tafsir <i>Tahlili</i>",
+        "D. Tafsir <i>bil Ra'yi</i> saja",
         "E. Tafsir perbandingan saja"
       ],
-      "kunci_jawaban": "C"
+      "kunci_jawaban": "¬8c$j"
     },
     {
       "id_soal": 34,
-      "teks_pertanyaan": "Seorang peneliti menafsirkan QS. An-Nahl ayat 44 dengan menjelaskan arti kata <bdi>الذكر</bdi>, konteks ayat, tugas Nabi, dan pendapat ulama mengenai sunnah. Metode yang digunakan adalah ....",
+      "teks_pertanyaan": "Seorang peneliti menafsirkan QS. An-Nahl ayat 44 dengan menjelaskan arti kata <bdi>الذكر</bdi>, konteks ayat, tugas Nabi, dan pendapat ulama mengenai sunnah.<br><br><b>Metode yang digunakan adalah ....</b>",
       "pilihan_jawaban": [
         "A. Metode tematik",
-        "B. Metode ijmali",
-        "C. Metode Tahlili",
+        "B. Metode <i>ijmali</i>",
+        "C. Metode <i>Tahlili</i>",
         "D. Metode sejarah",
         "E. Metode perbandingan"
       ],
-      "kunci_jawaban": "C"
+      "kunci_jawaban": "æ4y&f"
     },
     {
       "id_soal": 35,
-      "teks_pertanyaan": "Salah satu manfaat mengetahui nasikh dan mansukh dalam kajian Al-Qur'an adalah ....",
+      "teks_pertanyaan": "<b>Salah satu manfaat mengetahui <i>nasikh</i> dan <i>mansukh</i> dalam kajian Al-Qur'an adalah ....</b>",
       "pilihan_jawaban": [
         "A. Mengetahui jumlah surah Makkiyah",
         "B. Mengetahui nama-nama sahabat",
@@ -424,11 +424,11 @@
         "D. Mengetahui panjang setiap ayat",
         "E. Menentukan jumlah halaman Al-Qur'an"
       ],
-      "kunci_jawaban": "C"
+      "kunci_jawaban": "‡5q*r"
     },
     {
       "id_soal": 36,
-      "teks_pertanyaan": "Dalam ilmu tafsir, istilah munasabah berarti ....",
+      "teks_pertanyaan": "<b>Dalam ilmu tafsir, istilah <i>munasabah</i> berarti ....</b>",
       "pilihan_jawaban": [
         "A. Sebab turunnya ayat",
         "B. Ayat yang menghapus hukum",
@@ -436,23 +436,23 @@
         "D. Keterkaitan antara ayat atau surah",
         "E. Cara membaca huruf hijaiyah"
       ],
-      "kunci_jawaban": "D"
+      "kunci_jawaban": "€3v%x"
     },
     {
       "id_soal": 37,
-      "teks_pertanyaan": "Seorang siswa ingin mengetahui latar belakang suatu ayat diturunkan. Cabang ilmu yang perlu dipelajarinya adalah ....",
+      "teks_pertanyaan": "Seorang siswa ingin mengetahui latar belakang suatu ayat diturunkan.<br><br><b>Cabang ilmu yang perlu dipelajarinya adalah ....</b>",
       "pilihan_jawaban": [
         "A. Ilmu tajwid",
-        "B. Ilmu qira'at",
-        "C. Asbabun nuzul",
-        "D. Ilmu faraid",
-        "E. Ilmu nahwu saja"
+        "B. Ilmu <i>qira'at</i>",
+        "C. <i>Asbabun nuzul</i>",
+        "D. Ilmu <i>faraid</i>",
+        "E. Ilmu <i>nahwu</i> saja"
       ],
-      "kunci_jawaban": "C"
+      "kunci_jawaban": "%w6^b"
     },
     {
       "id_soal": 38,
-      "teks_pertanyaan": "Perhatikan pernyataan berikut!<br>1. Tafsir bil Ma'tsur bersumber dari riwayat.<br>2. Tafsir bil Ra'yi menggunakan ijtihad.<br>3. Tafsir bil Ra'yi boleh dilakukan tanpa kaidah.<br>4. Tafsir bil Ma'tsur bersumber dari hadis Nabi.<br><br>Pernyataan yang benar adalah ....",
+      "teks_pertanyaan": "Perhatikan pernyataan berikut!<br>1. Tafsir <i>bil Ma'tsur</i> bersumber dari riwayat.<br>2. Tafsir <i>bil Ra'yi</i> menggunakan ijtihad.<br>3. Tafsir <i>bil Ra'yi</i> boleh dilakukan tanpa kaidah.<br>4. Tafsir <i>bil Ma'tsur</i> bersumber dari hadis Nabi.<br><br><b>Pernyataan yang benar adalah ....</b>",
       "pilihan_jawaban": [
         "A. 1 dan 3",
         "B. 2 dan 3",
@@ -460,11 +460,11 @@
         "D. 1, 2, dan 4",
         "E. 1, 2, 3, dan 4"
       ],
-      "kunci_jawaban": "D"
+      "kunci_jawaban": "±7d*m"
     },
     {
       "id_soal": 39,
-      "teks_pertanyaan": "Kitab Jāmi' al-Bayān fī Ta'wīl al-Qur'ān merupakan karya tafsir yang disusun oleh ....",
+      "teks_pertanyaan": "<b>Kitab <i>Jāmi' al-Bayān fī Ta'wīl al-Qur'ān</i> merupakan karya tafsir yang disusun oleh ....</b>",
       "pilihan_jawaban": [
         "A. Imam Bukhari",
         "B. Imam Muslim",
@@ -472,11 +472,11 @@
         "D. Imam Abu Dawud",
         "E. Imam An-Nasa'i"
       ],
-      "kunci_jawaban": "C"
+      "kunci_jawaban": "£1t~g"
     },
     {
       "id_soal": 40,
-      "teks_pertanyaan": "Dakwah Nabi Muhammad ﷺ pada fase Makkah lebih menekankan penguatan akidah. Hal ini menunjukkan bahwa ....",
+      "teks_pertanyaan": "Dakwah Nabi Muhammad ﷺ pada fase Makkah lebih menekankan penguatan akidah.<br><br><b>Hal ini menunjukkan bahwa ....</b>",
       "pilihan_jawaban": [
         "A. Syariat Islam tidak pernah diajarkan",
         "B. Masyarakat Madinah belum mengenal Islam",
@@ -484,11 +484,11 @@
         "D. Semua hukum Islam hanya berlaku di Makkah",
         "E. Dakwah Nabi hanya ditujukan kepada kaum Quraisy"
       ],
-      "kunci_jawaban": "C"
+      "kunci_jawaban": "¬8c$j"
     },
     {
       "id_soal": 41,
-      "teks_pertanyaan": "Seorang peneliti menemukan sebuah ayat yang turun setelah hijrah, tetapi lokasi turunnya berada di luar Kota Madinah. Menurut pendapat jumhur ulama, klasifikasi ayat tersebut adalah ....",
+      "teks_pertanyaan": "Seorang peneliti menemukan sebuah ayat yang turun setelah hijrah, tetapi lokasi turunnya berada di luar Kota Madinah.<br><br><b>Menurut pendapat <i>jumhur</i> ulama, klasifikasi ayat tersebut adalah ....</b>",
       "pilihan_jawaban": [
         "A. Makkiyah karena tidak turun di Madinah",
         "B. Makkiyah karena Nabi sedang dalam perjalanan",
@@ -496,11 +496,11 @@
         "D. Madaniyah karena tolok ukurnya adalah waktu setelah hijrah",
         "E. Makkiyah karena tempat turunnya bukan Madinah"
       ],
-      "kunci_jawaban": "D"
+      "kunci_jawaban": "ð2h#p"
     },
     {
       "id_soal": 42,
-      "teks_pertanyaan": "Perhatikan beberapa pernyataan berikut!<br>1. Makkiyah ditentukan berdasarkan waktu sebelum hijrah.<br>2. Madaniyah ditentukan berdasarkan waktu setelah hijrah.<br>3. Makkiyah hanya ayat yang turun di Masjidil Haram.<br>4. Madaniyah hanya ayat yang turun di Masjid Nabawi.<br><br>Menurut jumhur ulama, pernyataan yang tepat adalah ....",
+      "teks_pertanyaan": "Perhatikan beberapa pernyataan berikut!<br>1. Makkiyah ditentukan berdasarkan waktu sebelum hijrah.<br>2. Madaniyah ditentukan berdasarkan waktu setelah hijrah.<br>3. Makkiyah hanya ayat yang turun di Masjidil Haram.<br>4. Madaniyah hanya ayat yang turun di Masjid Nabawi.<br><br><b>Menurut <i>jumhur</i> ulama, pernyataan yang tepat adalah ....</b>",
       "pilihan_jawaban": [
         "A. 1 dan 3",
         "B. 2 dan 4",
@@ -508,59 +508,59 @@
         "D. 1, 2, dan 3",
         "E. 2, 3, dan 4"
       ],
-      "kunci_jawaban": "C"
+      "kunci_jawaban": "æ4y&f"
     },
     {
       "id_soal": 43,
-      "teks_pertanyaan": "Seorang mufasir menafsirkan ayat Al-Qur'an dengan menggunakan hadis Nabi, kemudian memperkuat penjelasannya dengan perkataan sahabat dan tabi'in. Berdasarkan sumbernya, metode penafsiran tersebut termasuk ....",
+      "teks_pertanyaan": "Seorang mufasir menafsirkan ayat Al-Qur'an dengan menggunakan hadis Nabi, kemudian memperkuat penjelasannya dengan perkataan sahabat dan <i>tabi'in</i>.<br><br><b>Berdasarkan sumbernya, metode penafsiran tersebut termasuk ....</b>",
       "pilihan_jawaban": [
-        "A. Tafsir bil Ra'yi yang bebas",
+        "A. Tafsir <i>bil Ra'yi</i> yang bebas",
         "B. Tafsir berdasarkan filsafat",
-        "C. Tafsir bil Ma'tsur",
+        "C. Tafsir <i>bil Ma'tsur</i>",
         "D. Tafsir berdasarkan adat istiadat",
         "E. Tafsir berdasarkan pendapat pribadi"
       ],
-      "kunci_jawaban": "C"
+      "kunci_jawaban": "‡5q*r"
     },
     {
       "id_soal": 44,
-      "teks_pertanyaan": "Dalam sebuah penelitian, ditemukan bahwa seorang mufasir menafsirkan ayat berdasarkan pemahaman bahasa Arab, kaidah syariat, hadis, dan prinsip akidah yang benar. Penafsiran tersebut dapat dikategorikan sebagai ....",
+      "teks_pertanyaan": "Dalam sebuah penelitian, ditemukan bahwa seorang mufasir menafsirkan ayat berdasarkan pemahaman bahasa Arab, kaidah syariat, hadis, dan prinsip akidah yang benar.<br><br><b>Penafsiran tersebut dapat dikategorikan sebagai ....</b>",
       "pilihan_jawaban": [
-        "A. Tafsir bil Ra'yi yang terlarang",
+        "A. Tafsir <i>bil Ra'yi</i> yang terlarang",
         "B. Tafsir tanpa sumber",
         "C. Tafsir berdasarkan hawa nafsu",
-        "D. Tafsir bil Ra'yi yang dapat diterima berdasarkan kaidah keilmuan",
+        "D. Tafsir <i>bil Ra'yi</i> yang dapat diterima berdasarkan kaidah keilmuan",
         "E. Tafsir yang tidak membutuhkan ilmu Al-Qur'an"
       ],
-      "kunci_jawaban": "D"
+      "kunci_jawaban": "†8n~y"
     },
     {
       "id_soal": 45,
-      "teks_pertanyaan": "Perhatikan langkah-langkah berikut!<br>1. Membaca ayat yang akan ditafsirkan.<br>2. Menjelaskan kosakata penting.<br>3. Menguraikan kandungan makna ayat.<br>4. Menjelaskan asbabun nuzul jika ada.<br>5. Mengkaji hukum dan hikmah ayat.<br>6. Menyimpulkan pesan utama ayat.<br><br>Urutan tersebut merupakan prosedur yang sesuai dengan metode ....",
+      "teks_pertanyaan": "Perhatikan langkah-langkah berikut!<br>1. Membaca ayat yang akan ditafsirkan.<br>2. Menjelaskan kosakata penting.<br>3. Menguraikan kandungan makna ayat.<br>4. Menjelaskan <i>asbabun nuzul</i> jika ada.<br>5. Mengkaji hukum dan hikmah ayat.<br>6. Menyimpulkan pesan utama ayat.<br><br><b>Urutan tersebut merupakan prosedur yang sesuai dengan metode ....</b>",
       "pilihan_jawaban": [
         "A. Tafsir tematik",
-        "B. Tafsir ijmali",
+        "B. Tafsir <i>ijmali</i>",
         "C. Tafsir perbandingan",
-        "D. Tafsir Tahlili",
+        "D. Tafsir <i>Tahlili</i>",
         "E. Tafsir berdasarkan sejarah"
       ],
-      "kunci_jawaban": "D"
+      "kunci_jawaban": "^t5@l"
     },
     {
       "id_soal": 46,
-      "teks_pertanyaan": "Seorang mufasir menjelaskan suatu ayat secara mendalam, tetapi pembahasannya terlalu panjang sehingga pembaca kesulitan melihat hubungan ayat tersebut dengan tema besar Al-Qur'an. Keadaan ini menggambarkan ....",
+      "teks_pertanyaan": "Seorang mufasir menjelaskan suatu ayat secara mendalam, tetapi pembahasannya terlalu panjang sehingga pembaca kesulitan melihat hubungan ayat tersebut dengan tema besar Al-Qur'an.<br><br><b>Keadaan ini menggambarkan ....</b>",
       "pilihan_jawaban": [
-        "A. Kelebihan utama metode Tahlili",
+        "A. Kelebihan utama metode <i>Tahlili</i>",
         "B. Kesalahan dalam penulisan mushaf",
-        "C. Salah satu kekurangan metode Tahlili",
+        "C. Salah satu kekurangan metode <i>Tahlili</i>",
         "D. Kelemahan seluruh metode tafsir",
         "E. Ketidakmampuan memahami bahasa Arab"
       ],
-      "kunci_jawaban": "C"
+      "kunci_jawaban": "%w6^b"
     },
     {
       "id_soal": 47,
-      "teks_pertanyaan": "QS. Al-Isra' ayat 106 dan QS. Al-Furqan ayat 32 menjelaskan bahwa Al-Qur'an diturunkan secara berangsur-angsur. Hikmah utama dari proses tersebut sebagaimana dijelaskan dalam QS. Al-Furqan ayat 32 adalah ....",
+      "teks_pertanyaan": "QS. Al-Isra' ayat 106 dan QS. Al-Furqan ayat 32 menjelaskan bahwa Al-Qur'an diturunkan secara berangsur-angsur.<br><br><b>Hikmah utama dari proses tersebut sebagaimana dijelaskan dalam QS. Al-Furqan ayat 32 adalah ....</b>",
       "pilihan_jawaban": [
         "A. Agar manusia menghafal seluruh ayat dalam satu hari",
         "B. Agar hukum Islam tidak pernah berubah",
@@ -568,11 +568,11 @@
         "D. Untuk meneguhkan hati Nabi Muhammad ﷺ",
         "E. Agar seluruh ayat turun di satu tempat"
       ],
-      "kunci_jawaban": "D"
+      "kunci_jawaban": "€3v%x"
     },
     {
       "id_soal": 48,
-      "teks_pertanyaan": "Seorang siswa membandingkan fase dakwah Nabi di Makkah dan Madinah. Ia menyimpulkan bahwa fase Makkah menekankan pembinaan akidah, sedangkan fase Madinah menekankan pembentukan masyarakat dan penerapan syariat. Kesimpulan tersebut menunjukkan manfaat mempelajari Makkiyah dan Madaniyah dalam aspek ....",
+      "teks_pertanyaan": "Seorang siswa membandingkan fase dakwah Nabi di Makkah dan Madinah. Ia menyimpulkan bahwa fase Makkah menekankan pembinaan akidah, sedangkan fase Madinah menekankan pembentukan masyarakat dan penerapan syariat.<br><br><b>Kesimpulan tersebut menunjukkan manfaat mempelajari Makkiyah dan Madaniyah dalam aspek ....</b>",
       "pilihan_jawaban": [
         "A. Menentukan jumlah ayat setiap surah",
         "B. Menghafal seluruh nama sahabat",
@@ -580,31 +580,31 @@
         "D. Memahami perkembangan strategi dakwah Rasulullah ﷺ",
         "E. Menentukan urutan turunnya seluruh hadis"
       ],
-      "kunci_jawaban": "D"
+      "kunci_jawaban": "±7d*m"
     },
     {
       "id_soal": 49,
-      "teks_pertanyaan": "Dalam kajian tafsir, seorang peneliti menggabungkan pemahaman kosakata, struktur bahasa, sebab turunnya ayat, kandungan hukum, dan hubungan antarayat. Mengapa pendekatan tersebut sesuai dengan metode Tahlili?",
+      "teks_pertanyaan": "Dalam kajian tafsir, seorang peneliti menggabungkan pemahaman kosakata, struktur bahasa, sebab turunnya ayat, kandungan hukum, dan hubungan antarayat.<br><br><b>Mengapa pendekatan tersebut sesuai dengan metode <i>Tahlili</i>?</b>",
       "pilihan_jawaban": [
-        "A. Karena metode Tahlili hanya menjelaskan terjemahan ayat",
-        "B. Karena metode Tahlili menghindari pembahasan bahasa",
-        "C. Karena metode Tahlili hanya berfokus pada hukum",
-        "D. Karena metode Tahlili tidak membutuhkan sumber riwayat",
-        "E. Karena metode Tahlili menguraikan berbagai aspek ayat secara terperinci sesuai urutan mushaf"
+        "A. Karena metode <i>Tahlili</i> hanya menjelaskan terjemahan ayat",
+        "B. Karena metode <i>Tahlili</i> menghindari pembahasan bahasa",
+        "C. Karena metode <i>Tahlili</i> hanya berfokus pada hukum",
+        "D. Karena metode <i>Tahlili</i> tidak membutuhkan sumber riwayat",
+        "E. Karena metode <i>Tahlili</i> menguraikan berbagai aspek ayat secara terperinci sesuai urutan mushaf"
       ],
-      "kunci_jawaban": "E"
+      "kunci_jawaban": "Ω4z!s"
     },
     {
-  "id_soal": 50,
-  "teks_pertanyaan": "Seorang penafsir menyimpulkan bahwa semua ayat yang mengandung seruan <bdi>يَا أَيُّهَا الَّذِينَ آمَنُوا</bdi> pasti Madaniyah, dan semua ayat yang mengandung <bdi>يَا أَيُّهَا النَّاسُ</bdi> pasti Makkiyah. Bagaimana penilaian yang paling tepat terhadap kesimpulan tersebut?",
-  "pilihan_jawaban": [
-    "A. Benar sepenuhnya karena seruan merupakan satu-satunya dasar klasifikasi",
-    "B. Benar karena setiap ayat memiliki pola bahasa yang sama",
-    "C. Salah karena tidak ada perbedaan antara Makkiyah dan Madaniyah",
-    "D. Kurang tepat karena ciri-ciri tersebut hanya merupakan kecenderungan umum, sedangkan tolok ukur utama jumhur adalah waktu hijrah",
-    "E. Salah karena klasifikasi hanya ditentukan berdasarkan panjang pendeknya ayat"
-  ],
-  "kunci_jawaban": "D"
-}
+      "id_soal": 50,
+      "teks_pertanyaan": "Seorang penafsir menyimpulkan bahwa semua ayat yang mengandung seruan <bdi>يَا أَيُّهَا الَّذِينَ آمَنُوا</bdi> pasti Madaniyah, dan semua ayat yang mengandung <bdi>يَا أَيُّهَا النَّاسُ</bdi> pasti Makkiyah.<br><br><b>Bagaimana penilaian yang paling tepat terhadap kesimpulan tersebut?</b>",
+      "pilihan_jawaban": [
+        "A. Benar sepenuhnya karena seruan merupakan satu-satunya dasar klasifikasi",
+        "B. Benar karena setiap ayat memiliki pola bahasa yang sama",
+        "C. Salah karena tidak ada perbedaan antara Makkiyah dan Madaniyah",
+        "D. Kurang tepat karena ciri-ciri tersebut hanya merupakan kecenderungan umum, sedangkan tolok ukur utama <i>jumhur</i> adalah waktu hijrah",
+        "E. Salah karena klasifikasi hanya ditentukan berdasarkan panjang pendeknya ayat"
+      ],
+      "kunci_jawaban": "ð2h#p"
+    }
   ]
 }
