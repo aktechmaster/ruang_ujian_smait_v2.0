@@ -120,7 +120,7 @@
       "pilihan_jawaban": [
         "A. Sistem menyerap kalor dari lingkungan",
         "B. Terjadi reaksi eksoterm",
-        "C. Sistem melepaskan kalor",
+        "C. Sistem melepas kalor",
         "D. Terjadi reaksi netralisasi",
         "E. Entalpi produk lebih kecil dari entalpi reaktan"
       ],
@@ -128,7 +128,8 @@
     },
     {
       "id_soal": 11,
-      "teks_pertanyaan": "Diketahui diagram Hukum Hess berikut!<br><img src="Images/SAS_1/images_KIM_11/11.png" alt=\"Diagram Hukum Hess\"><br>Berdasarkan diagram di atas, hubungan antara ΔH<sub>1</sub>, ΔH<sub>2</sub>, dan ΔH<sub>3</sub> adalah ...",
+      "gambar": "Images/SAS_1/images_KIM_11/11.png",
+      "teks_pertanyaan": "Diketahui diagram Hukum Hess berikut!<br>Berdasarkan diagram di atas, hubungan antara ΔH<sub>1</sub>, ΔH<sub>2</sub>, dan ΔH<sub>3</sub> adalah ...",
       "pilihan_jawaban": [
         "A. ΔH<sub>1</sub> = ΔH<sub>2</sub> + ΔH<sub>3</sub>",
         "B. ΔH<sub>1</sub> = ΔH<sub>2</sub> - ΔH<sub>3</sub>",
@@ -152,7 +153,7 @@
     },
     {
       "id_soal": 13,
-      "teks_pertanyaan": "Jika logam magnesium direaksikan dengan asam klorida encer di dalam tabung reaksi yang tersumbat rapat, gas hidrogen yang dihasilkan di dalam sistem tidak dapat meninggalkan sistem. Akan tetapi, perambatan kalor meninggalkan sistem tetap terjadi melalui dinding tabung reaksi. Percobaan ini termasuk ke dalam ...",
+      "teks_pertanyaan": "Jika logam magnesium direaksikan dengan asam klorida encer di dalam tabung reaksi yang tersumbat rapat, gas hidrogen yang dihasilkan di dalam sistem tidak dapat meninggalkan sistem. Akan tetapi, perubahan kalor meninggalkan sistem tetap terjadi melalui dinding tabung reaksi. Percobaan ini termasuk ke dalam ...",
       "pilihan_jawaban": [
         "A. Sistem terbuka",
         "B. Sistem tertutup",
@@ -200,7 +201,8 @@
     },
     {
       "id_soal": 17,
-      "teks_pertanyaan": "Perhatikan gambar siklus berikut!<br><img src=\"SAS_1_KIM_17.png\" alt=\"Siklus Hukum Hess\"><br>Dari diagram tersebut, harga x adalah ... kJ.",
+      "gambar": "Images/SAS_1/images_KIM_11/17.png",
+      "teks_pertanyaan": "Perhatikan gambar siklus berikut!<br>Dari diagram tersebut, harga x adalah ... kJ.",
       "pilihan_jawaban": [
         "A. -203",
         "B. +203",
@@ -248,7 +250,8 @@
     },
     {
       "id_soal": 21,
-      "teks_pertanyaan": "Data nilai energi ikatan rata-rata diketahui sebagai berikut.<br><table border=\"1\"><tr><th>Ikatan</th><th>Energi Ikatan (kJ mol<sup>-1</sup>)</th></tr><tr><td>C–H</td><td>410</td></tr><tr><td>Br–Br</td><td>193</td></tr><tr><td>C–Br</td><td>267</td></tr><tr><td>H–Br</td><td>363</td></tr></table><br>Perhatikan reaksi berikut!<br>CH<sub>3</sub>Br(g) + Br<sub>2</sub>(g) → CH<sub>2</sub>Br<sub>2</sub>(g) + HBr(g)<br><img src=\"SAS_1_KIM_21.png\" alt=\"Struktur Reaksi\"><br>Nilai entalpi reaksi di atas adalah ...",
+      "gambar": "Images/SAS_1/images_KIM_11/21.png",
+      "teks_pertanyaan": "Perhatikan data energi ikatan rata-rata berikut!<br>Perhatikan reaksi berikut!<br>CH<sub>3</sub>Br(g) + Br<sub>2</sub>(g) → CH<sub>2</sub>Br<sub>2</sub>(g) + HBr(g)<br>Nilai entalpi reaksi di atas adalah ...",
       "pilihan_jawaban": [
         "A. +27 kJ mol<sup>-1</sup>",
         "B. -27 kJ mol<sup>-1</sup>",
@@ -320,7 +323,8 @@
     },
     {
       "id_soal": 27,
-      "teks_pertanyaan": "Perhatikan gambar berikut!<br><img src=\"SAS_1_KIM_27.png\" alt=\"Diagram Tingkat Energi\"><br>Nilai ΔH<sub>2</sub> pada diagram tersebut adalah ...",
+      "gambar": "Images/SAS_1/images_KIM_11/27.png",
+      "teks_pertanyaan": "Perhatikan gambar berikut!<br>Nilai ΔH<sub>2</sub> pada diagram tersebut adalah ...",
       "pilihan_jawaban": [
         "A. -99 kJ",
         "B. +99 kJ",
@@ -372,7 +376,7 @@
       "pilihan_jawaban": [
         "A. Hukum Hess",
         "B. Kalorimeter",
-        "C. Entalpi pembentukan standar",
+        "C. Enthalpi pembentukan standar",
         "D. Energi ikatan rata-rata",
         "E. Termodinamika"
       ],
@@ -404,7 +408,8 @@
     },
     {
       "id_soal": 34,
-      "teks_pertanyaan": "Perhatikan diagram tingkat energi berikut!<br><img src=\"SAS_1_KIM_34.png\" alt=\"Diagram Tingkat Energi\"><br>Dari diagram tersebut, harga ΔH<sub>1</sub> adalah",
+      "gambar": "Images/SAS_1/images_KIM_11/34.png",
+      "teks_pertanyaan": "Perhatikan diagram tingkat energi berikut!<br>Dari diagram tersebut, harga ΔH<sub>1</sub> adalah",
       "pilihan_jawaban": [
         "A. -788 kJ",
         "B. +222 kJ",
@@ -464,7 +469,8 @@
     },
     {
       "id_soal": 39,
-      "teks_pertanyaan": "Perhatikan diagram siklus Hess berikut!<br><img src=\"SAS_1_KIM_39.png\" alt=\"Diagram Siklus Hess\"><br>Berdasarkan diagram tersebut, nilai ΔH<sub>1</sub> adalah ...",
+      "gambar": "Images/SAS_1/images_KIM_11/39.png",
+      "teks_pertanyaan": "Perhatikan diagram siklus Hess berikut!<br>Berdasarkan diagram tersebut, nilai ΔH<sub>1</sub> adalah ...",
       "pilihan_jawaban": [
         "A. +790,4 kJ",
         "B. -289,2 kJ",
