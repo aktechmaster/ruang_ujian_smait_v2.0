@@ -251,7 +251,7 @@
     {
       "id_soal": 21,
       "gambar": "Images/SAS_1/images_KIM_11/21.png",
-      "teks_pertanyaan": "Perhatikan data energi ikatan rata-rata berikut!<br>Perhatikan reaksi berikut!<br>CH<sub>3</sub>Br(g) + Br<sub>2</sub>(g) → CH<sub>2</sub>Br<sub>2</sub>(g) + HBr(g)<br>Nilai entalpi reaksi di atas adalah ...",
+      "teks_pertanyaan": "Data nilai energi ikatan rata-rata diketahui sebagai berikut.<br><br><table border=\"1\"><tr><th>Ikatan</th><th>Energi Ikatan (kJ mol<sup>-1</sup>)</th></tr><tr><td>C–H</td><td>410</td></tr><tr><td>Br–Br</td><td>193</td></tr><tr><td>C–Br</td><td>267</td></tr><tr><td>H–Br</td><td>363</td></tr></table><br>Perhatikan reaksi berikut!<br>CH<sub>3</sub>Br(g) + Br<sub>2</sub>(g) → CH<sub>2</sub>Br<sub>2</sub>(g) + HBr(g)<br><br><b>Nilai entalpi reaksi di atas adalah ....</b>",
       "pilihan_jawaban": [
         "A. +27 kJ mol<sup>-1</sup>",
         "B. -27 kJ mol<sup>-1</sup>",
