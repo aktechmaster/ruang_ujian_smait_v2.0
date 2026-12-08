@@ -1,0 +1,610 @@
+{
+  "metadata": {
+    "mata_pelajaran": "Seni Budaya",
+    "jenis_ujian": "SAS_1",
+    "jumlah_soal": 50,
+    "durasi_menit": 90
+  },
+  "bank_soal": [
+    {
+      "id_soal": 1,
+      "teks_pertanyaan": "Urutan tempo dari yang paling lambat menuju lebih cepat yang tepat adalah ...",
+      "pilihan_jawaban": [
+        "A. Vivace, Presto, Allegro, Moderato",
+        "B. Largo, Lento, Adagio, Andante",
+        "C. Presto, Vivace, Allegro, Largo",
+        "D. Andante, Adagio, Lento, Largo",
+        "E. Allegro, Moderato, Andante, Largo"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 2,
+      "teks_pertanyaan": "Ayu memainkan suling bambu dalam pentas seni sekolah. Guru menjelaskan bahwa suara suling dihasilkan dari getaran udara di dalam tabung bambu. Berdasarkan sumber bunyinya, suling termasuk alat musik ...",
+      "pilihan_jawaban": [
+        "A. Kordofon",
+        "B. Idiofon",
+        "C. Aerofon",
+        "D. Elektrofon",
+        "E. Membranofon"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 3,
+      "teks_pertanyaan": "Ciri khas musik dangdut yang paling menonjol terletak pada dentuman alat musik ...",
+      "pilihan_jawaban": [
+        "A. Biola dan cello",
+        "B. Tabla, gendang, atau ketipung",
+        "C. Gitar listrik dan drum set",
+        "D. Saksofon dan terompet",
+        "E. Ukulele dan cak"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 4,
+      "teks_pertanyaan": "Lagu dengan nuansa titi laras pelog adalah ...",
+      "pilihan_jawaban": [
+        "A. Janger",
+        "B. Lir Ilir",
+        "C. Cing Cangkeling",
+        "D. Bagimu Negeri",
+        "E. Gundul-Gundul Pacul"
+      ],
+      "kunci_jawaban": "E"
+    },
+    {
+      "id_soal": 5,
+      "teks_pertanyaan": "Dalam latihan band, Arman memainkan akor C mayor, yaitu nada C, E, dan G dibunyikan bersamaan. Hasilnya terdengar enak dan serasi di telinga. Paduan beberapa nada yang dibunyikan bersamaan seperti itu disebut ...",
+      "pilihan_jawaban": [
+        "A. Timbre",
+        "B. Tempo",
+        "C. Melodi",
+        "D. Harmoni",
+        "E. Dinamika"
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 6,
+      "teks_pertanyaan": "Drama musikal adalah pertunjukan teater yang menggabungkan akting dan dialog dengan ...",
+      "pilihan_jawaban": [
+        "A. Arsitektur serta desain",
+        "B. Sastra serta puisi",
+        "C. Film serta animasi",
+        "D. Lukis serta patung",
+        "E. Tari serta musik"
+      ],
+      "kunci_jawaban": "E"
+    },
+    {
+      "id_soal": 7,
+      "teks_pertanyaan": "Tanda birama 3/4 berarti ...",
+      "pilihan_jawaban": [
+        "A. Empat ketukan tiap birama",
+        "B. Dua ketukan tiap birama",
+        "C. Enam ketukan tiap birama",
+        "D. Tiga ketukan tiap birama",
+        "E. Lima ketukan tiap birama"
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 8,
+      "teks_pertanyaan": "Tangga nada yang tersusun dari tujuh buah nada dengan jarak antarnada berupa 1 dan ½ disebut tangga nada ...",
+      "pilihan_jawaban": [
+        "A. Atonal",
+        "B. Diatonis",
+        "C. Kromatis",
+        "D. Modal",
+        "E. Pentatonis"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 9,
+      "teks_pertanyaan": "Tangga nada diatonis minor memiliki sifat kurang bersemangat dan cenderung sedih, serta diawali dan diakhiri dengan nada ...",
+      "pilihan_jawaban": [
+        "A. DO (1)",
+        "B. SOL (5)",
+        "C. FA (4)",
+        "D. SI (7)",
+        "E. LA (6)"
+      ],
+      "kunci_jawaban": "E"
+    },
+    {
+      "id_soal": 10,
+      "teks_pertanyaan": "Saat pentas budaya, Dewi menari tanpa diiringi musik karena alat musiknya rusak. Penonton merasa tarian itu terasa hampa dan kurang hidup. Hal ini menunjukkan bahwa salah satu fungsi musik adalah sebagai ...",
+      "pilihan_jawaban": [
+        "A. Sarana pendidikan",
+        "B. Sarana pelestarian",
+        "C. Sarana hiburan",
+        "D. Sarana pemersatu",
+        "E. Pendukung seni lainnya"
+      ],
+      "kunci_jawaban": "E"
+    },
+    {
+      "id_soal": 11,
+      "teks_pertanyaan": "Istilah musik yang mengacu pada teori bentuk musik klasik Eropa atau musik etnik lain sebagai dasar komposisinya, dan biasanya bertahan berabad-abad, disebut ...",
+      "pilihan_jawaban": [
+        "A. Musik dansa",
+        "B. Musik populer",
+        "C. Musik daerah",
+        "D. Musik komersial",
+        "E. Musik seni"
+      ],
+      "kunci_jawaban": "E"
+    },
+    {
+      "id_soal": 12,
+      "teks_pertanyaan": "Rumus tangga nada diatonik (ionian) adalah ...",
+      "pilihan_jawaban": [
+        "A. 1-1-1/2-1-1/2-1-1",
+        "B. 1-1-1-1/2-1-1-1/2",
+        "C. 1/2-1-1-1-1/2-1-1",
+        "D. 1-1-1/2-1-1-1-1/2",
+        "E. 1-1/2-1-1-1-1/2-1"
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 13,
+      "teks_pertanyaan": "Kelas XII IIPA akan menciptakan drama musikal untuk perpisahan sekolah. Ketua kelompok bingung harus memulai dari mana. Guru menyarankan agar langkah pertama yang dikerjakan adalah ...",
+      "pilihan_jawaban": [
+        "A. Menyusun naskah per adegan",
+        "B. Menentukan properti yang digunakan",
+        "C. Menentukan ide cerita dan membuat sinopsis",
+        "D. Menentukan gerak yang menunjang tema",
+        "E. Memilih pemain untuk peran utama"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 14,
+      "teks_pertanyaan": "Musik yang telah mendapat sentuhan teknologi modern, baik pada alat maupun cara penyajiannya, dan muncul setelah era musik klasik hingga sekarang disebut musik ...",
+      "pilihan_jawaban": [
+        "A. Tradisional",
+        "B. Daerah",
+        "C. Kontemporer",
+        "D. Modern",
+        "E. Klasik"
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 15,
+      "teks_pertanyaan": "Menurut Jamalus, musik adalah karya seni berupa bunyi yang mengungkapkan ...",
+      "pilihan_jawaban": [
+        "A. Prestasi dan jabatan pembuatnya",
+        "B. Pikiran dan perasaan pembuatnya",
+        "C. Sejarah dan budaya daerah pembuatnya",
+        "D. Keadaan alam di sekitar pembuatnya",
+        "E. Kebiasaan dan adat istiadat pembuatnya"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 16,
+      "teks_pertanyaan": "Unsur yang memberi identitas visual bagi karakter dan mendukung atmosfer pertunjukan adalah ...",
+      "pilihan_jawaban": [
+        "A. Kostum dan tata rias",
+        "B. Musik dan orkestrasi",
+        "C. Pencahayaan dan efek suara",
+        "D. Set dan desain panggung",
+        "E. Naskah dan dialog"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 17,
+      "teks_pertanyaan": "Penguasaan sirkulasi pernapasan untuk bernyanyi serta pembagian atau pemutusan kalimat lagu dalam teknik olah vokal disebut ...",
+      "pilihan_jawaban": [
+        "A. Artikulasi",
+        "B. Vibrasi",
+        "C. Phrasering",
+        "D. Intonasi",
+        "E. Resonansi"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 18,
+      "teks_pertanyaan": "Tiga jenis pola irama adalah ...",
+      "pilihan_jawaban": [
+        "A. Tinggi, sedang, dan sangat rendah",
+        "B. Rata, tidak menurun, dan menaik",
+        "C. Sangat cepat, tidak berulang, dan lambat",
+        "D. Tidak konstan, variatif, dan tidak bebas",
+        "E. Konstan, tidak konstan, dan berulang"
+      ],
+      "kunci_jawaban": "E"
+    },
+    {
+      "id_soal": 19,
+      "teks_pertanyaan": "Harmoni dalam musik secara spesifik adalah ilmu tentang ...",
+      "pilihan_jawaban": [
+        "A. Dinamika",
+        "B. Partitur",
+        "C. Tangga nada",
+        "D. Irama",
+        "E. Akor"
+      ],
+      "kunci_jawaban": "E"
+    },
+    {
+      "id_soal": 20,
+      "teks_pertanyaan": "Penemu tangga nada diatonis adalah ...",
+      "pilihan_jawaban": [
+        "A. Guido Aretinus d’Arezzo",
+        "B. Ludwig van Beethoven",
+        "C. Johann Sebastian Bach",
+        "D. Antonio Vivaldi",
+        "E. Wolfgang Amadeus Mozart"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 21,
+      "teks_pertanyaan": "Sebuah grup teater membuat pertunjukan drama musikal yang seluruh lagunya diambil dari lagu-lagu populer yang sudah dikenal masyarakat, bukan lagu baru ciptaan komposer. Jenis drama musikal tersebut disebut ...",
+      "pilihan_jawaban": [
+        "A. Rock opera",
+        "B. Jukebox musical",
+        "C. Operet",
+        "D. Kabaret",
+        "E. Musikal klasik"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 22,
+      "teks_pertanyaan": "Alat musik yang dimainkan dengan cara digesek adalah ...",
+      "pilihan_jawaban": [
+        "A. Suling",
+        "B. Drum",
+        "C. Gitar",
+        "D. Biola",
+        "E. Piano"
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 23,
+      "teks_pertanyaan": "Musik menumbuhkan rasa cinta tanah air melalui lagu perjuangan. Hal ini menunjukkan fungsi musik sebagai ...",
+      "pilihan_jawaban": [
+        "A. Sarana pendidikan",
+        "B. Sarana pemersatu",
+        "C. Sarana pelestarian",
+        "D. Sarana hiburan",
+        "E. Sarana promosi"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 24,
+      "teks_pertanyaan": "Rina berkunjung ke Bengkulu saat festival budaya berlangsung. Ia melihat sekelompok penabuh memukul alat musik berbentuk gendang besar untuk mengiringi tarian dan upacara adat. Seorang warga menjelaskan bahwa alat musik itu khas Bengkulu. Alat musik tersebut adalah ...",
+      "pilihan_jawaban": [
+        "A. Dol",
+        "B. Redap",
+        "C. Serunai",
+        "D. Kelintang",
+        "E. Gong"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 25,
+      "teks_pertanyaan": "Menurut Aristoteles, seni musik pada dasarnya merupakan curahan kekuatan dan penggambaran yang berasal dari ...",
+      "pilihan_jawaban": [
+        "A. Perhitungan matematis interval nada",
+        "B. Aturan baku notasi balok Eropa",
+        "C. Gerakan rasa pada rentetan suara berirama",
+        "D. Kebiasaan masyarakat kelas atas",
+        "E. Latihan pernapasan seorang vokalis"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 26,
+      "teks_pertanyaan": "Titi laras pelog terdiri dari nada ...",
+      "pilihan_jawaban": [
+        "A. Do, mi, fa, sol, si",
+        "B. Do, re, mi, sol, la",
+        "C. Do, re, fa, la, si",
+        "D. Do, re, mi, fa, sol",
+        "E. Do, re, mi, fa, la"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 27,
+      "teks_pertanyaan": "Musik tradisional Indonesia yang hidup di masyarakat secara turun-temurun dan merupakan perbendaharaan seni lokal, contohnya adalah ...",
+      "pilihan_jawaban": [
+        "A. Reggae, ska, dub",
+        "B. Gamelan, angklung, sasando",
+        "C. Jazz, blues, funk",
+        "D. Rock, pop, hip hop",
+        "E. Electronic, rap, rapcore"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 28,
+      "teks_pertanyaan": "Tanda birama 4/4 memiliki arti bahwa dalam satu ruas birama termuat empat ketukan dan setiap ketukan bernilai ...",
+      "pilihan_jawaban": [
+        "A. Not penuh",
+        "B. Not seperdelapan",
+        "C. Not seperempat",
+        "D. Not seperenambelas",
+        "E. Not setengah"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 29,
+      "teks_pertanyaan": "Elemen utama yang membedakan drama musikal dari pertunjukan teater lain adalah ...",
+      "pilihan_jawaban": [
+        "A. Dialog",
+        "B. Kostum",
+        "C. Musik",
+        "D. Pencahayaan",
+        "E. Tata rias"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 30,
+      "teks_pertanyaan": "Lagu “Ikan Pais” menceritakan tentang ...",
+      "pilihan_jawaban": [
+        "A. Perjuangan seorang nelayan",
+        "B. Keindahan pantai",
+        "C. Kerinduan pada kampung halaman",
+        "D. Ikan yang diolah menjadi masakan khas",
+        "E. Makanan"
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 31,
+      "teks_pertanyaan": "Berikut yang bukan merupakan modal (modes) tangga nada diatonik adalah ...",
+      "pilihan_jawaban": [
+        "A. Lidian",
+        "B. Aeolian",
+        "C. Pirgian",
+        "D. Slendro",
+        "E. Dorian"
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 32,
+      "teks_pertanyaan": "Timbre adalah ...",
+      "pilihan_jawaban": [
+        "A. Kualitas atau warna suatu bunyi",
+        "B. Jangkauan nada tertinggi dan terendah",
+        "C. Ukuran kecepatan lagu",
+        "D. Pengucapan kata yang jelas",
+        "E. Paduan nada"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 33,
+      "teks_pertanyaan": "Dalam latihan band, Fajar belajar membentuk akor dasar (triad) di gitarnya. Ia memetik beberapa nada sekaligus sehingga terdengar serasi. Susunan akor dasar tersebut terdiri dari ...",
+      "pilihan_jawaban": [
+        "A. Dua nada",
+        "B. Empat nada",
+        "C. Tiga nada",
+        "D. Lima nada",
+        "E. Enam nada"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 34,
+      "teks_pertanyaan": "Empat unsur dasar musik adalah ...",
+      "pilihan_jawaban": [
+        "A. Irama, melodi, harmoni, dan ekspresi",
+        "B. Melodi, harmoni, tempo, dan timbre",
+        "C. Irama, melodi, tempo, dan dinamika",
+        "D. Irama, harmoni, ekspresi, dan dinamika",
+        "E. Irama, melodi, timbre, dan ekspresi"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 35,
+      "teks_pertanyaan": "Birama 4/4 (common time) ditandai dengan simbol ...",
+      "pilihan_jawaban": [
+        "A. Huruf B",
+        "B. Huruf S",
+        "C. Huruf T",
+        "D. Huruf M",
+        "E. Huruf C"
+      ],
+      "kunci_jawaban": "E"
+    },
+    {
+      "id_soal": 36,
+      "teks_pertanyaan": "Salah satu ciri khas musik pop adalah ...",
+      "pilihan_jawaban": [
+        "A. Iramanya tetap dari masa ke masa",
+        "B. Liriknya berbahasa daerah dan tanpa notasi",
+        "C. Selalu menggunakan tangga nada pentatonis",
+        "D. Tidak pernah memakai alat musik elektronik",
+        "E. Melodinya mudah dicerna oleh masyarakat luas"
+      ],
+      "kunci_jawaban": "E"
+    },
+    {
+      "id_soal": 37,
+      "teks_pertanyaan": "Berikut ini yang bukan merupakan lagu daerah Bengkulu adalah ...",
+      "pilihan_jawaban": [
+        "A. Bakatak kurak karik",
+        "B. Pantai panjang",
+        "C. Yamko Rambe Yamko",
+        "D. Ikan Pais",
+        "E. Sungai suci"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 38,
+      "teks_pertanyaan": "Secara umum, musik dikelompokkan menurut kegunaannya ke dalam tiga ranah besar, yaitu musik seni, musik tradisional, dan ...",
+      "pilihan_jawaban": [
+        "A. Musik populer",
+        "B. Musik daerah",
+        "C. Musik religi",
+        "D. Musik akademik",
+        "E. Musik instrumental"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 39,
+      "teks_pertanyaan": "Unsur musik yang mengatur panjang pendeknya nada dan memberikan ketukan dalam sebuah lagu disebut ...",
+      "pilihan_jawaban": [
+        "A. Dinamika",
+        "B. Irama",
+        "C. Ekspresi",
+        "D. Melodi",
+        "E. Timbre"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 40,
+      "teks_pertanyaan": "Pada ajang pencarian bakat, para juri menilai penampilan peserta dengan menganalisis, mendeskripsikan, mengklasifikasikan, dan menyimpulkan kualitas suaranya secara langsung. Kegiatan apresiasi yang dilakukan para juri disebut apresiasi ...",
+      "pilihan_jawaban": [
+        "A. Pasif",
+        "B. Empatik",
+        "C. Kritik",
+        "D. Reseptif",
+        "E. Estetis"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 41,
+      "teks_pertanyaan": "Lagu “Ikan Pais” biasanya dinyanyikan dengan tempo ...",
+      "pilihan_jawaban": [
+        "A. Sangat cepat (allegro)",
+        "B. Sangat lambat (largo)",
+        "C. Sangat ceria (active)",
+        "D. Bebas tanpa aturan",
+        "E. Sedang dan ceria (moderato)"
+      ],
+      "kunci_jawaban": "E"
+    },
+    {
+      "id_soal": 42,
+      "teks_pertanyaan": "Tangga nada pentatonis hanya dimiliki pada alat musik ...",
+      "pilihan_jawaban": [
+        "A. Gamelan",
+        "B. Piano",
+        "C. Gitar",
+        "D. Drum",
+        "E. Biola"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 43,
+      "teks_pertanyaan": "Tanda untuk memainkan nada dengan kenyaringan bunyi lembut atau keras, sehingga menunjukkan nuansa sebuah lagu, disebut ...",
+      "pilihan_jawaban": [
+        "A. Dinamika",
+        "B. Tempo",
+        "C. Interval",
+        "D. Timbre",
+        "E. Ekspresi"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 44,
+      "teks_pertanyaan": "Tanda birama juga disebut ...",
+      "pilihan_jawaban": [
+        "A. Tanda dinamik",
+        "B. Tanda nada",
+        "C. Tanda tempo",
+        "D. Tanda kunci",
+        "E. Tanda sukat"
+      ],
+      "kunci_jawaban": "E"
+    },
+    {
+      "id_soal": 45,
+      "teks_pertanyaan": "Kelompok teater sekolah akan mementaskan drama musikal. Ketua kelompok membagikan sebuah naskah yang berisi urutan adegan, tempat kejadian, keadaan, dan dialog para pemain. Naskah cerita tersebut disebut ...",
+      "pilihan_jawaban": [
+        "A. Dekorasi",
+        "B. Properti",
+        "C. Sinopsis",
+        "D. Skenario",
+        "E. Koreografi"
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 46,
+      "teks_pertanyaan": "Berikut ini yang merupakan ciri khas lagu “Ikan Pais”, kecuali ...",
+      "pilihan_jawaban": [
+        "A. Bertema kehidupan sehari-hari",
+        "B. Iramanya sederhana dan mudah diingat",
+        "C. Menggunakan bahasa daerah Bengkulu",
+        "D. Menggunakan alat musik dol",
+        "E. Sering dinyanyikan anak-anak"
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 47,
+      "teks_pertanyaan": "Lagu “Ka Laut” yang dibawakan oleh Fadhlan berasal dari ...",
+      "pilihan_jawaban": [
+        "A. Sumatera Barat",
+        "B. Mukomuko",
+        "C. Bengkulu",
+        "D. Jambi",
+        "E. Lampung"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 48,
+      "teks_pertanyaan": "Sinta bergabung dalam paduan suara sekolah. Ia seorang wanita dewasa dengan suara tinggi, sehingga ia ditempatkan di barisan depan dan sering membawakan melodi utama. Jenis suara Sinta adalah ...",
+      "pilihan_jawaban": [
+        "A. Bariton",
+        "B. Tenor",
+        "C. Sopran",
+        "D. Alto",
+        "E. Mezosopran"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 49,
+      "teks_pertanyaan": "Secara umum, akor dibagi menjadi ...",
+      "pilihan_jawaban": [
+        "A. Mayor, dominan, dan augmented",
+        "B. Mayor, minor, dan diminished",
+        "C. Mayor, minor, dan kromatik",
+        "D. Mayor, minor, dan dominan",
+        "E. Minor, dominan, dan suspended"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 50,
+      "teks_pertanyaan": "Tangga nada diatonik terdiri dari ...",
+      "pilihan_jawaban": [
+        "A. Delapan nada",
+        "B. Enam nada",
+        "C. Sembilan nada",
+        "D. Tujuh nada",
+        "E. Lima nada"
+      ],
+      "kunci_jawaban": "D"
+    }
+  ]
+}
