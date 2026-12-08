@@ -1,0 +1,610 @@
+{
+  "metadata": {
+    "mata_pelajaran": "PKN",
+    "jenis_ujian": "SAS_1",
+    "jumlah_soal": 50,
+    "durasi_menit": 80
+  },
+  "bank_soal": [
+    {
+      "id_soal": 1,
+      "teks_pertanyaan": "Hak warga negara adalah sesuatu yang seharusnya ....",
+      "pilihan_jawaban": [
+        "A. Dihindari oleh setiap warga negara",
+        "B. Diterima atau diperoleh oleh warga negara",
+        "C. Diberikan hanya kepada pejabat negara",
+        "D. Dilaksanakan oleh pemerintah saja",
+        "E. Dipaksakan kepada orang lain"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 2,
+      "teks_pertanyaan": "Kewajiban warga negara merupakan sesuatu yang harus ....",
+      "pilihan_jawaban": [
+        "A. Ditinggalkan apabila tidak menguntungkan",
+        "B. Diberikan kepada orang lain",
+        "C. Dilaksanakan dengan penuh tanggung jawab",
+        "D. Diterima dari pemerintah",
+        "E. Dihindari dalam kehidupan sehari-hari"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 3,
+      "teks_pertanyaan": "Pasal 27 ayat (1) UUD NRI Tahun 1945 menjelaskan bahwa setiap warga negara memiliki kedudukan yang sama dalam ....",
+      "pilihan_jawaban": [
+        "A. Bidang ekonomi saja",
+        "B. Hukum dan pemerintahan",
+        "C. Kehidupan keluarga",
+        "D. Organisasi masyarakat",
+        "E. Kegiatan perdagangan"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 4,
+      "teks_pertanyaan": "Berikut ini yang merupakan contoh pelaksanaan kewajiban warga negara di lingkungan sekolah adalah ....",
+      "pilihan_jawaban": [
+        "A. Menuntut nilai tinggi tanpa belajar",
+        "B. Meminta fasilitas sekolah tanpa menjaga kebersihan",
+        "C. Mematuhi tata tertib sekolah",
+        "D. Mengabaikan tugas yang diberikan guru",
+        "E. Melanggar aturan sekolah"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 5,
+      "teks_pertanyaan": "Salah satu contoh hak warga negara dalam bidang hukum adalah ....",
+      "pilihan_jawaban": [
+        "A. Mematuhi peraturan lalu lintas",
+        "B. Membayar pajak tepat waktu",
+        "C. Mendapatkan perlakuan yang sama di hadapan hukum",
+        "D. Menjaga ketertiban masyarakat",
+        "E. Mengikuti kegiatan kerja bakti"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 6,
+      "teks_pertanyaan": "Membayar pajak merupakan salah satu kewajiban warga negara yang bertujuan untuk ....",
+      "pilihan_jawaban": [
+        "A. Memperkaya pejabat negara",
+        "B. Membiayai pembangunan dan kepentingan umum",
+        "C. Mengurangi hak masyarakat",
+        "D. Membatasi kebebasan warga negara",
+        "E. Menghilangkan tanggung jawab pemerintah"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 7,
+      "teks_pertanyaan": "Hubungan antara hak dan kewajiban warga negara yang benar adalah ....",
+      "pilihan_jawaban": [
+        "A. Hak lebih penting daripada kewajiban",
+        "B. Kewajiban hanya berlaku bagi masyarakat miskin",
+        "C. Hak dan kewajiban harus dilaksanakan secara seimbang",
+        "D. Hak dapat diperoleh tanpa melaksanakan kewajiban",
+        "E. Kewajiban hanya berlaku bagi aparatur negara"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 8,
+      "teks_pertanyaan": "Seorang warga negara menggunakan hak pilihnya dalam pemilihan umum. Tindakan tersebut merupakan contoh pelaksanaan hak dalam bidang ....",
+      "pilihan_jawaban": [
+        "A. Politik",
+        "B. Ekonomi",
+        "C. Sosial",
+        "D. Budaya",
+        "E. Pendidikan"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 9,
+      "teks_pertanyaan": "Pelanggaran hak warga negara merupakan tindakan yang menyebabkan seseorang ....",
+      "pilihan_jawaban": [
+        "A. Memperoleh kebebasan secara bertanggung jawab",
+        "B. Tidak mendapatkan sesuatu yang seharusnya menjadi haknya",
+        "C. Melaksanakan kewajibannya dengan baik",
+        "D. Menghormati hak orang lain",
+        "E. Berpartisipasi dalam kegiatan masyarakat"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 10,
+      "teks_pertanyaan": "Pengingkaran kewajiban warga negara adalah tindakan ....",
+      "pilihan_jawaban": [
+        "A. Melaksanakan tanggung jawab dengan baik",
+        "B. Menghargai perbedaan pendapat",
+        "C. Tidak melaksanakan sesuatu yang menjadi kewajibannya",
+        "D. Mengutamakan kepentingan bersama",
+        "E. Mematuhi peraturan yang berlaku"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 11,
+      "teks_pertanyaan": "Berikut ini yang merupakan contoh pelanggaran hak di lingkungan sekolah adalah ....",
+      "pilihan_jawaban": [
+        "A. Siswa mengerjakan tugas tepat waktu",
+        "B. Guru memberikan kesempatan belajar kepada semua siswa",
+        "C. Seorang siswa melakukan perundungan terhadap temannya",
+        "D. Siswa mengikuti upacara bendera",
+        "E. Siswa menjaga kebersihan kelas"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 12,
+      "teks_pertanyaan": "Contoh pengingkaran kewajiban di lingkungan masyarakat adalah ....",
+      "pilihan_jawaban": [
+        "A. Mengikuti kegiatan kerja bakti",
+        "B. Menjaga keamanan lingkungan",
+        "C. Membuang sampah sembarangan",
+        "D. Menghormati tetangga",
+        "E. Membantu warga yang membutuhkan"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 13,
+      "teks_pertanyaan": "Salah satu faktor penyebab terjadinya pelanggaran hak orang lain adalah ....",
+      "pilihan_jawaban": [
+        "A. Tingginya kesadaran hukum",
+        "B. Sikap toleransi yang kuat",
+        "C. Kurangnya rasa tanggung jawab dan kepedulian",
+        "D. Sikap saling menghormati",
+        "E. Kepatuhan terhadap aturan"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 14,
+      "teks_pertanyaan": "Tindakan diskriminasi terhadap seseorang berdasarkan latar belakangnya merupakan bentuk ....",
+      "pilihan_jawaban": [
+        "A. Penghormatan terhadap hak",
+        "B. Pelanggaran hak asasi manusia",
+        "C. Pelaksanaan kewajiban",
+        "D. Sikap toleransi",
+        "E. Kepedulian sosial"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 15,
+      "teks_pertanyaan": "Seorang siswa tidak memberikan kesempatan kepada temannya untuk menyampaikan pendapat saat diskusi kelompok. Perilaku tersebut menunjukkan ....",
+      "pilihan_jawaban": [
+        "A. Penghargaan terhadap perbedaan",
+        "B. Pelaksanaan demokrasi",
+        "C. Pelanggaran hak untuk berpendapat",
+        "D. Sikap tanggung jawab",
+        "E. Kerja sama yang baik"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 16,
+      "teks_pertanyaan": "Tidak membayar pajak sesuai ketentuan merupakan contoh ....",
+      "pilihan_jawaban": [
+        "A. Pelaksanaan hak warga negara",
+        "B. Pengingkaran kewajiban warga negara",
+        "C. Penghormatan terhadap hukum",
+        "D. Partisipasi dalam pembangunan",
+        "E. Kepedulian terhadap masyarakat"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 17,
+      "teks_pertanyaan": "Salah satu akibat dari pelanggaran hak dan pengingkaran kewajiban adalah ....",
+      "pilihan_jawaban": [
+        "A. Meningkatnya persatuan masyarakat",
+        "B. Terwujudnya kehidupan yang harmonis",
+        "C. Munculnya konflik dan ketidakadilan sosial",
+        "D. Meningkatnya rasa saling percaya",
+        "E. Terbentuknya lingkungan yang tertib"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 18,
+      "teks_pertanyaan": "Seorang pengendara sepeda motor tidak menggunakan helm dan menerobos lampu merah. Perilaku tersebut termasuk ....",
+      "pilihan_jawaban": [
+        "A. Pelaksanaan hak berkendara",
+        "B. Pengingkaran kewajiban menaati peraturan",
+        "C. Bentuk kebebasan individu",
+        "D. Sikap peduli terhadap keselamatan",
+        "E. Contoh tanggung jawab sosial"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 19,
+      "teks_pertanyaan": "Ketika melihat teman mengalami perundungan, tindakan yang tepat adalah ....",
+      "pilihan_jawaban": [
+        "A. Ikut menertawakan korban",
+        "B. Membiarkan karena bukan urusan sendiri",
+        "C. Merekam dan menyebarkan kejadian",
+        "D. Membantu korban dan melaporkan kepada guru",
+        "E. Mendukung pelaku perundungan"
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 20,
+      "teks_pertanyaan": "Upaya paling tepat untuk mencegah terjadinya pelanggaran hak di lingkungan sekolah adalah ....",
+      "pilihan_jawaban": [
+        "A. Membatasi pergaulan antarsiswa",
+        "B. Membiasakan sikap saling menghormati dan menghargai",
+        "C. Memberikan kebebasan tanpa aturan",
+        "D. Mengabaikan masalah antarsiswa",
+        "E. Membiarkan siswa menyelesaikan semua masalah sendiri"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 21,
+      "teks_pertanyaan": "Kesadaran hukum masyarakat dapat ditingkatkan melalui ....",
+      "pilihan_jawaban": [
+        "A. Penyebaran berita yang belum jelas kebenarannya",
+        "B. Pendidikan dan sosialisasi tentang hukum",
+        "C. Mengabaikan peraturan yang berlaku",
+        "D. Mengutamakan kepentingan pribadi",
+        "E. Menghindari kegiatan masyarakat"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 22,
+      "teks_pertanyaan": "Salah satu contoh pengingkaran kewajiban di lingkungan keluarga adalah ....",
+      "pilihan_jawaban": [
+        "A. Membantu orang tua membersihkan rumah",
+        "B. Menghormati anggota keluarga",
+        "C. Menjaga kebersihan rumah",
+        "D. Tidak mau membantu pekerjaan rumah sesuai tanggung jawab",
+        "E. Menjaga hubungan baik dengan saudara"
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 23,
+      "teks_pertanyaan": "Perilaku yang menunjukkan upaya mencegah pelanggaran hak di masyarakat adalah ....",
+      "pilihan_jawaban": [
+        "A. Memaksakan pendapat kepada orang lain",
+        "B. Menghargai perbedaan suku, agama, dan budaya",
+        "C. Mengutamakan kelompok sendiri",
+        "D. Mengganggu kegiatan ibadah orang lain",
+        "E. Membatasi kebebasan orang lain"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 24,
+      "teks_pertanyaan": "Mengapa setiap warga negara harus melaksanakan kewajibannya dengan penuh tanggung jawab?",
+      "pilihan_jawaban": [
+        "A. Agar dapat menguasai orang lain",
+        "B. Agar mendapatkan hak tanpa batas",
+        "C. Agar tercipta kehidupan masyarakat yang tertib dan harmonis",
+        "D. Agar bebas dari semua peraturan",
+        "E. Agar kepentingan pribadi selalu didahulukan"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 25,
+      "teks_pertanyaan": "Seorang warga membuang limbah rumah tangga ke sungai sehingga mencemari lingkungan. Perbuatan tersebut merupakan ....",
+      "pilihan_jawaban": [
+        "A. Bentuk kepedulian lingkungan",
+        "B. Pengingkaran kewajiban menjaga lingkungan",
+        "C. Pelaksanaan hak masyarakat",
+        "D. Bentuk kerja sama warga",
+        "E. Contoh tanggung jawab sosial"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 26,
+      "teks_pertanyaan": "Salah satu upaya pemerintah dalam mencegah pelanggaran hak warga negara adalah ....",
+      "pilihan_jawaban": [
+        "A. Membiarkan tindakan diskriminasi",
+        "B. Mengurangi pelayanan kepada masyarakat",
+        "C. Memberikan perlindungan dan penegakan hukum secara adil",
+        "D. Mengutamakan kepentingan kelompok tertentu",
+        "E. Membatasi akses pendidikan masyarakat"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 27,
+      "teks_pertanyaan": "Apabila seseorang merasa haknya dilanggar, tindakan yang sebaiknya dilakukan adalah ....",
+      "pilihan_jawaban": [
+        "A. Melakukan tindakan balas dendam",
+        "B. Menyelesaikan masalah dengan kekerasan",
+        "C. Melaporkan kepada pihak berwenang melalui prosedur yang tepat",
+        "D. Menyebarkan fitnah kepada pelaku",
+        "E. Mengajak orang lain melakukan kerusuhan"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 28,
+      "teks_pertanyaan": "Berikut ini yang merupakan contoh sikap bertanggung jawab dalam menggunakan media sosial adalah ....",
+      "pilihan_jawaban": [
+        "A. Menyebarkan berita tanpa memeriksa kebenarannya",
+        "B. Menghina orang yang berbeda pendapat",
+        "C. Menyebarkan informasi pribadi orang lain tanpa izin",
+        "D. Menggunakan bahasa yang sopan dan tidak menyebarkan hoaks",
+        "E. Membuat komentar yang merendahkan orang lain"
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 29,
+      "teks_pertanyaan": "Salah satu bentuk pengingkaran kewajiban dalam kehidupan berbangsa dan bernegara adalah ....",
+      "pilihan_jawaban": [
+        "A. Mengikuti pemilihan umum",
+        "B. Menjaga persatuan bangsa",
+        "C. Melanggar peraturan yang berlaku",
+        "D. Menghormati simbol negara",
+        "E. Berpartisipasi dalam pembangunan"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 30,
+      "teks_pertanyaan": "Sikap yang tepat ketika melihat seseorang diperlakukan tidak adil karena perbedaan latar belakang adalah ....",
+      "pilihan_jawaban": [
+        "A. Mendukung tindakan diskriminasi",
+        "B. Membiarkan karena bukan keluarga sendiri",
+        "C. Membela korban dengan cara yang tepat dan melaporkan kejadian",
+        "D. Ikut melakukan diskriminasi",
+        "E. Menghindari semua orang yang terlibat"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 31,
+      "teks_pertanyaan": "Peran masyarakat dalam mencegah pelanggaran hak dan pengingkaran kewajiban dapat dilakukan dengan cara ....",
+      "pilihan_jawaban": [
+        "A. Mengabaikan permasalahan sosial",
+        "B. Meningkatkan kepedulian dan melakukan pengawasan sosial",
+        "C. Membiarkan pelanggaran menjadi kebiasaan",
+        "D. Mengutamakan kepentingan pribadi",
+        "E. Menolak semua bentuk kerja sama"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 32,
+      "teks_pertanyaan": "Menghormati hak orang lain merupakan salah satu cara untuk ....",
+      "pilihan_jawaban": [
+        "A. Menciptakan perselisihan",
+        "B. Membatasi kebebasan masyarakat",
+        "C. Mencegah terjadinya konflik dan pelanggaran hak",
+        "D. Menghindari tanggung jawab",
+        "E. Memperbesar perbedaan sosial"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 33,
+      "teks_pertanyaan": "Upaya paling efektif untuk mencegah pelanggaran hak dan pengingkaran kewajiban adalah ....",
+      "pilihan_jawaban": [
+        "A. Mengandalkan pemerintah sepenuhnya",
+        "B. Memberikan hukuman tanpa proses yang adil",
+        "C. Meningkatkan kesadaran, tanggung jawab, dan kepatuhan terhadap aturan",
+        "D. Mengutamakan kepentingan pribadi",
+        "E. Membiarkan setiap orang bertindak sesuka hati"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 34,
+      "teks_pertanyaan": "Gagasan solutif adalah ....",
+      "pilihan_jawaban": [
+        "A. Pendapat yang bertujuan menyalahkan orang lain",
+        "B. Ide atau pemikiran yang memberikan solusi terhadap suatu permasalahan",
+        "C. Tindakan untuk menghindari tanggung jawab",
+        "D. Kritik tanpa memberikan jalan keluar",
+        "E. Keputusan yang hanya menguntungkan diri sendiri"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 35,
+      "teks_pertanyaan": "Langkah pertama dalam merancang gagasan solutif terhadap pelanggaran hak adalah ....",
+      "pilihan_jawaban": [
+        "A. Memberikan hukuman kepada pelaku",
+        "B. Menyebarkan permasalahan kepada masyarakat",
+        "C. Mengidentifikasi dan memahami permasalahan yang terjadi",
+        "D. Mengabaikan permasalahan",
+        "E. Menyalahkan pihak yang terlibat"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 36,
+      "teks_pertanyaan": "Di sebuah sekolah sering terjadi perundungan antarsiswa. Gagasan solutif yang paling tepat untuk mengatasi masalah tersebut adalah ....",
+      "pilihan_jawaban": [
+        "A. Mengeluarkan semua siswa yang terlibat",
+        "B. Membiarkan siswa menyelesaikan sendiri",
+        "C. Mengadakan edukasi antiperundungan dan membentuk sistem pelaporan yang aman",
+        "D. Menyembunyikan kasus agar nama sekolah tetap baik",
+        "E. Membatasi seluruh kegiatan siswa"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 37,
+      "teks_pertanyaan": "Salah satu tujuan merancang gagasan solutif adalah ....",
+      "pilihan_jawaban": [
+        "A. Memperbesar konflik yang terjadi",
+        "B. Mencari pihak yang paling bersalah",
+        "C. Menciptakan penyelesaian masalah yang adil dan bermanfaat",
+        "D. Menghindari semua bentuk tanggung jawab",
+        "E. Mengutamakan kepentingan kelompok tertentu"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 38,
+      "teks_pertanyaan": "Apabila terdapat siswa yang sering membuang sampah sembarangan, solusi yang tepat adalah ....",
+      "pilihan_jawaban": [
+        "A. Memberikan kebebasan kepada siswa",
+        "B. Membuat program kebersihan dan meningkatkan kesadaran menjaga lingkungan",
+        "C. Membiarkan petugas kebersihan bekerja sendiri",
+        "D. Menutup seluruh tempat sampah",
+        "E. Mengabaikan perilaku tersebut"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 39,
+      "teks_pertanyaan": "Dalam merancang solusi, kita perlu mempertimbangkan beberapa hal, kecuali ....",
+      "pilihan_jawaban": [
+        "A. Manfaat solusi",
+        "B. Kemampuan untuk melaksanakan solusi",
+        "C. Dampak yang ditimbulkan",
+        "D. Kepentingan bersama",
+        "E. Keuntungan pribadi semata"
+      ],
+      "kunci_jawaban": "E"
+    },
+    {
+      "id_soal": 40,
+      "teks_pertanyaan": "Seorang warga tidak menjalankan kewajibannya mengikuti kegiatan kebersihan lingkungan. Solusi yang dapat dilakukan masyarakat adalah ....",
+      "pilihan_jawaban": [
+        "A. Mengucilkan warga tersebut",
+        "B. Memberikan pemahaman dan mengajak berpartisipasi dalam kegiatan bersama",
+        "C. Membiarkan lingkungan menjadi kotor",
+        "D. Memaksanya dengan kekerasan",
+        "E. Menghentikan kegiatan kerja bakti"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 41,
+      "teks_pertanyaan": "Musyawarah merupakan salah satu cara menyelesaikan permasalahan karena ....",
+      "pilihan_jawaban": [
+        "A. Memberikan kesempatan kepada semua pihak untuk menyampaikan pendapat",
+        "B. Membuat satu orang menguasai keputusan",
+        "C. Mengutamakan pendapat orang yang paling kuat",
+        "D. Menghindari keterlibatan masyarakat",
+        "E. Memperbesar perbedaan pendapat"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 42,
+      "teks_pertanyaan": "Dalam menyusun gagasan solutif, sikap yang harus dikembangkan adalah ....",
+      "pilihan_jawaban": [
+        "A. Egois dan tidak peduli",
+        "B. Memaksakan kehendak",
+        "C. Kritis, kreatif, dan bertanggung jawab",
+        "D. Mudah menyalahkan orang lain",
+        "E. Tidak mau menerima saran"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 43,
+      "teks_pertanyaan": "Contoh gagasan solutif untuk mengatasi rendahnya kesadaran siswa dalam menaati tata tertib sekolah adalah ....",
+      "pilihan_jawaban": [
+        "A. Menghapus seluruh peraturan sekolah",
+        "B. Membuat sosialisasi tata tertib dan menerapkan pembinaan secara konsisten",
+        "C. Membiarkan siswa melanggar aturan",
+        "D. Mengurangi kegiatan pembelajaran",
+        "E. Memberikan hukuman tanpa penjelasan"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 44,
+      "teks_pertanyaan": "Setelah sebuah solusi diterapkan, langkah selanjutnya yang perlu dilakukan adalah ....",
+      "pilihan_jawaban": [
+        "A. Melupakan permasalahan",
+        "B. Menghentikan seluruh kegiatan",
+        "C. Melakukan evaluasi terhadap keberhasilan solusi",
+        "D. Menyalahkan pelaksana kegiatan",
+        "E. Menghindari kritik dan saran"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 45,
+      "teks_pertanyaan": "Apabila terdapat warga yang mengalami diskriminasi dalam pelayanan masyarakat, gagasan solutif yang tepat adalah ....",
+      "pilihan_jawaban": [
+        "A. Membiarkan perlakuan tersebut",
+        "B. Mengutamakan pelayanan kepada kelompok tertentu",
+        "C. Mendorong pelayanan yang adil tanpa membedakan latar belakang",
+        "D. Mengurangi pelayanan kepada masyarakat",
+        "E. Menolak semua bentuk pengaduan"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 46,
+      "teks_pertanyaan": "Salah satu bentuk partisipasi siswa dalam mencegah pelanggaran hak di sekolah adalah ....",
+      "pilihan_jawaban": [
+        "A. Ikut melakukan perundungan",
+        "B. Menghargai pendapat dan perbedaan antarteman",
+        "C. Mengabaikan teman yang membutuhkan bantuan",
+        "D. Menyebarkan informasi pribadi teman",
+        "E. Memaksakan pendapat saat diskusi"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 47,
+      "teks_pertanyaan": "Dalam merancang gagasan solutif, data dan fakta diperlukan agar ....",
+      "pilihan_jawaban": [
+        "A. Solusi dibuat berdasarkan dugaan semata",
+        "B. Permasalahan terlihat semakin rumit",
+        "C. Solusi yang dihasilkan sesuai dengan kondisi sebenarnya",
+        "D. Pendapat pribadi selalu diterima",
+        "E. Permasalahan dapat disembunyikan"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 48,
+      "teks_pertanyaan": "Salah satu contoh solusi kreatif untuk meningkatkan kesadaran warga dalam menjaga kebersihan lingkungan adalah ....",
+      "pilihan_jawaban": [
+        "A. Mengadakan lomba kebersihan antarwilayah",
+        "B. Melarang warga keluar rumah",
+        "C. Membiarkan sampah menumpuk",
+        "D. Mengurangi tempat pembuangan sampah",
+        "E. Menyerahkan seluruh tanggung jawab kepada pemerintah"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 49,
+      "teks_pertanyaan": "Ketika gagasan yang kita sampaikan mendapatkan kritik dari orang lain, sikap yang sebaiknya dilakukan adalah ....",
+      "pilihan_jawaban": [
+        "A. Marah dan menolak semua kritik",
+        "B. Mengabaikan pendapat orang lain",
+        "C. Menerima kritik sebagai bahan perbaikan",
+        "D. Memaksakan gagasan sendiri",
+        "E. Menghentikan diskusi"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 50,
+      "teks_pertanyaan": "Kerja sama dalam merancang gagasan solutif sangat penting karena ....",
+      "pilihan_jawaban": [
+        "A. Memudahkan seseorang menghindari kewajiban",
+        "B. Membuat penyelesaian masalah menjadi tanggung jawab satu orang",
+        "C. Menggabungkan berbagai ide dan kemampuan untuk mencapai solusi terbaik",
+        "D. Menghilangkan perbedaan pendapat",
+        "E. Mengutamakan kepentingan kelompok tertentu"
+      ],
+      "kunci_jawaban": "C"
+    }
+  ]
+}
