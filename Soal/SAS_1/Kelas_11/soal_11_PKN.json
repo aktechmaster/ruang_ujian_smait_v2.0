@@ -1,0 +1,610 @@
+{
+  "metadata": {
+    "mata_pelajaran": "Pendidikan Pancasila",
+    "jenis_ujian": "SAS_1",
+    "jumlah_soal": 50,
+    "durasi_menit": 80
+  },
+  "bank_soal": [
+    {
+      "id_soal": 1,
+      "teks_pertanyaan": "Apa yang dimaksud dengan demokrasi?",
+      "pilihan_jawaban": [
+        "A. Pemerintahan oleh satu orang",
+        "B. Pemerintahan oleh sekelompok elit",
+        "C. Pemerintahan oleh rakyat",
+        "D. Pemerintahan oleh militer",
+        "E. Pemerintahan oleh presiden"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 2,
+      "teks_pertanyaan": "Konstitusi merupakan hukum dasar yang menjadi pedoman dalam penyelenggaraan kehidupan bernegara. Tujuan utama adanya konstitusi adalah ....",
+      "pilihan_jawaban": [
+        "A. Memberikan kekuasaan mutlak kepada pemerintah",
+        "B. Membatasi kekuasaan pemerintah dan mengatur kehidupan bernegara",
+        "C. Menghilangkan hak-hak warga negara",
+        "D. Mengutamakan kepentingan golongan tertentu",
+        "E. Memberikan kebebasan tanpa batas kepada masyarakat"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 3,
+      "teks_pertanyaan": "Para pendiri bangsa menyusun konstitusi dengan mempertimbangkan keberagaman masyarakat Indonesia. Hal tersebut menunjukkan bahwa konstitusi harus ....",
+      "pilihan_jawaban": [
+        "A. Mengutamakan kepentingan suku tertentu",
+        "B. Mengakomodasi kepentingan seluruh rakyat Indonesia",
+        "C. Mengikuti kepentingan negara asing",
+        "D. Mengutamakan kelompok mayoritas saja",
+        "E. Menghilangkan perbedaan dalam masyarakat"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 4,
+      "teks_pertanyaan": "Peraturan perundang-undangan adalah peraturan tertulis yang memuat norma hukum dan dibentuk oleh ....",
+      "pilihan_jawaban": [
+        "A. Setiap individu secara bebas",
+        "B. Lembaga negara atau pejabat yang berwenang melalui prosedur tertentu",
+        "C. Organisasi masyarakat tanpa ketentuan",
+        "D. Kelompok masyarakat tertentu",
+        "E. Perusahaan swasta"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 5,
+      "teks_pertanyaan": "Salah satu ciri utama peraturan perundang-undangan adalah ....",
+      "pilihan_jawaban": [
+        "A. Tidak memiliki kekuatan hukum",
+        "B. Hanya berlaku bagi pembuatnya",
+        "C. Bersifat mengikat secara umum",
+        "D. Dapat dibuat tanpa prosedur",
+        "E. Tidak boleh mengalami perubahan"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 6,
+      "teks_pertanyaan": "Tujuan dibentuknya peraturan perundang-undangan dalam kehidupan masyarakat adalah ....",
+      "pilihan_jawaban": [
+        "A. Membatasi seluruh aktivitas masyarakat",
+        "B. Menciptakan ketertiban, keadilan, dan kepastian hukum",
+        "C. Menguntungkan pejabat negara",
+        "D. Menghilangkan kebebasan berpendapat",
+        "E. Membatasi perkembangan masyarakat"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 7,
+      "teks_pertanyaan": "Contoh produk peraturan perundang-undangan yang berlaku secara nasional adalah ....",
+      "pilihan_jawaban": [
+        "A. Tata tertib kelas",
+        "B. Peraturan keluarga",
+        "C. Undang-Undang",
+        "D. Kesepakatan antarteman",
+        "E. Aturan permainan"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 8,
+      "teks_pertanyaan": "Dalam hierarki peraturan perundang-undangan di Indonesia, peraturan yang memiliki kedudukan tertinggi adalah ....",
+      "pilihan_jawaban": [
+        "A. Undang-Undang",
+        "B. Peraturan Presiden",
+        "C. Ketetapan MPR",
+        "D. UUD Tahun 1945",
+        "E. Peraturan Pemerintah"
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 9,
+      "teks_pertanyaan": "Prinsip hierarki peraturan perundang-undangan mengandung makna bahwa ....",
+      "pilihan_jawaban": [
+        "A. Semua peraturan memiliki kedudukan yang sama",
+        "B. Peraturan yang lebih rendah tidak boleh bertentangan dengan peraturan yang lebih tinggi",
+        "C. Peraturan daerah lebih tinggi daripada UUD",
+        "D. Presiden dapat mengabaikan UUD",
+        "E. Peraturan pemerintah lebih tinggi daripada undang-undang"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 10,
+      "teks_pertanyaan": "Salah satu peranan penting peraturan perundang-undangan adalah ....",
+      "pilihan_jawaban": [
+        "A. Menimbulkan konflik sosial",
+        "B. Menjadi pedoman dalam kehidupan bermasyarakat dan bernegara",
+        "C. Menghilangkan hak masyarakat",
+        "D. Membatasi pembangunan nasional",
+        "E. Menghapus keberagaman budaya"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 11,
+      "teks_pertanyaan": "Peraturan lalu lintas dibuat dengan tujuan utama ....",
+      "pilihan_jawaban": [
+        "A. Membatasi jumlah kendaraan masyarakat",
+        "B. Meningkatkan harga kendaraan",
+        "C. Menciptakan keamanan dan ketertiban berlalu lintas",
+        "D. Menguntungkan produsen kendaraan",
+        "E. Mengurangi aktivitas masyarakat"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 12,
+      "teks_pertanyaan": "Fungsi peraturan perundang-undangan sebagai alat perubahan sosial berarti ....",
+      "pilihan_jawaban": [
+        "A. Peraturan dapat mendorong perubahan perilaku masyarakat ke arah yang lebih baik",
+        "B. Peraturan digunakan untuk mempertahankan semua kebiasaan lama",
+        "C. Peraturan menghambat perkembangan masyarakat",
+        "D. Peraturan hanya mengatur pejabat negara",
+        "E. Peraturan tidak berpengaruh terhadap kehidupan masyarakat"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 13,
+      "teks_pertanyaan": "Ketika pemerintah membuat undang-undang tentang perlindungan lingkungan hidup, fungsi peraturan tersebut adalah ....",
+      "pilihan_jawaban": [
+        "A. Memberikan kebebasan mengeksploitasi alam",
+        "B. Melindungi lingkungan dan mengatur pemanfaatan sumber daya alam",
+        "C. Menghilangkan tanggung jawab masyarakat",
+        "D. Mengutamakan kepentingan perusahaan",
+        "E. Membatasi kegiatan pendidikan"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 14,
+      "teks_pertanyaan": "Peraturan perundang-undangan memiliki fungsi sebagai alat pengendalian sosial. Maksudnya adalah ....",
+      "pilihan_jawaban": [
+        "A. Mengatur perilaku masyarakat agar sesuai dengan norma hukum",
+        "B. Membebaskan masyarakat dari semua aturan",
+        "C. Menghapus seluruh kebiasaan masyarakat",
+        "D. Memberikan kekuasaan tanpa batas kepada pemerintah",
+        "E. Menghilangkan tanggung jawab warga negara"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 15,
+      "teks_pertanyaan": "Peraturan Pemerintah (PP) ditetapkan oleh Presiden untuk ....",
+      "pilihan_jawaban": [
+        "A. Mengubah UUD NRI Tahun 1945",
+        "B. Menjalankan undang-undang sebagaimana mestinya",
+        "C. Menggantikan seluruh peraturan daerah",
+        "D. Membubarkan lembaga negara",
+        "E. Menghapus kewenangan DPR"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 16,
+      "teks_pertanyaan": "Peraturan Presiden (Perpres) merupakan peraturan yang ditetapkan oleh ....",
+      "pilihan_jawaban": [
+        "A. Ketua DPR",
+        "B. Ketua MPR",
+        "C. Presiden",
+        "D. Gubernur",
+        "E. Ketua Mahkamah Agung"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 17,
+      "teks_pertanyaan": "Peraturan Daerah Provinsi dibentuk oleh ....",
+      "pilihan_jawaban": [
+        "A. Presiden bersama DPR",
+        "B. DPRD Provinsi bersama Gubernur",
+        "C. DPRD Kabupaten bersama Bupati",
+        "D. MPR bersama Presiden",
+        "E. Mahkamah Agung bersama Gubernur"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 18,
+      "teks_pertanyaan": "Peraturan Daerah Kabupaten/Kota dibentuk oleh ....",
+      "pilihan_jawaban": [
+        "A. DPRD Kabupaten/Kota bersama Bupati/Wali Kota",
+        "B. Presiden bersama DPR",
+        "C. DPRD Provinsi bersama Gubernur",
+        "D. MPR bersama Presiden",
+        "E. Mahkamah Konstitusi bersama DPRD"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 19,
+      "teks_pertanyaan": "Pemerintah daerah membuat peraturan mengenai pengelolaan sampah di wilayahnya. Peraturan tersebut dibuat untuk ....",
+      "pilihan_jawaban": [
+        "A. Mengurangi tanggung jawab pemerintah",
+        "B. Menciptakan lingkungan yang bersih, sehat, dan tertib",
+        "C. Menghilangkan kewajiban masyarakat",
+        "D. Membatasi kegiatan ekonomi secara keseluruhan",
+        "E. Menghapus peraturan nasional"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 20,
+      "teks_pertanyaan": "Seorang siswa menemukan bahwa peraturan sekolah bertentangan dengan peraturan perundang-undangan yang berlaku. Sikap yang paling tepat adalah ....",
+      "pilihan_jawaban": [
+        "A. Mengabaikan seluruh peraturan sekolah",
+        "B. Melakukan protes dengan kekerasan",
+        "C. Menyampaikan keberatan secara santun melalui pihak sekolah",
+        "D. Mengajak teman melanggar aturan",
+        "E. Menyebarkan kebencian terhadap pihak sekolah"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 21,
+      "teks_pertanyaan": "Sistem pemerintahan di Indonesia saat ini adalah:",
+      "pilihan_jawaban": [
+        "A. Monarki absolut",
+        "B. Oligarki",
+        "C. Republik",
+        "D. Komunis",
+        "E. Liberal"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 22,
+      "teks_pertanyaan": "Siapakah yang menjadi pemimpin eksekutif di Indonesia?",
+      "pilihan_jawaban": [
+        "A. Presiden",
+        "B. Perdana Menteri",
+        "C. Raja",
+        "D. Kepala Negara",
+        "E. Gubernur"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 23,
+      "teks_pertanyaan": "Berapa lama masa jabatan presiden di Indonesia?",
+      "pilihan_jawaban": [
+        "A. 3 tahun",
+        "B. 4 tahun",
+        "C. 5 tahun",
+        "D. 6 tahun",
+        "E. 10 tahun"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 24,
+      "teks_pertanyaan": "Pilpres di Indonesia diadakan setiap berapa tahun sekali?",
+      "pilihan_jawaban": [
+        "A. 3 tahun",
+        "B. 4 tahun",
+        "C. 5 tahun",
+        "D. 6 tahun",
+        "E. 10 tahun"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 25,
+      "teks_pertanyaan": "Sistem demokrasi di Indonesia mengacu pada prinsip-prinsip demokrasi yang terdapat dalam:",
+      "pilihan_jawaban": [
+        "A. UUD 1945",
+        "B. Piagam Jakarta",
+        "C. UU Kepartaian",
+        "D. Kitab Undang-Undang Hukum Pidana",
+        "E. UU lalu lintas"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 26,
+      "teks_pertanyaan": "Peraturan daerah provinsi adalah peraturan perundang-undangan yang dibentuk oleh?",
+      "pilihan_jawaban": [
+        "A. TAP MPR",
+        "B. UU/PERPU",
+        "C. PP",
+        "D. PERPRES",
+        "E. PERDA PROVINSI"
+      ],
+      "kunci_jawaban": "E"
+    },
+    {
+      "id_soal": 27,
+      "teks_pertanyaan": "Tujuan pengundangan undang-undang adalah agar…",
+      "pilihan_jawaban": [
+        "A. DPR dapat mengubah isinya",
+        "B. Berlakunya UU sah bagi masyarakat",
+        "C. Pemerintah lebih hidupnya",
+        "D. Presiden dapat menolak UUD",
+        "E. PR dapat hidup aman"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 28,
+      "teks_pertanyaan": "Proses evaluasi peraturan daerah kabupaten/kota dilakukan oleh…",
+      "pilihan_jawaban": [
+        "A. Presiden",
+        "B. Mahkamah Konstitusi",
+        "C. Gubernur",
+        "D. DPR RI",
+        "E. Wakil Presiden"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 29,
+      "teks_pertanyaan": "Proses yang membuat peraturan daerah kabupaten/kota dilakukan oleh..",
+      "pilihan_jawaban": [
+        "A. Presiden",
+        "B. Mahkamah Konstitusi",
+        "C. Bupati",
+        "D. DPR RI",
+        "E. Wakil Presiden"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 30,
+      "teks_pertanyaan": "Apa yang menjadi peran masyarakat dalam mendukung demokrasi di Indonesia?",
+      "pilihan_jawaban": [
+        "A. Mengendalikan pemerintahan secara langsung",
+        "B. Memantau dan memberikan kritik terhadap pemerintahan",
+        "C. Menjalankan lembaga legislatif maupun",
+        "D. Menggantikan peran partai politik",
+        "E. Demo"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 31,
+      "teks_pertanyaan": "Bagaimana peran media sosial dalam dinamika demokrasi di Indonesia?",
+      "pilihan_jawaban": [
+        "A. Tidak berpengaruh",
+        "B. Mendorong partisipasi warga dan menyebarkan informasi",
+        "C. Menyebabkan pengendalian informasi",
+        "D. Hanya menjadi hiburan",
+        "E. Untuk hiburan"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 32,
+      "teks_pertanyaan": "Bagaimana pengaruh keberagaman budaya dan agama terhadap dinamika demokrasi di Indonesia?",
+      "pilihan_jawaban": [
+        "A. Meningkatkan konflik dan ketidakstabilan",
+        "B. Memperkuat persatuan dan kerukunan",
+        "C. Tidak berpengaruh",
+        "D. Menyebabkan pemecahan negara",
+        "E. Menghancurkan ekonomi negara"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 33,
+      "teks_pertanyaan": "Bagaimana peran generasi muda dalam dinamika demokrasi di Indonesia?",
+      "pilihan_jawaban": [
+        "A. Tidak berpartisipasi",
+        "B. Menyebabkan konflik generasi",
+        "C. Mendorong inovasi dan perubahan positif",
+        "D. Hanya terlibat dalam kegiatan hiburan",
+        "E. Ikut mendorong konflik"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 34,
+      "teks_pertanyaan": "Bagaimana upaya meningkatkan partisipasi politik perempuan dalam dinamika demokrasi?",
+      "pilihan_jawaban": [
+        "A. Memberlakukan larangan partisipasi politik perempuan",
+        "B. Meningkatkan pendidikan politik untuk perempuan",
+        "C. Mengurangi hak-hak politik perempuan",
+        "D. Meniadakan pemilihan umum",
+        "E. Membatasi hak-hak bagi perempuan"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 35,
+      "teks_pertanyaan": "Bagaimana peran lembaga-lembaga demokrasi seperti Komisi Pemilihan Umum (KPU) dalam mendukung dinamika demokrasi?",
+      "pilihan_jawaban": [
+        "A. Mengawasi dan mengontrol media massa",
+        "B. Meningkatkan polarisasi politik",
+        "C. Mengawasi dan mengatur pemilihan umum",
+        "D. Memanipulasi hasil pemilihan umum",
+        "E. Mendukung salah satu partai"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 36,
+      "teks_pertanyaan": "Bagaimana peran pendidikan dalam membangun kesadaran politik dan mendukung demokrasi di Indonesia?",
+      "pilihan_jawaban": [
+        "A. Membatasi pemahaman politik warga",
+        "B. Meningkatkan partisipasi politik dan kesadaran demokratis",
+        "C. Tidak berpengaruh pada dinamika demokrasi",
+        "D. Menyebabkan ketidakstabilan politik",
+        "E. Mengganggu dinamika demokrasi"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 37,
+      "teks_pertanyaan": "Perbuatan seseorang atau kelompok termasuk negara yang tidak sesuai HAM berdasarkan Undang-Undang disebut ….",
+      "pilihan_jawaban": [
+        "A. kejahatan politik",
+        "B. kejahatan genosida",
+        "C. Buka termasuk kejahatan",
+        "D. kejahatan kemanusiaan",
+        "E. pelanggaran HAM"
+      ],
+      "kunci_jawaban": "E"
+    },
+    {
+      "id_soal": 38,
+      "teks_pertanyaan": "Yang bukan termasuk perilaku demokrasi yang perlu dikembangkan dalam kehidupan sehari-hari dapat dilakukan hal-hal sebagai berikut yaitu ....",
+      "pilihan_jawaban": [
+        "A. memaksakan pendapat dalam pengambilan keputusan",
+        "B. menjunjung tinggi persamaan",
+        "C. menjaga keseimbangan antar hakdan kewajiban",
+        "D. membudayakan sikap baik dan adil",
+        "E. menghargai pendapat orang lain"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 39,
+      "teks_pertanyaan": "Demokrasi Pancasila bersumber pada....",
+      "pilihan_jawaban": [
+        "A. Warisan para penjajah Indonesia",
+        "B. Kepribadian bangsa Indonesia",
+        "C. Demokrasi negara-negara lain",
+        "D. Perpaduan demokrasi dari berbagai Negara",
+        "E. Dari presiden"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 40,
+      "teks_pertanyaan": "Demokrasi pancasila menghendaki agar wakil-wakil rakyat yang duduk di lembaga perwakilan rakyat memperjuangkan kepentingan....",
+      "pilihan_jawaban": [
+        "A. Golongan minoritas",
+        "B. Pejabat dan orang kaya",
+        "C. Partai pemenang pemilu",
+        "D. Aparat penegak hukum",
+        "E. Seluruh rakyat Indonesia"
+      ],
+      "kunci_jawaban": "E"
+    },
+    {
+      "id_soal": 41,
+      "teks_pertanyaan": "Di bawah ini yang termasuk dalam bentuk pelanggaran HAM ringan adalah …",
+      "pilihan_jawaban": [
+        "A. membunuh anggota kelompok",
+        "B. memusnahkan seluruh atau sebagian kelompok bangsa",
+        "C. memaksakan suatu tindakan yang bertujuan mencegah kelahiran di dalam kelompok tertentu",
+        "D. Terorisme",
+        "E. terlambat datang ke sekolah"
+      ],
+      "kunci_jawaban": "E"
+    },
+    {
+      "id_soal": 42,
+      "teks_pertanyaan": "Pengambilan keputusan dengan cara musyawarah mufakat merupakan salah satu nilai moral demokrasi yang bersumber dari …",
+      "pilihan_jawaban": [
+        "A. Tuhan",
+        "B. Pancasila",
+        "C. Rakyat",
+        "D. Pemerintah",
+        "E. Presiden"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 43,
+      "teks_pertanyaan": "Pemerintahan dari rakyat, oleh rakyat, dan untuk rakyat disebut ….",
+      "pilihan_jawaban": [
+        "A. Oligarki",
+        "B. komunis",
+        "C. Otokrasi",
+        "D. Liberal",
+        "E. Demokrasi"
+      ],
+      "kunci_jawaban": "E"
+    },
+    {
+      "id_soal": 44,
+      "teks_pertanyaan": "Yang bukan termasuk perilaku demokrasi yang perlu dikembangkan dalam kehidupan sehari-hari adalah ….",
+      "pilihan_jawaban": [
+        "A. memaksakan pendapat dalam pengambilan keputusan",
+        "B. menjunjung tinggi persamaan",
+        "C. menjaga keseimbangan antara hak dan kewajiban",
+        "D. mengutamakan persatuan dan kesatuan nasional",
+        "E. Menyamaratan hak dan kewajiban"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 45,
+      "teks_pertanyaan": "Sila pertama Pancasila berbunyi \"Ketuhanan yang Maha Esa\". Penerapan sila ini dalam kehidupan sehari-hari adalah:",
+      "pilihan_jawaban": [
+        "A. Membantu tetangga yang kesulitan",
+        "B. Beribadah sesuai agama dan kepercayaan masing-masing",
+        "C. Menjaga kebersihan lingkungan",
+        "D. Menghormati orang tua",
+        "E. Menjaga persatuan dan persatuan"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 46,
+      "teks_pertanyaan": "Sila kedua Pancasila menekankan \"Kemanusiaan yang Adil dan Beradab\". Contoh penerapannya adalah:",
+      "pilihan_jawaban": [
+        "A. Melakukan kerja bakti di lingkungan rumah",
+        "B. Tidak membeda-bedakan teman berdasarkan suku atau agama",
+        "C. Mengikuti kegiatan musyawarah desa",
+        "D. Menjaga keutuhan NKRI",
+        "E. Menghormati umat agama lain ketika beribadah"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 47,
+      "teks_pertanyaan": "Sila ketiga berbunyi \"Persatuan Indonesia\". Sikap yang mencerminkan penerapan sila ini adalah:",
+      "pilihan_jawaban": [
+        "A. Mengutamakan kepentingan kelompok di atas kepentingan bangsa",
+        "B. Mendukung keberagaman budaya Indonesia",
+        "C. Bersikap acuh terhadap perbedaan",
+        "D. Memilih teman yang hanya satu daerah",
+        "E. Beribadah sesuai agama dan kepercayaan masing-masing"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 48,
+      "teks_pertanyaan": "Penerapan sila keempat \"Kerakyatan yang Dipimpin oleh Hikmat Kebijaksanaan dalam Permusyawaratan/Perwakilan\" adalah:",
+      "pilihan_jawaban": [
+        "A. Membuat keputusan secara musyawarah dalam rapat keluarga",
+        "B. Membantu teman yang sedang kesulitan",
+        "C. Selalu mengutamakan kepentingan pribadi",
+        "D. Melaksanakan gotong royong di lingkungan rumah",
+        "E. Beribadah sesuai agama dan kepercayaan masing-masing"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 49,
+      "teks_pertanyaan": "Contoh penerapan sila kelima \"Keadilan Sosial bagi Seluruh Rakyat Indonesia\" adalah:",
+      "pilihan_jawaban": [
+        "A. Membagikan makanan kepada orang yang membutuhkan",
+        "B. Menjaga kebersihan rumah",
+        "C. Mengikuti lomba 17 Agustus",
+        "D. Berdoa sebelum makan",
+        "E. Gotong-royong"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 50,
+      "teks_pertanyaan": "Menjaga keamanan dan keutuhan dalam masyarakat adalah tugas?",
+      "pilihan_jawaban": [
+        "A. Presiden",
+        "B. Gubernur",
+        "C. TNI",
+        "D. Polisi",
+        "E. Seluruh warga negara"
+      ],
+      "kunci_jawaban": "E"
+    }
+  ]
+}
