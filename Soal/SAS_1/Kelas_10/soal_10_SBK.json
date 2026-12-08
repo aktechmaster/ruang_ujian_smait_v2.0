@@ -1,0 +1,610 @@
+{
+  "metadata": {
+    "mata_pelajaran": "Seni Budaya",
+    "jenis_ujian": "SAS_1",
+    "jumlah_soal": 50,
+    "durasi_menit": 90
+  },
+  "bank_soal": [
+    {
+      "id_soal": 1,
+      "teks_pertanyaan": "Pendekatan apresiasi melalui pengenalan sejarah seni disebut pendekatan ...",
+      "pilihan_jawaban": [
+        "A. Terapan",
+        "B. Historis",
+        "C. Aplikatif",
+        "D. Praktis",
+        "E. Problematik"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 2,
+      "teks_pertanyaan": "Saat berkunjung ke pameran lukisan, Andi terpesona oleh warna dan bentuk karya yang dipajang. Seni rupa dinikmati terutama melalui indra ...",
+      "pilihan_jawaban": [
+        "A. Pendengaran",
+        "B. Pengecap",
+        "C. Penciuman",
+        "D. Keseimbangan",
+        "E. Penglihatan"
+      ],
+      "kunci_jawaban": "E"
+    },
+    {
+      "id_soal": 3,
+      "teks_pertanyaan": "Berikut ini ciri seni rupa modern ...",
+      "pilihan_jawaban": [
+        "A. Mengutamakan pakem",
+        "B. Bersifat sakral",
+        "C. Anonim dan turun-temurun",
+        "D. Tidak terikat pakem tradisi",
+        "E. Mengulangi tradisi"
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 4,
+      "teks_pertanyaan": "Seorang seniman menampilkan video mapping tentang isu lingkungan di galeri. Karya tersebut termasuk seni rupa ...",
+      "pilihan_jawaban": [
+        "A. Modern",
+        "B. Tradisional",
+        "C. Kontemporer",
+        "D. Prasejarah",
+        "E. Klasik"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 5,
+      "teks_pertanyaan": "Karya seni rupa dua dimensi yang dibuat dengan teknik membatik disebut ...",
+      "pilihan_jawaban": [
+        "A. Seni karikatur",
+        "B. Seni poster",
+        "C. Seni kriya anyam",
+        "D. Seni kriya batik",
+        "E. Seni lukis"
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 6,
+      "teks_pertanyaan": "Bidang seperti segitiga, persegi, dan persegi panjang termasuk contoh bidang ...",
+      "pilihan_jawaban": [
+        "A. Abstrak",
+        "B. Asimetris",
+        "C. Geometrik",
+        "D. Tak beraturan",
+        "E. Semu"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 7,
+      "teks_pertanyaan": "Rani membuat poster pensi sekolah dan merasa hasilnya terlalu monoton. Ia lalu menempatkan huruf berwarna hitam di atas latar putih, sehingga dua unsur yang berlawanan itu membuat poster lebih menarik. Prinsip seni rupa yang Rani terapkan adalah ...",
+      "pilihan_jawaban": [
+        "A. Gradasi",
+        "B. Kesatuan",
+        "C. Harmoni",
+        "D. Kontras",
+        "E. Proporsi"
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 8,
+      "teks_pertanyaan": "Bu Ratna mengajak siswa ke tempat yang menyimpan benda bersejarah dan dikelola pemerintah. Tempat tersebut adalah ...",
+      "pilihan_jawaban": [
+        "A. Ruang virtual",
+        "B. Museum privat",
+        "C. Galeri komersial",
+        "D. Ruang alternatif",
+        "E. Museum publik"
+      ],
+      "kunci_jawaban": "E"
+    },
+    {
+      "id_soal": 9,
+      "teks_pertanyaan": "Seni rupa tradisional di Indonesia banyak memakai bahan ...",
+      "pilihan_jawaban": [
+        "A. Alami",
+        "B. Plastik",
+        "C. Digital",
+        "D. Logam berat",
+        "E. Kaca"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 10,
+      "teks_pertanyaan": "Kakek Rudi membuat perhiasan dan wadah dari logam dengan keterampilan tangan. Menurut pembagian cabang seni rupa, kriya logam termasuk cabang seni ...",
+      "pilihan_jawaban": [
+        "A. Murni",
+        "B. Grafis",
+        "C. Kriya",
+        "D. Fotografi",
+        "E. Desain"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 11,
+      "teks_pertanyaan": "Seni rupa adalah cabang seni yang diungkapkan melalui media ...",
+      "pilihan_jawaban": [
+        "A. Kata-kata",
+        "B. Rupa (visual)",
+        "C. Aroma",
+        "D. Gerak",
+        "E. Suara"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 12,
+      "teks_pertanyaan": "Seorang siswa mengamati lukisan abstrak di galeri. Ia melihat ada keseimbangan yang memancar dari titik tengah ke segala arah, seperti sinar matahari. Jenis keseimbangan yang dimaksud adalah ...",
+      "pilihan_jawaban": [
+        "A. Keseimbangan sentral",
+        "B. Keseimbangan diagonal",
+        "C. Keseimbangan radial",
+        "D. Keseimbangan asimetris",
+        "E. Keseimbangan simetris"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 13,
+      "teks_pertanyaan": "Unsur seni rupa yang terjadi melalui penggabungan unsur bidang adalah ...",
+      "pilihan_jawaban": [
+        "A. Bentuk",
+        "B. Titik",
+        "C. Garis",
+        "D. Warna",
+        "E. Tekstur"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 14,
+      "teks_pertanyaan": "Menurut Feldman, fungsi seni rupa secara umum dibagi menjadi ... fungsi.",
+      "pilihan_jawaban": [
+        "A. Dua",
+        "B. Enam",
+        "C. Empat",
+        "D. Tiga",
+        "E. Lima"
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 15,
+      "teks_pertanyaan": "Seorang siswa mengamati lukisan pemandangan di dinding kelas. Ia melihat ada bagian yang tampak jauh dan ada yang tampak dekat, meskipun lukisan itu hanya digambar di atas kanvas yang datar. Unsur seni rupa yang menciptakan kesan tersebut adalah ...",
+      "pilihan_jawaban": [
+        "A. Titik",
+        "B. Warna primer",
+        "C. Ruang semu",
+        "D. Tekstur",
+        "E. Bidang geometrik"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 16,
+      "teks_pertanyaan": "Karya seni yang dibuat hanya untuk dinikmati keindahannya disebut seni rupa ...",
+      "pilihan_jawaban": [
+        "A. Murni",
+        "B. Campuran",
+        "C. Fungsional",
+        "D. Terapan",
+        "E. Klasik"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 17,
+      "teks_pertanyaan": "Sari menggambar sebuah apel di dekat jendela. Bagian apel yang terkena sinar matahari tampak terang, sedangkan bagian sebaliknya tampak gelap. Unsur seni rupa yang muncul karena benda bertimpa cahaya tersebut disebut ...",
+      "pilihan_jawaban": [
+        "A. Tekstur",
+        "B. Harmoni",
+        "C. Gelap terang",
+        "D. Kontras",
+        "E. Gradasi"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 18,
+      "teks_pertanyaan": "Ibu Wati memajang selembar kain tenun di dinding ruang tamunya. Kain itu memiliki panjang dan lebar saja, tanpa ketebalan yang berarti. Kain tenun termasuk contoh karya seni rupa ...",
+      "pilihan_jawaban": [
+        "A. Arca",
+        "B. Patung",
+        "C. Dua dimensi",
+        "D. Diorama",
+        "E. Bonsai"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 19,
+      "teks_pertanyaan": "Seorang desainer membuat motif kain dengan pola garis-garis yang diulang secara teratur dan terus-menerus. Pola tersebut menimbulkan kesan bergerak. Prinsip seni rupa yang digunakan adalah ...",
+      "pilihan_jawaban": [
+        "A. Irama (ritme)",
+        "B. Pusat perhatian",
+        "C. Keseimbangan",
+        "D. Komposisi",
+        "E. Gradasi"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 20,
+      "teks_pertanyaan": "Seorang perajin membuat tas dari anyaman bambu. Ia memilih bambu karena bahannya mudah didapat di lingkungan sekitar dan dapat digunakan langsung tanpa proses kimiawi. Berdasarkan sumbernya, bahan yang digunakan perajin tersebut termasuk ...",
+      "pilihan_jawaban": [
+        "A. Bahan baku olahan",
+        "B. Bahan cair",
+        "C. Bahan baku alami",
+        "D. Bahan keras",
+        "E. Bahan sintetis"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 21,
+      "teks_pertanyaan": "Susunan warna berdasarkan tingkat perpaduan berbagai warna secara berangsur-angsur, yang sering digunakan dalam karikatur dan lukisan, disebut ...",
+      "pilihan_jawaban": [
+        "A. Irama",
+        "B. Kontras",
+        "C. Harmoni",
+        "D. Gradasi",
+        "E. Kesatuan"
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 22,
+      "teks_pertanyaan": "Dina melukis untuk meluapkan rasa sedih setelah kehilangan kucingnya. Fungsi seni rupa yang ia terapkan adalah ...",
+      "pilihan_jawaban": [
+        "A. Keagamaan",
+        "B. Komersial",
+        "C. Sosial kemasyarakatan",
+        "D. Individual/pribadi",
+        "E. Fisik kebendaan"
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 23,
+      "teks_pertanyaan": "Ruang yang digunakan komunitas seni untuk berkumpul dan memamerkan karya disebut ...",
+      "pilihan_jawaban": [
+        "A. Museum",
+        "B. Galeri",
+        "C. Ruang publik",
+        "D. Ruang alternatif",
+        "E. Ruang virtual"
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 24,
+      "teks_pertanyaan": "Seorang perupa membuat lukisan dengan objek utama seorang penari di tengah kanvas, sedangkan latar belakangnya dibuat lebih gelap dan tidak terlalu detail. Tujuan perupa tersebut adalah ...",
+      "pilihan_jawaban": [
+        "A. Menciptakan keseimbangan simetris",
+        "B. Menciptakan kesatuan",
+        "C. Membuat gradasi warna",
+        "D. Menonjolkan pusat perhatian",
+        "E. Menambah tekstur"
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 25,
+      "teks_pertanyaan": "Ruang untuk menampilkan karya dalam pameran yang biasanya bersifat komersial adalah ...",
+      "pilihan_jawaban": [
+        "A. Museum",
+        "B. Ruang alternatif",
+        "C. Ruang virtual",
+        "D. Galeri",
+        "E. Ruang publik"
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 26,
+      "teks_pertanyaan": "Seni rupa terapan menitikberatkan pada fungsi ...",
+      "pilihan_jawaban": [
+        "A. Guna",
+        "B. Hiburan",
+        "C. Ritual",
+        "D. Dekoratif saja",
+        "E. Sosial"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 27,
+      "teks_pertanyaan": "Ciri seni rupa kontemporer adalah ...",
+      "pilihan_jawaban": [
+        "A. Statis",
+        "B. Pluralisme dan kebebasan",
+        "C. Hanya memakai media konvensional",
+        "D. Terikat pakem",
+        "E. Mengutamakan ornamen tradisional"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 28,
+      "teks_pertanyaan": "Terwujudnya karya seni rupa tidak hanya ditentukan oleh bakat, tetapi yang terutama oleh ...",
+      "pilihan_jawaban": [
+        "A. Harga bahan yang mahal",
+        "B. Nama besar seniman",
+        "C. Bakat yang sudah lama terpendam di dalam diri",
+        "D. Tempat pameran yang bergengsi",
+        "E. Latihan dan kesungguhan dalam berkarya"
+      ],
+      "kunci_jawaban": "E"
+    },
+    {
+      "id_soal": 29,
+      "teks_pertanyaan": "Seni rupa modern mengutamakan ...",
+      "pilihan_jawaban": [
+        "A. Adat istiadat",
+        "B. Kebiasaan leluhur",
+        "C. Pakem",
+        "D. Eksperimen",
+        "E. Pewarisan"
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 30,
+      "teks_pertanyaan": "Kakak Dewi kuliah di jurusan yang mempelajari perancangan bangunan, rumah, dan gedung. Menurut cabang seni rupa, arsitektur termasuk seni ...",
+      "pilihan_jawaban": [
+        "A. Murni",
+        "B. Grafis",
+        "C. Kriya",
+        "D. Desain",
+        "E. Keramik"
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 31,
+      "teks_pertanyaan": "Nadia sedang belajar mencampur cat di kelas Seni Budaya. Gurunya menjelaskan bahwa menurut teori Brewster, semua warna yang ada berasal dari tiga warna pokok. Tiga warna pokok (primer) tersebut adalah ...",
+      "pilihan_jawaban": [
+        "A. Merah, putih, hitam",
+        "B. Merah, kuning, biru",
+        "C. Merah, hijau, biru",
+        "D. Hitam, putih, abu-abu",
+        "E. Jingga, ungu, hijau"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 32,
+      "teks_pertanyaan": "Seorang siswa melukis potret wajah manusia dengan gradasi warna yang halus dan garis wajah yang rapi serta simetris pada kedua sisi, namun gurunya menilai hasilnya “kurang wajar” karena jarak kedua mata terlalu lebar dibanding lebar hidung, ukuran mulut terlalu kecil dibanding lebar wajah, dan posisi alis terlalu jauh dari mata sehingga tidak sebanding dengan bagian wajah lainnya. Berdasarkan ilustrasi tersebut, prinsip seni rupa apa yang belum diterapkan dengan tepat oleh siswa sehingga karyanya terlihat kurang wajar?",
+      "pilihan_jawaban": [
+        "A. Gradasi",
+        "B. Kesatuan",
+        "C. Keseimbangan",
+        "D. Irama",
+        "E. Proporsi"
+      ],
+      "kunci_jawaban": "E"
+    },
+    {
+      "id_soal": 33,
+      "teks_pertanyaan": "Kakek menyimpan keris pusaka warisan leluhur yang kini dipajang sebagai hiasan. Keris tersebut termasuk seni rupa ...",
+      "pilihan_jawaban": [
+        "A. Abstrak",
+        "B. Modern",
+        "C. Kontemporer",
+        "D. Post-modern",
+        "E. Tradisional"
+      ],
+      "kunci_jawaban": "E"
+    },
+    {
+      "id_soal": 34,
+      "teks_pertanyaan": "Raka membuat kursi bambu yang indah dan nyaman diduduki. Kursi tersebut termasuk seni rupa ...",
+      "pilihan_jawaban": [
+        "A. Terapan",
+        "B. Kontemporer",
+        "C. Lukis",
+        "D. Dua dimensi",
+        "E. Murni"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 35,
+      "teks_pertanyaan": "Pendekatan apresiasi melalui proses penciptaan karya secara langsung disebut pendekatan ...",
+      "pilihan_jawaban": [
+        "A. Aplikatif",
+        "B. Historis",
+        "C. Estetis",
+        "D. Problematik",
+        "E. Teoretis"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 36,
+      "teks_pertanyaan": "Ruang yang menyimpan dan merawat benda bersejarah adalah ...",
+      "pilihan_jawaban": [
+        "A. Ruang publik",
+        "B. Galeri",
+        "C. Museum",
+        "D. Kios",
+        "E. Ruang alternatif"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 37,
+      "teks_pertanyaan": "Memamerkan karya seni lewat Instagram termasuk ruang ...",
+      "pilihan_jawaban": [
+        "A. Publik",
+        "B. Alternatif",
+        "C. Museum",
+        "D. Komersial",
+        "E. Virtual"
+      ],
+      "kunci_jawaban": "E"
+    },
+    {
+      "id_soal": 38,
+      "teks_pertanyaan": "Berdasarkan cabang ilmunya, seni rupa terdiri atas seni murni, seni desain, dan seni ...",
+      "pilihan_jawaban": [
+        "A. Musik",
+        "B. Tari",
+        "C. Kriya",
+        "D. Sastra",
+        "E. Teater"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 39,
+      "teks_pertanyaan": "Berikut ini yang merupakan media baru dalam seni rupa kontemporer adalah ...",
+      "pilihan_jawaban": [
+        "A. Batik tulis",
+        "B. Lukisan kanvas",
+        "C. Seni instalasi",
+        "D. Relief candi",
+        "E. Ukir kayu"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 40,
+      "teks_pertanyaan": "Bahan karya seni rupa dua dimensi yang digunakan untuk mewujudkan karya seni rupa dan berfungsi sebagai bahan utama (medium) contohnya adalah ...",
+      "pilihan_jawaban": [
+        "A. Kayu dan paku",
+        "B. Lem dan staples",
+        "C. Kanvas dan cat",
+        "D. Penggaris dan pensil",
+        "E. Gunting dan pisau"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 41,
+      "teks_pertanyaan": "Seorang siswa ingin melukis di atas kanvas. Ia membeli kanvas, cat minyak, dan kuas. Namun ia juga membutuhkan kayu dan paku untuk membuat bingkai kanvas. Dalam hal ini, kayu dan paku berfungsi sebagai ...",
+      "pilihan_jawaban": [
+        "A. Bahan sintetis",
+        "B. Bahan penunjang",
+        "C. Bahan utama",
+        "D. Medium",
+        "E. Alat utama"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 42,
+      "teks_pertanyaan": "Istilah tradisional berasal dari kata ...",
+      "pilihan_jawaban": [
+        "A. Modern",
+        "B. Teknologi",
+        "C. Tradisi",
+        "D. Tradisional",
+        "E. Adat"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 43,
+      "teks_pertanyaan": "Seorang desainer grafis membuat poster dengan warna latar biru muda dan teks berwarna kuning cerah. Perpaduan ini membuat poster terlihat serasi dan tidak saling bertentangan. Prinsip seni rupa yang diterapkan adalah ...",
+      "pilihan_jawaban": [
+        "A. Harmoni",
+        "B. Kontras",
+        "C. Irama",
+        "D. Proporsi",
+        "E. Gradasi"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 44,
+      "teks_pertanyaan": "Prinsip keseimbangan yang memberikan daya tarik sama di setiap sisi karya seni rupa dapat dibedakan menjadi beberapa jenis, kecuali ...",
+      "pilihan_jawaban": [
+        "A. Keseimbangan asimetris",
+        "B. Keseimbangan diagonal",
+        "C. Keseimbangan gradasi",
+        "D. Keseimbangan simetris",
+        "E. Keseimbangan sentral"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 45,
+      "teks_pertanyaan": "Kata “tradisional” berasal dari kata “tradisi” yang berarti ...",
+      "pilihan_jawaban": [
+        "A. Gaya hidup modern",
+        "B. Adat kebiasaan turun-temurun",
+        "C. Karya seni terbaru",
+        "D. Aliran akademis",
+        "E. Penemuan teknologi"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 46,
+      "teks_pertanyaan": "Perkembangan seni rupa tradisional sudah dimulai sejak zaman ...",
+      "pilihan_jawaban": [
+        "A. Modern",
+        "B. Kontemporer",
+        "C. Prasejarah",
+        "D. Industri",
+        "E. Digital"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 47,
+      "teks_pertanyaan": "Seni rupa modern dihasilkan pada tahun ...",
+      "pilihan_jawaban": [
+        "A. 1560-an – 1670-an",
+        "B. 1760-an – 1870-an",
+        "C. 1860-an – 1970-an",
+        "D. 1960-an – 2070-an",
+        "E. 1990-an – sekarang"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 48,
+      "teks_pertanyaan": "Peninggalan seni rupa manusia purba banyak ditemukan di ...",
+      "pilihan_jawaban": [
+        "A. Istana",
+        "B. Gua",
+        "C. Museum",
+        "D. Galeri",
+        "E. Pasar"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 49,
+      "teks_pertanyaan": "Seni rupa kontemporer berkaitan dengan konteks ...",
+      "pilihan_jawaban": [
+        "A. Adat daerah saja",
+        "B. Ruang dan waktu masa kini",
+        "C. Masa lampau",
+        "D. Masa prasejarah",
+        "E. Satu aliran saja"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 50,
+      "teks_pertanyaan": "Istilah \"contemporary\" dalam seni budaya kontemporer terikat dengan waktu ...",
+      "pilihan_jawaban": [
+        "A. Masa lampau",
+        "B. Masa prasejarah",
+        "C. Masa kini",
+        "D. Masa nenek moyang",
+        "E. Masa 1860-an"
+      ],
+      "kunci_jawaban": "C"
+    }
+  ]
+}
