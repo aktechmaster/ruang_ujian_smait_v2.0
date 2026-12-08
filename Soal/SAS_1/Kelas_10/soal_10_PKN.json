@@ -1,0 +1,610 @@
+{
+  "metadata": {
+    "mata_pelajaran": "Pendidikan Pancasila",
+    "jenis_ujian": "SAS_1",
+    "jumlah_soal": 50,
+    "durasi_menit": 80
+  },
+  "bank_soal": [
+    {
+      "id_soal": 1,
+      "teks_pertanyaan": "Hukum adalah seperangkat aturan yang dibuat oleh ....",
+      "pilihan_jawaban": [
+        "A. Kelompok masyarakat tertentu",
+        "B. Pemerintah atau lembaga yang berwenang",
+        "C. Organisasi masyarakat saja",
+        "D. Pemimpin keluarga",
+        "E. Individu yang memiliki kekuasaan"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 2,
+      "teks_pertanyaan": "Tujuan utama dibentuknya hukum dalam kehidupan masyarakat adalah ....",
+      "pilihan_jawaban": [
+        "A. Membatasi seluruh kebebasan masyarakat",
+        "B. Memberikan keuntungan kepada kelompok tertentu",
+        "C. Menciptakan ketertiban, keadilan, dan kepastian hukum",
+        "D. Menghilangkan hak masyarakat",
+        "E. Memberikan kekuasaan tanpa batas kepada pemerintah"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 3,
+      "teks_pertanyaan": "Perilaku taat hukum dapat diartikan sebagai ....",
+      "pilihan_jawaban": [
+        "A. Mematuhi aturan hanya ketika diawasi",
+        "B. Mengikuti aturan yang menguntungkan diri sendiri",
+        "C. Menghindari hukuman dengan berbagai cara",
+        "D. Mematuhi peraturan yang berlaku dengan kesadaran dan tanggung jawab",
+        "E. Melaksanakan aturan apabila diperintahkan orang lain"
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 4,
+      "teks_pertanyaan": "Salah satu ciri norma hukum yang membedakannya dari norma lainnya adalah ....",
+      "pilihan_jawaban": [
+        "A. Tidak memiliki aturan yang jelas",
+        "B. Bersifat memaksa dan memiliki sanksi tegas",
+        "C. Hanya berlaku dalam lingkungan keluarga",
+        "D. Tidak memiliki lembaga penegak",
+        "E. Bersumber dari kebiasaan pribadi"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 5,
+      "teks_pertanyaan": "Berikut ini yang merupakan contoh perilaku taat hukum di lingkungan sekolah adalah ....",
+      "pilihan_jawaban": [
+        "A. Datang terlambat setiap hari",
+        "B. Menyontek ketika ujian",
+        "C. Mematuhi tata tertib sekolah",
+        "D. Membolos saat pelajaran",
+        "E. Merusak fasilitas sekolah"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 6,
+      "teks_pertanyaan": "Kesadaran hukum merupakan ....",
+      "pilihan_jawaban": [
+        "A. Pengetahuan dan pemahaman seseorang terhadap hukum serta kemauan untuk menaatinya",
+        "B. Kemampuan seseorang untuk menghindari hukum",
+        "C. Keinginan untuk membuat peraturan sendiri",
+        "D. Sikap menolak semua aturan",
+        "E. Keinginan untuk mendapatkan hukuman"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 7,
+      "teks_pertanyaan": "Contoh perilaku taat hukum di lingkungan masyarakat adalah ....",
+      "pilihan_jawaban": [
+        "A. Membuang sampah ke sungai",
+        "B. Mengganggu ketertiban umum",
+        "C. Melakukan tindakan vandalisme",
+        "D. Menjaga ketertiban dan mematuhi aturan lingkungan",
+        "E. Mengabaikan kegiatan masyarakat"
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 8,
+      "teks_pertanyaan": "Jika seseorang melanggar peraturan lalu lintas, maka ia dapat dikenakan ....",
+      "pilihan_jawaban": [
+        "A. Penghargaan",
+        "B. Sanksi sesuai ketentuan hukum",
+        "C. Kenaikan jabatan",
+        "D. Hadiah dari pemerintah",
+        "E. Pembebasan dari kewajiban"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 9,
+      "teks_pertanyaan": "Salah satu manfaat menaati hukum dalam kehidupan berbangsa dan bernegara adalah ....",
+      "pilihan_jawaban": [
+        "A. Meningkatkan konflik sosial",
+        "B. Menimbulkan ketidakadilan",
+        "C. Menciptakan kehidupan yang aman dan tertib",
+        "D. Mengurangi tanggung jawab warga negara",
+        "E. Membatasi kerja sama masyarakat"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 10,
+      "teks_pertanyaan": "Berikut ini yang merupakan contoh pelanggaran hukum di lingkungan masyarakat adalah ....",
+      "pilihan_jawaban": [
+        "A. Membayar pajak sesuai ketentuan",
+        "B. Mengikuti kegiatan gotong royong",
+        "C. Menghormati hak orang lain",
+        "D. Melakukan pencurian terhadap barang milik orang lain",
+        "E. Mematuhi peraturan lingkungan"
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 11,
+      "teks_pertanyaan": "Lembaga yang memiliki kewenangan untuk mengadili perkara dan memutuskan suatu perkara hukum adalah ....",
+      "pilihan_jawaban": [
+        "A. Sekolah",
+        "B. Pengadilan",
+        "C. Organisasi pemuda",
+        "D. Karang taruna",
+        "E. Lembaga pendidikan"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 12,
+      "teks_pertanyaan": "Sikap yang tepat ketika melihat teman melakukan pelanggaran tata tertib sekolah adalah ....",
+      "pilihan_jawaban": [
+        "A. Membiarkannya karena bukan urusan kita",
+        "B. Ikut melakukan pelanggaran",
+        "C. Menegur dengan baik dan mengingatkannya untuk menaati aturan",
+        "D. Menyebarkan kesalahannya di media sosial",
+        "E. Melindunginya agar tidak diketahui guru"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 13,
+      "teks_pertanyaan": "Hukum harus berlaku bagi seluruh warga negara tanpa membedakan kedudukan, jabatan, maupun kekayaan. Hal tersebut merupakan prinsip ....",
+      "pilihan_jawaban": [
+        "A. Kekuasaan tertinggi",
+        "B. Kebebasan tanpa batas",
+        "C. Kepentingan pribadi",
+        "D. Persamaan di hadapan hukum",
+        "E. Keistimewaan kelompok tertentu"
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 14,
+      "teks_pertanyaan": "Salah satu contoh perilaku taat hukum dalam menggunakan media sosial adalah ....",
+      "pilihan_jawaban": [
+        "A. Menyebarkan berita bohong",
+        "B. Menghina orang lain",
+        "C. Menyebarkan data pribadi tanpa izin",
+        "D. Membuat akun untuk melakukan penipuan",
+        "E. Memeriksa kebenaran informasi sebelum membagikannya"
+      ],
+      "kunci_jawaban": "E"
+    },
+    {
+      "id_soal": 15,
+      "teks_pertanyaan": "Apabila masyarakat tidak memiliki kesadaran hukum, maka kemungkinan yang terjadi adalah ....",
+      "pilihan_jawaban": [
+        "A. Kehidupan semakin tertib",
+        "B. Pelanggaran hukum meningkat dan ketertiban terganggu",
+        "C. Keadilan semakin mudah terwujud",
+        "D. Konflik masyarakat berkurang",
+        "E. Keamanan semakin terjamin"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 16,
+      "teks_pertanyaan": "Hubungan antara hak dan kewajiban dalam kehidupan bernegara adalah ....",
+      "pilihan_jawaban": [
+        "A. Hak lebih penting daripada kewajiban",
+        "B. Kewajiban tidak perlu dilaksanakan",
+        "C. Hak dan kewajiban harus dilaksanakan secara seimbang",
+        "D. Hak hanya dimiliki pejabat negara",
+        "E. Kewajiban hanya berlaku bagi masyarakat kecil"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 17,
+      "teks_pertanyaan": "Seorang siswa menemukan dompet milik temannya di lingkungan sekolah. Tindakan yang mencerminkan perilaku jujur dan taat aturan adalah ....",
+      "pilihan_jawaban": [
+        "A. Mengambil uangnya",
+        "B. Menyimpan dompet tersebut",
+        "C. Membiarkan dompet di tempat semula",
+        "D. Menyerahkan dompet kepada guru atau pemiliknya",
+        "E. Memberikan dompet kepada teman lain"
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 18,
+      "teks_pertanyaan": "Peraturan perundang-undangan tertinggi dalam hierarki peraturan perundang-undangan di Indonesia adalah ....",
+      "pilihan_jawaban": [
+        "A. Peraturan Presiden",
+        "B. Undang-Undang",
+        "C. Peraturan Pemerintah",
+        "D. Peraturan Daerah",
+        "E. Undang-Undang Dasar Negara Republik Indonesia Tahun 1945"
+      ],
+      "kunci_jawaban": "E"
+    },
+    {
+      "id_soal": 19,
+      "teks_pertanyaan": "Salah satu bentuk partisipasi warga negara dalam mewujudkan budaya taat hukum adalah ....",
+      "pilihan_jawaban": [
+        "A. Mengabaikan peraturan yang berlaku",
+        "B. Mematuhi hukum dan mengingatkan masyarakat untuk menaati aturan",
+        "C. Mengutamakan kepentingan pribadi",
+        "D. Melakukan tindakan main hakim sendiri",
+        "E. Menolak semua kebijakan pemerintah"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 20,
+      "teks_pertanyaan": "Seorang warga tetap menaati peraturan meskipun tidak ada petugas yang mengawasi. Sikap tersebut menunjukkan ....",
+      "pilihan_jawaban": [
+        "A. Ketakutan terhadap hukuman",
+        "B. Keterpaksaan dalam bertindak",
+        "C. Kesadaran hukum yang tinggi",
+        "D. Keinginan mendapatkan pujian",
+        "E. Ketergantungan kepada orang lain"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 21,
+      "teks_pertanyaan": "Perilaku taat hukum dalam lingkungan keluarga dapat ditunjukkan dengan cara ....",
+      "pilihan_jawaban": [
+        "A. Membantah setiap nasihat orang tua",
+        "B. Mematuhi aturan yang telah disepakati keluarga",
+        "C. Mengabaikan tugas rumah",
+        "D. Pulang ke rumah sesuka hati",
+        "E. Mengambil barang milik saudara tanpa izin"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 22,
+      "teks_pertanyaan": "Contoh perilaku taat hukum di lingkungan sekolah adalah ....",
+      "pilihan_jawaban": [
+        "A. Datang terlambat setiap hari",
+        "B. Menyontek ketika ujian",
+        "C. Mematuhi tata tertib sekolah",
+        "D. Membolos saat pelajaran berlangsung",
+        "E. Merusak fasilitas sekolah"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 23,
+      "teks_pertanyaan": "Tujuan utama seseorang harus menaati hukum dalam kehidupan bermasyarakat adalah ....",
+      "pilihan_jawaban": [
+        "A. Mendapatkan pujian dari orang lain",
+        "B. Menghindari seluruh kegiatan masyarakat",
+        "C. Menciptakan ketertiban, keamanan, dan keadilan",
+        "D. Mendapatkan kedudukan yang tinggi",
+        "E. Membatasi kebebasan orang lain"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 24,
+      "teks_pertanyaan": "Seorang siswa menemukan dompet di lingkungan sekolah. Sikap yang mencerminkan perilaku taat aturan adalah ....",
+      "pilihan_jawaban": [
+        "A. Mengambil uangnya dan membuang dompetnya",
+        "B. Menyimpan dompet tersebut untuk diri sendiri",
+        "C. Memberikan dompet kepada guru atau petugas sekolah",
+        "D. Membiarkannya begitu saja",
+        "E. Memberikannya kepada teman dekat"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 25,
+      "teks_pertanyaan": "Ketika orang tua memberikan tugas membersihkan rumah, sikap yang sebaiknya dilakukan seorang anak adalah ....",
+      "pilihan_jawaban": [
+        "A. Mengabaikan perintah tersebut",
+        "B. Menyuruh orang lain mengerjakannya",
+        "C. Melaksanakan tugas dengan penuh tanggung jawab",
+        "D. Marah kepada orang tua",
+        "E. Pergi bermain tanpa izin"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 26,
+      "teks_pertanyaan": "Berikut ini yang merupakan contoh pelanggaran aturan di lingkungan masyarakat adalah ....",
+      "pilihan_jawaban": [
+        "A. Mengikuti kerja bakti",
+        "B. Menjaga kebersihan lingkungan",
+        "C. Menghormati tetangga",
+        "D. Membuang sampah sembarangan",
+        "E. Mengikuti kegiatan ronda"
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 27,
+      "teks_pertanyaan": "Tata tertib sekolah dibuat dengan tujuan ....",
+      "pilihan_jawaban": [
+        "A. Membatasi kreativitas peserta didik",
+        "B. Menciptakan suasana belajar yang tertib dan nyaman",
+        "C. Memberikan hukuman kepada semua siswa",
+        "D. Membuat siswa takut kepada guru",
+        "E. Mengurangi kebebasan belajar"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 28,
+      "teks_pertanyaan": "Seorang siswa terlambat datang ke sekolah karena bangun kesiangan. Tindakan yang tepat adalah ....",
+      "pilihan_jawaban": [
+        "A. Berbohong kepada guru",
+        "B. Menyalahkan orang tua",
+        "C. Menerima konsekuensi dan berusaha tidak mengulanginya",
+        "D. Tidak masuk sekolah",
+        "E. Meminta teman berbohong untuknya"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 29,
+      "teks_pertanyaan": "Kesadaran hukum merupakan sikap ....",
+      "pilihan_jawaban": [
+        "A. Takut terhadap semua orang",
+        "B. Mematuhi hukum hanya ketika diawasi",
+        "C. Memahami dan menaati aturan karena kesadaran diri",
+        "D. Menghindari tanggung jawab",
+        "E. Melanggar aturan ketika tidak ada petugas"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 30,
+      "teks_pertanyaan": "Contoh perilaku taat hukum dalam berlalu lintas adalah ....",
+      "pilihan_jawaban": [
+        "A. Mengendarai kendaraan tanpa memperhatikan rambu",
+        "B. Menggunakan helm saat mengendarai sepeda motor",
+        "C. Menerobos lampu merah ketika jalan sepi",
+        "D. Berkendara melawan arah",
+        "E. Menggunakan trotoar untuk berkendara"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 31,
+      "teks_pertanyaan": "Apabila seorang anggota masyarakat melanggar aturan yang telah disepakati bersama, maka ....",
+      "pilihan_jawaban": [
+        "A. Dibiarkan karena merupakan urusan pribadi",
+        "B. Mendapatkan teguran atau sanksi sesuai aturan",
+        "C. Langsung dikucilkan selamanya",
+        "D. Dibebaskan dari semua tanggung jawab",
+        "E. Diberikan penghargaan"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 32,
+      "teks_pertanyaan": "Berikut yang termasuk perilaku taat aturan dalam keluarga adalah ....",
+      "pilihan_jawaban": [
+        "A. Menggunakan barang milik orang tua tanpa izin",
+        "B. Tidak menghormati anggota keluarga",
+        "C. Membantu menjaga ketertiban dan kebersihan rumah",
+        "D. Mengabaikan nasihat orang tua",
+        "E. Bertengkar dengan saudara setiap hari"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 33,
+      "teks_pertanyaan": "Ketika melihat teman melakukan tindakan vandalisme dengan mencoret-coret meja sekolah, sikap yang tepat adalah ....",
+      "pilihan_jawaban": [
+        "A. Ikut melakukan hal yang sama",
+        "B. Membiarkan karena bukan urusan sendiri",
+        "C. Menegur dengan baik dan melaporkannya kepada guru",
+        "D. Membantu menyembunyikan perbuatannya",
+        "E. Memuji tindakan tersebut"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 34,
+      "teks_pertanyaan": "Salah satu akibat apabila masyarakat tidak memiliki kesadaran hukum adalah ....",
+      "pilihan_jawaban": [
+        "A. Kehidupan menjadi lebih teratur",
+        "B. Terciptanya keadilan secara merata",
+        "C. Meningkatnya ketertiban masyarakat",
+        "D. Terjadinya kekacauan dan konflik sosial",
+        "E. Masyarakat semakin disiplin"
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 35,
+      "teks_pertanyaan": "Peraturan yang dibuat dan disepakati oleh warga untuk menjaga ketertiban lingkungan disebut ....",
+      "pilihan_jawaban": [
+        "A. Peraturan keluarga",
+        "B. Tata tertib kelas",
+        "C. Aturan masyarakat",
+        "D. Kebiasaan pribadi",
+        "E. Perintah individu"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 36,
+      "teks_pertanyaan": "Seorang siswa melihat temannya menyontek saat ujian. Perilaku yang menunjukkan sikap menjunjung tinggi kejujuran adalah ....",
+      "pilihan_jawaban": [
+        "A. Ikut menyontek agar mendapatkan nilai tinggi",
+        "B. Memberikan jawaban kepada teman",
+        "C. Menolak ikut menyontek dan mengerjakan ujian secara mandiri",
+        "D. Membiarkan teman menyalin jawaban sendiri",
+        "E. Menyembunyikan kertas contekan teman"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 37,
+      "teks_pertanyaan": "Sikap menghormati hak orang lain di lingkungan masyarakat dapat diwujudkan dengan ....",
+      "pilihan_jawaban": [
+        "A. Memutar musik keras pada malam hari",
+        "B. Menggunakan fasilitas umum secara sembarangan",
+        "C. Menghargai ketenangan dan kenyamanan tetangga",
+        "D. Menguasai jalan umum untuk kepentingan pribadi",
+        "E. Mengabaikan kepentingan bersama"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 38,
+      "teks_pertanyaan": "Mengapa setiap warga negara wajib menaati hukum yang berlaku?",
+      "pilihan_jawaban": [
+        "A. Karena hukum hanya berlaku bagi masyarakat kecil",
+        "B. Karena hukum dibuat untuk kepentingan pribadi penguasa",
+        "C. Karena hukum menjadi pedoman dalam mengatur kehidupan bernegara",
+        "D. Karena hukum dapat diabaikan oleh orang tertentu",
+        "E. Karena hukum hanya berlaku ketika terjadi kejahatan"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 39,
+      "teks_pertanyaan": "Seorang warga ikut serta dalam kegiatan kerja bakti membersihkan lingkungan. Tindakan tersebut mencerminkan ....",
+      "pilihan_jawaban": [
+        "A. Sikap individualisme",
+        "B. Kepedulian dan tanggung jawab sosial",
+        "C. Perilaku melanggar hukum",
+        "D. Sikap tidak peduli",
+        "E. Keinginan menguasai lingkungan"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 40,
+      "teks_pertanyaan": "Hubungan antara perilaku taat hukum dengan nilai-nilai Pancasila adalah ....",
+      "pilihan_jawaban": [
+        "A. Keduanya tidak memiliki hubungan",
+        "B. Taat hukum hanya berkaitan dengan sila kelima",
+        "C. Taat hukum merupakan salah satu bentuk pengamalan nilai-nilai Pancasila",
+        "D. Pancasila tidak mengatur kehidupan masyarakat",
+        "E. Hukum hanya berlaku bagi orang yang memahami Pancasila"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 41,
+      "teks_pertanyaan": "Apa yang dimaksud dengan \"negara hukum?",
+      "pilihan_jawaban": [
+        "A. Negara yang diatur oleh hukum",
+        "B. Negara yang diatur oleh kekuasaan absolut",
+        "C. Negara yang diatur oleh kebijakan pemerintah",
+        "D. Negara yang tidak diatur oleh hukum",
+        "E. Negara tanpa hukum"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 42,
+      "teks_pertanyaan": "Apa yang dimaksud dengan kebebasan berpendapat?",
+      "pilihan_jawaban": [
+        "A. Hak untuk berbicara",
+        "B. Hak untuk berpikir",
+        "C. Hak untuk menyatakan pendapat",
+        "D. Hak untuk berbicara dan berpikir",
+        "E. Hak untuk menyela pendapat orang lain"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 43,
+      "teks_pertanyaan": "Mengapa kebebasan berpendapat dianggap penting dalam sebuah masyarakat demokratis?",
+      "pilihan_jawaban": [
+        "A. Untuk membatasi kebebasan individu",
+        "B. Untuk mempromosikan otoritarianisme",
+        "C. Untuk memastikan kerahasiaan informasi",
+        "D. Untuk mempromosi suatu partai",
+        "E. Untuk mendorong partisipasi dan diskusi yang sehat"
+      ],
+      "kunci_jawaban": "E"
+    },
+    {
+      "id_soal": 44,
+      "teks_pertanyaan": "Kebebasan berpendapat berlaku untuk:",
+      "pilihan_jawaban": [
+        "A. Hanya pejabat pemerintah",
+        "B. Hanya di sekolah",
+        "C. Semua individu tanpa memandang status atau jabatan",
+        "D. Hanya di tempat-tempat umum",
+        "E. Presiden dan wakil presiden"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 45,
+      "teks_pertanyaan": "Bagaimana peran media massa dalam mendukung kebebasan berpendapat?",
+      "pilihan_jawaban": [
+        "A. Hanya melaporkan berita yang sesuai dengan pandangan redaksi",
+        "B. Memberikan informasi secara objektif dan jelas",
+        "C. Memilih berita berdasarkan popularitas",
+        "D. Menyensor semua berita yang dianggap kontroversial",
+        "E. Tidak memberi izin untuk berpendapat"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 46,
+      "teks_pertanyaan": "Apa yang menjadi ciri khas sila pertama Pancasila?",
+      "pilihan_jawaban": [
+        "A. Kebebasan beragama",
+        "B. Kemerdekaan berpendapat",
+        "C. Kepemimpinan nasional",
+        "D. Nilai persatuan",
+        "E. Ketidakdiskriminan berdasarkan agama"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 47,
+      "teks_pertanyaan": "Apa yang menjadi ciri khas sila keempat Pancasila?",
+      "pilihan_jawaban": [
+        "A. Kebebasan beragama",
+        "B. Kemerdekaan berpendapat",
+        "C. Kepemimpinan nasional",
+        "D. Pemerataan ekonomi",
+        "E. Persatuan dan kesatuan"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 48,
+      "teks_pertanyaan": "Pancasila adalah dasar negara Indonesia sejak...",
+      "pilihan_jawaban": [
+        "A. Proklamasi Kemerdekaan",
+        "B. Konferensi Meja Bundar",
+        "C. Sumpah Pemuda",
+        "D. Kedatangan bangsa Belanda",
+        "E. Soekrano di lantik jadi presiden"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 49,
+      "teks_pertanyaan": "Kapan lahirnya Pancasila...",
+      "pilihan_jawaban": [
+        "A. 17 Agustus 1945",
+        "B. 28 Oktober 1928",
+        "C. Agustus 1945",
+        "D. 10 November 1928",
+        "E. 1 Juni 1945"
+      ],
+      "kunci_jawaban": "E"
+    },
+    {
+      "id_soal": 50,
+      "teks_pertanyaan": "Apa yang diartikan oleh sila ketiga Pancasila, \"Persatuan Indonesia\"?",
+      "pilihan_jawaban": [
+        "A. Kesatuan wilayah",
+        "B. Kesetaraan gender",
+        "C. Kesetaraan suku, agama, ras, dan antar golongan (SARA)",
+        "D. Kesetaraan ekonomi",
+        "E. Kebebasan berpendapat"
+      ],
+      "kunci_jawaban": "C"
+    }
+  ]
+}
