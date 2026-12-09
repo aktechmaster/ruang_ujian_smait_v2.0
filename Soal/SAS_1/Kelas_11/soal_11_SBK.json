@@ -1,0 +1,610 @@
+{
+  "metadata": {
+    "mata_pelajaran": "Seni Budaya",
+    "jenis_ujian": "SAS_1",
+    "jumlah_soal": 50,
+    "durasi_menit": 90
+  },
+  "bank_soal": [
+    {
+      "id_soal": 1,
+      "teks_pertanyaan": "Menghias panggung untuk acara perpisahan kelas 12 agar terlihat meriah dan indah merupakan wujud dari penerapan seni ...",
+      "pilihan_jawaban": [
+        "A. Seni lukis",
+        "B. Seni dekorasi",
+        "C. Seni arsitektur",
+        "D. Seni keramik",
+        "E. Seni rupa"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 2,
+      "teks_pertanyaan": "Sari melukis langit senja dengan deretan warna ungu menuju merah yang letaknya berdampingan pada lingkaran warna. Susunan warna tersebut disebut warna ...",
+      "pilihan_jawaban": [
+        "A. Sekunder",
+        "B. Primer",
+        "C. Komplementer",
+        "D. Netral",
+        "E. Analogus"
+      ],
+      "kunci_jawaban": "E"
+    },
+    {
+      "id_soal": 3,
+      "teks_pertanyaan": "Lia melukis wajah temannya. Hasilnya tampak janggal karena hidung terlalu besar dibanding mata dan mulut. Prinsip yang kurang diperhatikan Lia adalah ...",
+      "pilihan_jawaban": [
+        "A. Irama",
+        "B. Gradasi",
+        "C. Proporsi",
+        "D. Harmoni",
+        "E. Kontras"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 4,
+      "teks_pertanyaan": "Rani mencampur cat merah dan cat kuning pada palet untuk melukis matahari terbenam. Warna hasil campuran Rani termasuk warna ...",
+      "pilihan_jawaban": [
+        "A. Analogus",
+        "B. Primer",
+        "C. Netral",
+        "D. Komplementer",
+        "E. Sekunder"
+      ],
+      "kunci_jawaban": "E"
+    },
+    {
+      "id_soal": 5,
+      "teks_pertanyaan": "Setiap akhir pekan, Bu Ratih mengunjungi galeri untuk menikmati dan menghargai karya-karya yang dipamerkan. Orang yang menikmati karya seni rupa seperti Bu Ratih disebut ...",
+      "pilihan_jawaban": [
+        "A. Kolektor",
+        "B. Pematung",
+        "C. Kurator",
+        "D. Apresiator",
+        "E. Pelukis"
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 6,
+      "teks_pertanyaan": "Rudi mewarnai langit dengan biru tua di atas yang berubah berangsur menjadi biru muda di dekat cakrawala. Prinsip seni rupa pada pewarnaan Rudi disebut ...",
+      "pilihan_jawaban": [
+        "A. Gradasi",
+        "B. Proporsi",
+        "C. Kesatuan",
+        "D. Kontras",
+        "E. Irama"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 7,
+      "teks_pertanyaan": "Percampuran antara warna primer dengan warna sekunder akan menghasilkan warna ...",
+      "pilihan_jawaban": [
+        "A. Intermediate",
+        "B. Primer",
+        "C. Kuarterner",
+        "D. Sekunder",
+        "E. Tersier"
+      ],
+      "kunci_jawaban": "E"
+    },
+    {
+      "id_soal": 8,
+      "teks_pertanyaan": "Seni yang berfungsi menghias atau memperindah suatu benda atau ruang melalui unsur rupa dikenal juga sebagai seni ...",
+      "pilihan_jawaban": [
+        "A. Dekorasi",
+        "B. Lukis",
+        "C. Arsitektur",
+        "D. Desain",
+        "E. Keramik"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 9,
+      "teks_pertanyaan": "Kelompok warna yang termasuk warna primer dalam teori warna pigmen adalah ...",
+      "pilihan_jawaban": [
+        "A. Merah, kuning, biru",
+        "B. Merah, hijau, biru",
+        "C. Merah, jingga, hijau",
+        "D. Kuning, hijau, ungu",
+        "E. Biru, hijau, ungu"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 10,
+      "teks_pertanyaan": "Dua siswa melihat lukisan abstrak yang sama. Rina menyukainya, sedangkan Doni tidak tertarik sama sekali. Perbedaan pendapat tersebut menunjukkan nilai estetis yang bersifat ...",
+      "pilihan_jawaban": [
+        "A. Objektif",
+        "B. Mutlak",
+        "C. Subjektif",
+        "D. Terapan",
+        "E. Tradisional"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 11,
+      "teks_pertanyaan": "Pak Joko membuat kursi rotan yang indah dan bisa dipakai untuk duduk sehari-hari. Karya Pak Joko termasuk seni rupa ...",
+      "pilihan_jawaban": [
+        "A. Kontemporer",
+        "B. Murni",
+        "C. Abstrak",
+        "D. Terapan",
+        "E. Tradisional"
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 12,
+      "teks_pertanyaan": "Jenis karya patung ini tidak menyerupai bentuk yang ada di alam, tidak menyerupai manusia, hewan, dan tumbuhan, disebut ...",
+      "pilihan_jawaban": [
+        "A. Arca",
+        "B. Fauna",
+        "C. Hewan",
+        "D. Abstrak",
+        "E. Stilasi"
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 13,
+      "teks_pertanyaan": "Warna yang memiliki makna dingin, sejuk, tenang, segar, mentah, pertumbuhan, dan harapan adalah warna ...",
+      "pilihan_jawaban": [
+        "A. Cokelat",
+        "B. Biru",
+        "C. Hijau",
+        "D. Kuning",
+        "E. Putih"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 14,
+      "teks_pertanyaan": "Istilah yang digunakan untuk menyatakan gelap terangnya suatu warna disebut ...",
+      "pilihan_jawaban": [
+        "A. Hue",
+        "B. Tint",
+        "C. Intensity",
+        "D. Chroma",
+        "E. Value"
+      ],
+      "kunci_jawaban": "E"
+    },
+    {
+      "id_soal": 15,
+      "teks_pertanyaan": "Karya seni yang dibuat dengan bahan utamanya tanah liat, yaitu ...",
+      "pilihan_jawaban": [
+        "A. Seni lukis",
+        "B. Seni rupa",
+        "C. Seni arsitektur",
+        "D. Seni dekorasi",
+        "E. Seni keramik"
+      ],
+      "kunci_jawaban": "E"
+    },
+    {
+      "id_soal": 16,
+      "teks_pertanyaan": "Bahan untuk membuat seni kriya bisa berasal dari bahan alam fauna dan flora serta bahan buatan. Bahan fauna bisa berupa ...",
+      "pilihan_jawaban": [
+        "A. Kulit",
+        "B. Kertas",
+        "C. Kain",
+        "D. Barang bekas",
+        "E. Tekstur"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 17,
+      "teks_pertanyaan": "Permukaan suatu benda yang dapat bersifat halus atau kasar disebut unsur ...",
+      "pilihan_jawaban": [
+        "A. Warna",
+        "B. Tekstur",
+        "C. Bidang",
+        "D. Bentuk",
+        "E. Ruang"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 18,
+      "teks_pertanyaan": "Berikut ini yang termasuk contoh karya seni rupa dua dimensi adalah ...",
+      "pilihan_jawaban": [
+        "A. Ukiran",
+        "B. Lukisan",
+        "C. Keramik",
+        "D. Arsitektur",
+        "E. Patung"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 19,
+      "teks_pertanyaan": "Warna jingga dihasilkan dari campuran warna ...",
+      "pilihan_jawaban": [
+        "A. Biru, hijau, ungu",
+        "B. Merah, oranye, kuning",
+        "C. Kuning, hijau, ungu",
+        "D. Merah, kuning, biru",
+        "E. Merah, hijau, biru"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 20,
+      "teks_pertanyaan": "Warna yang mempunyai makna suci, bersih, tak berdosa, dan jujur adalah ...",
+      "pilihan_jawaban": [
+        "A. Hitam",
+        "B. Kuning",
+        "C. Merah",
+        "D. Biru",
+        "E. Putih"
+      ],
+      "kunci_jawaban": "E"
+    },
+    {
+      "id_soal": 21,
+      "teks_pertanyaan": "Nita membuat hiasan dinding dari benang yang dibuat bersimpul-simpul sehingga membentuk rumbai. Teknik yang digunakan Nita adalah teknik ...",
+      "pilihan_jawaban": [
+        "A. Makrame",
+        "B. Menganyam",
+        "C. Pahat",
+        "D. Butsir",
+        "E. Cor"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 22,
+      "teks_pertanyaan": "Tekstur yang hadir karena adanya unsur gelap terang atau unsur perspektif disebut tekstur ...",
+      "pilihan_jawaban": [
+        "A. Buatan",
+        "B. Alam",
+        "C. Nyata",
+        "D. Semu",
+        "E. Transparan"
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 23,
+      "teks_pertanyaan": "Cara menyusun atau memadukan dua warna atau lebih dalam sebuah komposisi disebut ...",
+      "pilihan_jawaban": [
+        "A. Makna warna",
+        "B. Kombinasi warna",
+        "C. Sifat warna",
+        "D. Jenis warna",
+        "E. Intensitas warna"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 24,
+      "teks_pertanyaan": "Sebelum melukis, Tama menuliskan dulu gagasan tentang betapa pentingnya menjaga kebersihan sungai. Gagasan itu menjadi inti pesan karyanya. Isi atau ideoplastik dalam karya seni rupa adalah aspek ...",
+      "pilihan_jawaban": [
+        "A. Harga",
+        "B. Ukuran",
+        "C. Bahan",
+        "D. Alat",
+        "E. Ide atau gagasan"
+      ],
+      "kunci_jawaban": "E"
+    },
+    {
+      "id_soal": 25,
+      "teks_pertanyaan": "Canting merupakan alat yang sering digunakan pada kegiatan berkarya ...",
+      "pilihan_jawaban": [
+        "A. Seni arsitektur",
+        "B. Seni dekorasi",
+        "C. Seni batik",
+        "D. Seni keramik",
+        "E. Seni lukis"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 26,
+      "teks_pertanyaan": "Teknik melebih-lebihkan bentuk asli disebut ...",
+      "pilihan_jawaban": [
+        "A. Butsir",
+        "B. Stilasi",
+        "C. Distorsi",
+        "D. Pointilis",
+        "E. Aplikasi"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 27,
+      "teks_pertanyaan": "Teknik melukis dengan sapuan cat cair yang tipis disebut teknik ...",
+      "pilihan_jawaban": [
+        "A. Mozaik",
+        "B. Blok",
+        "C. Plakat",
+        "D. Kolase",
+        "E. Transparan"
+      ],
+      "kunci_jawaban": "E"
+    },
+    {
+      "id_soal": 28,
+      "teks_pertanyaan": "Ibu Murni membuat tikar dengan cara menumpang tindih dan menyilangkan helai-helai pandan kering. Teknik yang ia gunakan disebut teknik ...",
+      "pilihan_jawaban": [
+        "A. Mozaik",
+        "B. Butsir",
+        "C. Aplikasi",
+        "D. Menganyam",
+        "E. Makrame"
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 29,
+      "teks_pertanyaan": "Teknik menempelkan potongan kain sebagai hiasan disebut teknik ...",
+      "pilihan_jawaban": [
+        "A. Cor",
+        "B. Makrame",
+        "C. Butsir",
+        "D. Pahat",
+        "E. Aplikasi"
+      ],
+      "kunci_jawaban": "E"
+    },
+    {
+      "id_soal": 30,
+      "teks_pertanyaan": "Seorang siswa membuat karya kolase dari daun kering, biji-bijian, dan ranting. Bahan-bahan tersebut ia peroleh langsung dari lingkungan sekitar tanpa diolah pabrik. Bahan yang digunakan siswa tersebut termasuk ...",
+      "pilihan_jawaban": [
+        "A. Bahan baku alami",
+        "B. Bahan sintetis",
+        "C. Bahan keras",
+        "D. Bahan baku olahan",
+        "E. Bahan cair"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 31,
+      "teks_pertanyaan": "Unsur seni rupa dua dimensi yang paling dasar dan dapat dikembangkan menjadi garis dan bidang adalah ...",
+      "pilihan_jawaban": [
+        "A. Bidang",
+        "B. Bentuk",
+        "C. Ruang",
+        "D. Tekstur",
+        "E. Titik"
+      ],
+      "kunci_jawaban": "E"
+    },
+    {
+      "id_soal": 32,
+      "teks_pertanyaan": "Desainer memadukan warna hijau dengan merah pada karyanya. Kombinasi warna tersebut termasuk kombinasi ...",
+      "pilihan_jawaban": [
+        "A. Analog",
+        "B. Naturalis",
+        "C. Harmonis",
+        "D. Kontras",
+        "E. Monokromatik"
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 33,
+      "teks_pertanyaan": "Kata “apresiasi” berasal dari bahasa Latin, yaitu ...",
+      "pilihan_jawaban": [
+        "A. Appreciatus",
+        "B. Apreciate",
+        "C. Appreciation",
+        "D. Apreciatus",
+        "E. Appreciate"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 34,
+      "teks_pertanyaan": "Percampuran warna intermediate dengan warna tersier akan menghasilkan sebanyak ...",
+      "pilihan_jawaban": [
+        "A. 36 warna",
+        "B. 12 warna",
+        "C. 6 warna",
+        "D. 18 warna",
+        "E. 24 warna"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 35,
+      "teks_pertanyaan": "Seni rupa disebut juga seni yang ...",
+      "pilihan_jawaban": [
+        "A. Tercium",
+        "B. Bergerak",
+        "C. Terdengar",
+        "D. Tampak",
+        "E. Dibaca"
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 36,
+      "teks_pertanyaan": "Seorang desainer menata warna hijau muda, hijau tua, dan kuning kehijauan pada sebuah taplak agar terlihat selaras dan menyatu. Prinsip yang menyatukan unsur berbeda agar selaras disebut ...",
+      "pilihan_jawaban": [
+        "A. Proporsi",
+        "B. Kontras",
+        "C. Harmoni",
+        "D. Dominasi",
+        "E. Irama"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 37,
+      "teks_pertanyaan": "Edo menggambar bayangan pada sketsanya dengan pulasan garis-garis sejajar menggunakan pensil. Teknik yang digunakan Edo adalah teknik ...",
+      "pilihan_jawaban": [
+        "A. Kolase",
+        "B. Mozaik",
+        "C. Arsir",
+        "D. Plakat",
+        "E. Blok"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 38,
+      "teks_pertanyaan": "Seni rupa yang bersifat statis dan turun-temurun adalah seni rupa ...",
+      "pilihan_jawaban": [
+        "A. Terapan",
+        "B. Murni",
+        "C. Kontemporer",
+        "D. Modern",
+        "E. Tradisional"
+      ],
+      "kunci_jawaban": "E"
+    },
+    {
+      "id_soal": 39,
+      "teks_pertanyaan": "Dalam lukisan taman bunga putih, seorang pelukis memberi warna merah menyala pada satu bunga agar paling menarik perhatian. Prinsip yang diterapkan pelukis tersebut adalah ...",
+      "pilihan_jawaban": [
+        "A. Gradasi",
+        "B. Dominasi",
+        "C. Kesatuan",
+        "D. Harmoni",
+        "E. Irama"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 40,
+      "teks_pertanyaan": "Seni rupa yang lebih mengutamakan keindahan daripada fungsi adalah seni rupa ...",
+      "pilihan_jawaban": [
+        "A. Fungsional",
+        "B. Terapan",
+        "C. Kontemporer",
+        "D. Murni",
+        "E. Tradisional"
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 41,
+      "teks_pertanyaan": "Teknik menutup objek dengan satu warna disebut teknik ...",
+      "pilihan_jawaban": [
+        "A. Arsir",
+        "B. Blok",
+        "C. Dussel",
+        "D. Plakat",
+        "E. Pointilis"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 42,
+      "teks_pertanyaan": "Seorang seniman menyederhanakan bentuk burung menjadi motif hias tanpa menghilangkan ciri aslinya. Teknik yang digunakan seniman tersebut disebut ...",
+      "pilihan_jawaban": [
+        "A. Mozaik",
+        "B. Aplikasi",
+        "C. Distorsi",
+        "D. Stilasi",
+        "E. Kolase"
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 43,
+      "teks_pertanyaan": "Istilah yang digunakan untuk menunjukkan nama dari suatu warna, seperti merah, biru, kuning, hijau, cokelat, ungu, dan jingga disebut ...",
+      "pilihan_jawaban": [
+        "A. Shade",
+        "B. Value",
+        "C. Tint",
+        "D. Intensity",
+        "E. Hue"
+      ],
+      "kunci_jawaban": "E"
+    },
+    {
+      "id_soal": 44,
+      "teks_pertanyaan": "Unsur seni rupa yang merupakan goresan atau batas limit dari suatu benda, ruang, bidang, warna, tekstur, dan lainnya adalah ...",
+      "pilihan_jawaban": [
+        "A. Bidang",
+        "B. Warna",
+        "C. Bentuk",
+        "D. Ruang",
+        "E. Garis"
+      ],
+      "kunci_jawaban": "E"
+    },
+    {
+      "id_soal": 45,
+      "teks_pertanyaan": "Budi melukis bunga berwarna merah di atas daun berwarna hijau sehingga tampak mencolok. Pasangan warna yang dipakai Budi disebut warna ...",
+      "pilihan_jawaban": [
+        "A. Monokrom",
+        "B. Primer",
+        "C. Analogus",
+        "D. Sekunder",
+        "E. Komplementer"
+      ],
+      "kunci_jawaban": "E"
+    },
+    {
+      "id_soal": 46,
+      "teks_pertanyaan": "Teknik menggambar dengan titik-titik disebut teknik ...",
+      "pilihan_jawaban": [
+        "A. Linear",
+        "B. Dussel",
+        "C. Arsir",
+        "D. Pointilis",
+        "E. Blok"
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 47,
+      "teks_pertanyaan": "Pada lukisan Vina, sisi kiri dan sisi kanan tidak sama persis bentuknya, tetapi tetap terasa seimbang. Gurunya menyebut keseimbangan informal ini juga sebagai keseimbangan ...",
+      "pilihan_jawaban": [
+        "A. Asimetris",
+        "B. Diagonal",
+        "C. Simetris",
+        "D. Sentral",
+        "E. Radial"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 48,
+      "teks_pertanyaan": "Aliran seni rupa yang mengutamakan kesesuaian dengan keadaan makhluk hidup, alam, dan benda mati sebenarnya disebut ...",
+      "pilihan_jawaban": [
+        "A. Naturalisme",
+        "B. Kubisme",
+        "C. Ekspresionisme",
+        "D. Realisme",
+        "E. Romantisme"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 49,
+      "teks_pertanyaan": "Bidang dalam seni rupa merupakan unsur yang terbentuk dari ...",
+      "pilihan_jawaban": [
+        "A. Percampuran warna",
+        "B. Hubungan beberapa garis",
+        "C. Susunan titik",
+        "D. Pengulangan bentuk",
+        "E. Permainan tekstur"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 50,
+      "teks_pertanyaan": "Perantara ide atau gagasan dalam berkarya disebut ....",
+      "pilihan_jawaban": [
+        "A. Alat",
+        "B. Teknik",
+        "C. Tema",
+        "D. Media",
+        "E. Warna"
+      ],
+      "kunci_jawaban": "D"
+    }
+  ]
+}
